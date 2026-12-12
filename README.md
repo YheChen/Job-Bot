@@ -5,8 +5,8 @@ hours. Every row links straight to the company's own application page — no
 aggregators, no logins.
 
 <!-- jobbot:begin -->
-<!-- jobbot:content-hash=209a2f935d1253ad -->
-_200 open roles · last updated 2026-12-12 05:05 UTC_
+<!-- jobbot:content-hash=b0ba376b38f63946 -->
+_200 open roles · last updated 2026-12-12 11:05 UTC_
 
 | Company | Role | Location | Term | Application | Age |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ _200 open roles · last updated 2026-12-12 05:05 UTC_
 | Genentech | Generative AI & Scientific Reasoning Intern - AI for Biology Translation - Aibt | South SF | Summer 2027 | [Apply](<https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Generative-AI---Scientific-Reasoning---AI-for-Biology-Translation--AIBT-_202612-131185>) | 1d |
 | Synopsys | Agentic AI Intern | Sunnyvale, CA | Summer 2027 | [Apply](<https://synopsys.avature.net/careers/JobDetail/20082>) | today |
 | Genius Sports | Engineering Intern | NYC | Summer 2027 | [Apply](<https://boards.greenhouse.io/geniussports/jobs/7988854003>) | today |
-| TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7716921021072296245>) | today |
+| TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7716921021072296245>) | 1d |
 | Adobe | Design Engineer Intern | SF; San Jose, CA | Summer 2027 | [Apply](<https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616>) | 2d |
 | Planet Labs | Software Engineer Intern - Enterprise AI | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/planetlabs/jobs/8448489>) | 1d |
 | NVIDIA | Research Intern - AI Agent Evaluation and Generation | Canada; Santa Clara, CA; United States | Summer 2027 | [Apply](<https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956>) | 2d |
@@ -49,7 +49,7 @@ _200 open roles · last updated 2026-12-12 05:05 UTC_
 | Absci | AI Research Intern - Antibody Design | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/absci/aa2f2821-3aac-473f-8a69-bc29aef8c4f7/application?embed=true>) | 4d |
 | Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | Summer 2027 | [Apply](<https://www.tesla.com/careers/search/job/292388>) | 3d |
 | Mercury | Software Engineer Intern | SF; NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/mercury/jobs/6284031004>) | 3d |
-| Samsung | Generative AI Software Engineer Intern | San Jose, CA | — | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003>) | 3d |
+| Samsung | Generative AI Software Engineer Intern | San Jose, CA | — | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003>) | 4d |
 | Smartsheet | Software Engineer Intern - Find Team | Bellevue, WA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665>) | 4d |
 | Woven | Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion | Palo Alto, CA | — | [Apply](<https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply>) | 4d |
 | Proofpoint | AI Engineer Intern | Sunnyvale, CA | Summer 2027 | [Apply](<https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099>) | 5d |
@@ -60,7 +60,7 @@ _200 open roles · last updated 2026-12-12 05:05 UTC_
 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/smartsheetur/jobs/8457811>) | 4d |
 | Meta | Embodied AI Intern - Advanced Manufacturing | Seattle, WA | — | [Apply](<https://www.metacareers.com/jobs/1788979895518004>) | 4d |
 | KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA | — | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389>) | 5d |
-| Seven Research | Machine Learning Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | 6d |
+| Seven Research | Machine Learning Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | 7d |
 | NVIDIA | Agentic AI Engineer Intern - Summer 2027 | Canada; Santa Clara, CA; United States | Summer 2027 | [Apply](<https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524>) | 8d |
 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009>) | 7d |
 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009>) | 7d |
@@ -107,8 +107,8 @@ _200 open roles · last updated 2026-12-12 05:05 UTC_
 | Wayve | Spatial AI Intern | Sunnyvale, CA; Vancouver, BC, Canada | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true>) | 11d |
 | TikTok | AI Agent Research Engineer Intern | San Jose, CA | Winter 2027 | [Apply](<https://lifeattiktok.com/search/7712474642816764213>) | 10d |
 | TikTok | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Winter 2027 | [Apply](<https://lifeattiktok.com/search/7712474541516687621>) | 10d |
-| Microsoft | UX Engineer Intern | Redmond, WA | Summer 2027 | [Apply](<https://apply.careers.microsoft.com/careers/job/1970393557078228>) | 10d |
-| ByteDance | Software Engineer Graduate Intern | San Jose, CA | Fall 2027 | [Apply](<https://jobs.bytedance.com/en/position/7714218114375764277/detail>) | 10d |
+| Microsoft | UX Engineer Intern | Redmond, WA | Summer 2027 | [Apply](<https://apply.careers.microsoft.com/careers/job/1970393557078228>) | 11d |
+| ByteDance | Software Engineer Graduate Intern | San Jose, CA | Fall 2027 | [Apply](<https://jobs.bytedance.com/en/position/7714218114375764277/detail>) | 11d |
 | Snorkel AI | Research Intern - Open Benchmarks Red Team | SF; NYC | — | [Apply](<https://job-boards.greenhouse.io/snorkelai/jobs/6275128004>) | 11d |
 | Solidigm | AI Software Engineer Intern | San Jose, CA | — | [Apply](<https://jobs.smartrecruiters.com/Solidigm/744000164417609>) | 11d |
 | Zynga | Software Engineer Intern | Toronto, ON, Canada | — | [Apply](<https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004>) | 17d |
@@ -187,8 +187,8 @@ _200 open roles · last updated 2026-12-12 05:05 UTC_
 | Airbnb | Software Engineer Intern | SF | Summer 2027 | [Apply](<https://careers.airbnb.com/positions/8360478>) | 24d |
 | Starwood Capital Group | Agentic Engineering Intern | NYC | — | [Apply](<https://jobs.jobvite.com/starwoodcapitalgroup/job/okzWAfw9?fr=false&nl=1&nl=1>) | 24d |
 | Terranova | AI Intern | Berkeley, CA | — | [Apply](<https://jobs.ashbyhq.com/terranova/b6ce03c4-07b6-45e1-94e9-24b3ec17d942/application?embed=true>) | 39d |
-| Birdseye Security Solutions | AI Systems Intern | Mississauga, ON, Canada | — | [Apply](<https://birdseyeaccount.bamboohr.com/careers/287>) | 24d |
-| Birdseye Security Solutions | Software Developer Intern | Mississauga, ON, Canada | — | [Apply](<https://birdseyeaccount.bamboohr.com/careers/286>) | 24d |
+| Birdseye Security Solutions | AI Systems Intern | Mississauga, ON, Canada | — | [Apply](<https://birdseyeaccount.bamboohr.com/careers/287>) | 25d |
+| Birdseye Security Solutions | Software Developer Intern | Mississauga, ON, Canada | — | [Apply](<https://birdseyeaccount.bamboohr.com/careers/286>) | 25d |
 | Punchcut | Design Engineer Intern | SF | — | [Apply](<https://punchcut.bamboohr.com/careers/65>) | 25d |
 | Forterra | Software Engineer Intern | Winter Park, FL; Durham, NC; East Palo Alto, CA (+2 more) | — | [Apply](<https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395>) | 25d |
 | NeuroSpark | AI Hardware Optimization Engineer Intern | Santa Clara, CA | — | [Apply](<https://ats.rippling.com/neurospark/jobs/ef320ab6-de30-40f6-bfdf-ebe648838ac3>) | 25d |
@@ -202,9 +202,9 @@ _200 open roles · last updated 2026-12-12 05:05 UTC_
 | LinkedIn | Systems & Infrastructure Engineer Intern | Mountain View, CA | Summer 2027 | [Apply](<https://jobs.smartrecruiters.com/LinkedIn3/744000161930950>) | 25d |
 | Shopify | Applied Machine Learning Engineer Intern | Montreal, QC, Canada; Toronto, ON, Canada; Ottawa, ON, Cana… | Summer 2027 | [Apply](<https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536>) | 25d |
 | Shopify | Software Engineer Intern | Montreal, QC, Canada; Toronto, ON, Canada; Ottawa, ON, Cana… | Summer 2027 | [Apply](<https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a>) | 25d |
-| Octaura | Data Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/octaura/jobs/4662934007>) | 25d |
+| Octaura | Data Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/octaura/jobs/4662934007>) | 26d |
 | Samsung | ML Compiler Intern - Kernel Auto-Tuning | San Jose, CA | Summer 2026 | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8203052003>) | 28d |
-| Samsung | Compiler Engineer Intern | San Jose, CA | — | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003>) | 28d |
+| Samsung | Compiler Engineer Intern | San Jose, CA | — | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003>) | 29d |
 | Aurora Innovation | Software Engineer Intern - Vehicle Platforms | Mountain View, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/aurora-operations-inc/06daa269-c02b-43a4-88b8-b57a3ba335ef/application?embed=true>) | 29d |
 | Octant Bio | Software Engineering Intern | Emeryville, CA | Summer 2027 | [Apply](<https://www.octant.bio/jobs>) | 29d |
 | TMX Group | AI Engineer Intern | Toronto, ON, Canada | Winter 2027 | [Apply](<https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680>) | 30d |
