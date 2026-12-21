@@ -3,6 +3,8 @@ name: CI
 on:
   push:
     branches: [master]
+    # The bot commits these four times a day. Testing them buried real failures.
+    paths-ignore: [README.md, jobs.json]
   pull_request:
     branches: [master]
 

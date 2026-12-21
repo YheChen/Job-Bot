@@ -84,3 +84,39 @@ def test_different_company_same_title_is_not_duplicate():
 def test_token_set_ratio_bounds():
     assert token_set_ratio("a b c", "a b c") == 1.0
     assert token_set_ratio("", "x") == 0.0
+
+
+def test_teams_with_the_same_leading_title_are_different_jobs():
+    """Titles are cut at " - ", which used to merge every Tesla SWE internship."""
+    a = _job(
+        company="Tesla",
+        title="Software Engineer Intern - Vehicle UI",
+        platform_slug=None,
+        canonical_url="https://www.tesla.com/careers/search/job/1111",
+    )
+    b = _job(
+        company="Tesla",
+        title="Software Engineer Intern - Linux Update Systems",
+        platform_slug=None,
+        canonical_url="https://www.tesla.com/careers/search/job/2222",
+    )
+    assert not find_duplicate(b, [_existing_from(a)]).is_duplicate
+
+
+def test_requisition_numbers_do_not_match_across_workday_tenants():
+    def job(tenant: str) -> ExtractedJob:
+        return _job(
+            company=tenant,
+            title="Intern",
+            platform_slug="workday",
+            external_job_id="R1234",
+            canonical_url=f"https://{tenant}.wd1.myworkdayjobs.com/S/job/NYC/SWE_R1234",
+        )
+
+    assert not find_duplicate(job("a"), [_existing_from(job("b"))]).is_duplicate
+
+
+def test_row_stored_without_its_gh_jid_still_matches():
+    old = _job(canonical_url="https://careers.acme.com/jobs", platform_slug=None)
+    new = _job(canonical_url="https://careers.acme.com/jobs?gh_jid=123456", platform_slug=None)
+    assert find_duplicate(new, [_existing_from(old)]).reason == "url_without_job_id"

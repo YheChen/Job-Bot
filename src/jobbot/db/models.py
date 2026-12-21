@@ -186,12 +186,14 @@ class Job(Base, TimestampMixin):
     title: Mapped[str] = mapped_column(Text)
     company: Mapped[str | None] = mapped_column(String(255), index=True)
     normalized_company: Mapped[str | None] = mapped_column(String(255), index=True)
-    location: Mapped[str | None] = mapped_column(String(255))
+    location: Mapped[str | None] = mapped_column(Text)  # "; " separated, never cut
     remote_status: Mapped[str | None] = mapped_column(String(32))
     employment_type: Mapped[str | None] = mapped_column(String(64))
     internship_term: Mapped[str | None] = mapped_column(String(64))
     salary: Mapped[str | None] = mapped_column(String(128))
     description: Mapped[str | None] = mapped_column(Text)
+    # Feed facts with no column of their own: {"category", "degrees", "terms"}.
+    source_meta: Mapped[dict | None] = mapped_column(JSON)
 
     # Dates
     posted_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
@@ -317,6 +319,18 @@ class Feedback(Base, TimestampMixin):
     guild_id: Mapped[int | None] = mapped_column(BigInteger, index=True)
     user_id: Mapped[int] = mapped_column(BigInteger)
     kind: Mapped[FeedbackKind] = mapped_column(Enum(FeedbackKind, native_enum=False))
+
+
+class SourceHealth(Base):
+    """Last outcome per upstream source, so a restart cannot hide a failure."""
+
+    __tablename__ = "source_health"
+
+    name: Mapped[str] = mapped_column(String(64), primary_key=True)
+    ok: Mapped[bool] = mapped_column(Boolean)
+    last_success_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    last_error_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True))
+    last_error: Mapped[str | None] = mapped_column(Text)
 
 
 class ScanRun(Base):

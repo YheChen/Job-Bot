@@ -50,6 +50,7 @@ def settings() -> Settings:
         search_providers=["mock"],
         max_queries_per_scan=0,  # isolate the listing path
         enable_github_listings=True,
+        github_new_grad_listings_url="",
         github_listings_lookback_days=0,  # fixture dates are fixed
         allow_private_networks=True,  # skip DNS in the SSRF guard under test
     )
@@ -239,3 +240,160 @@ async def test_require_location_keeps_matching_jobs(db, settings):
 
     # Ginkgo is Oakland, CA and Dryft is SF — both Bay Area aliases.
     assert locations == {"Oakland, CA", "SF"}
+
+
+# --- source health, refresh and publication -------------------------------- #
+async def _no_post(guild_id: int, job_ids: list[int]) -> dict[int, int]:
+    return {jid: 1000 + jid for jid in job_ids}
+
+
+OPEN_LISTINGS = [record | {"terms": ["Summer 2039"]} for record in LISTINGS]
+
+
+def _open_handler(request: httpx.Request) -> httpx.Response:
+    """Like _handler, with a term that is not over and ATS APIs that know no board."""
+    if "listings.json" in str(request.url):
+        return httpx.Response(200, content=json.dumps(OPEN_LISTINGS).encode())
+    if request.url.host in ("boards-api.greenhouse.io", "api.ashbyhq.com"):
+        return httpx.Response(404, json={})
+    return _handler(request)
+
+
+class CapturingPublisher:
+    name = "capture"
+
+    def __init__(self) -> None:
+        self.listings: list = []
+
+    async def publish(self, listing) -> bool:
+        self.listings.append(listing)
+        return True
+
+
+async def _scan(settings, handler, service_holder: dict | None = None):
+    """One scan with a capturing publisher. Reuses the service when given one."""
+    holder = service_holder if service_holder is not None else {}
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
+        service = holder.get("service") or ScanService(settings, client, poster=_no_post)
+        holder["service"] = service
+        service._client = client
+        for source in service._listing_sources or []:
+            source._client = client
+        capture = CapturingPublisher()
+        service._publishers = [capture]
+        await service.run_scan(guild_id=1, triggered_by="test")
+    return capture.listings[-1]
+
+
+@pytest.fixture
+def publishing(settings) -> Settings:
+    settings.enable_github_publish = True
+    return settings
+
+
+async def test_a_failed_feed_freezes_last_updated_and_is_named(db, publishing):
+    """Regression: a failed fetch returned [] and the README said "just updated"."""
+
+    def broken(request: httpx.Request) -> httpx.Response:
+        return (
+            httpx.Response(503) if "listings.json" in str(request.url) else _open_handler(request)
+        )
+
+    holder: dict = {}
+    good = await _scan(publishing, _open_handler, holder)
+    assert good.failures == [] and good.last_updated is not None
+
+    bad = await _scan(publishing, broken, holder)
+    assert bad.last_updated == good.last_updated
+    assert bad.failures == ["github_listings: HTTP 503"]
+    assert bad.rows == good.rows, "known roles stay listed while the feed is down"
+
+
+async def test_failing_search_is_reported_without_leaking_the_request(db, publishing):
+    publishing.max_queries_per_scan = 2
+    publishing.search_providers = ["google_pse"]
+    publishing.google_pse_api_key = "SECRETKEY"
+    publishing.google_pse_cx = "cx"
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if "googleapis" in str(request.url):
+            return httpx.Response(403, text=f"denied for {request.url}")
+        return _open_handler(request)
+
+    listing = await _scan(publishing, handler)
+    assert listing.last_updated is None, "search has never succeeded"
+    assert listing.failures == ["search: 2 of 2 queries failed (HTTP 403)"]
+    assert "SECRETKEY" not in str(listing)
+
+
+async def test_role_closed_in_the_feed_leaves_the_listing(db, publishing):
+    holder: dict = {}
+    before = await _scan(publishing, _open_handler, holder)
+    target = before.rows[0]
+    target_url = next(r["url"] for r in LISTINGS if r["company_name"] == target.company)
+
+    def closed(request: httpx.Request) -> httpx.Response:
+        if "listings.json" not in str(request.url):
+            return _open_handler(request)
+        records = [r | {"active": r["active"] and r["url"] != target_url} for r in OPEN_LISTINGS]
+        return httpx.Response(200, content=json.dumps(records).encode())
+
+    after = await _scan(publishing, closed, holder)
+    assert target.url in {row.url for row in before.rows}
+    assert target.url not in {row.url for row in after.rows}
+    assert after.dropped["closed_in_feed"] == 1
+
+
+async def test_stored_rows_are_refreshed_even_outside_the_lookback_window(db, publishing):
+    """Rows stored with a cut location used to keep it for as long as they were open."""
+    holder: dict = {}
+    await _scan(publishing, _open_handler, holder)
+    maker = get_sessionmaker()
+    async with maker() as session:
+        job = (await session.execute(select(Job).where(Job.platform_slug == "ashby"))).scalar_one()
+        job.location, job.source_meta = "A; B; C (+2 more)", None
+        await session.commit()
+
+    publishing.github_listings_lookback_days = 1  # every fixture is older than this
+    await _scan(publishing, _open_handler)
+    async with maker() as session:
+        job = await session.get(Job, job.id)
+        assert job.location == "SF"
+        assert job.source_meta["terms"]
+
+
+async def test_new_grad_and_canadian_roles_are_listed_but_not_posted(db, publishing):
+    from jobbot.services import settings_service
+
+    publishing.github_new_grad_listings_url = "https://example.com/new_grad.json"
+    await settings_service.set_locations(1, "Seattle", required=True)
+    base = {"active": True, "is_visible": True, "category": "Software", "date_posted": 1797811200}
+    intern = base | {
+        "url": "https://x.wd1.myworkdayjobs.com/S/job/V/SWE_R1",
+        "title": "Software Engineer Intern",
+        "company_name": "Maple",
+        "terms": ["Summer 2039"],
+        "locations": ["Vancouver, BC, Canada"],
+    }
+    grad = base | {
+        "url": "https://x.wd1.myworkdayjobs.com/S/job/S/SWE_R2",
+        "title": "Software Engineer, New Grad 2039",
+        "company_name": "Grad",
+        "locations": ["Seattle, WA"],
+    }
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if "new_grad.json" in str(request.url):
+            return httpx.Response(200, content=json.dumps([grad]).encode())
+        if "listings.json" in str(request.url):
+            return httpx.Response(200, content=json.dumps([intern]).encode())
+        return _open_handler(request)
+
+    listing = await _scan(publishing, handler)
+    assert {(row.company, row.canada, row.term) for row in listing.rows} == {
+        ("Maple", True, "Summer 2039"),
+        ("Grad", False, "Full-time 2039"),
+    }
+    async with get_sessionmaker()() as session:
+        jobs = list((await session.execute(select(Job))).scalars())
+    assert len(jobs) == 2 and not any(job.posted_to_discord for job in jobs)

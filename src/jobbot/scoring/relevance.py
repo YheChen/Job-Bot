@@ -15,7 +15,7 @@ from datetime import UTC, datetime
 
 from pydantic import BaseModel, Field
 
-from jobbot.parsing.models import ExtractedJob
+from jobbot.parsing.models import NEW_GRAD, ExtractedJob
 from jobbot.scoring.keywords import (
     CATEGORY_KEYWORDS,
     INTERNSHIP_INDICATORS,
@@ -159,7 +159,9 @@ def score_job(
     # Guild-configured keywords widen the software signal (e.g. "rust",
     # "compilers"); empty by default, so this is a no-op unless configured.
     sw_hits = contains_any(haystack, SOFTWARE_INDICATORS) + contains_any(haystack, software_extra)
-    is_internship = bool(intern_hits)
+    # Roles from the new-grad feed never say "intern", so the feed vouches.
+    is_new_grad = job.employment_type == NEW_GRAD
+    is_internship = bool(intern_hits) or is_new_grad
     is_software = bool(sw_hits)
 
     # Non-software discipline without a software indicator → not software.
@@ -200,7 +202,7 @@ def score_job(
     if (
         job.title
         and contains_any(job.title, SOFTWARE_INDICATORS)
-        and contains_any(job.title, INTERNSHIP_INDICATORS)
+        and (is_new_grad or contains_any(job.title, INTERNSHIP_INDICATORS))
     ):
         score += _W["title"]
         breakdown["title"] = _W["title"]

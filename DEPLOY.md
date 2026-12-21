@@ -232,6 +232,23 @@ Use `postgresql+asyncpg://...` for `DATABASE_URL` (rewrite the attached URL).
 
 ---
 
+## Upgrading to the verified listing (migration 0004)
+
+The bot runs on your server, so merging changes nothing until you rebuild it:
+
+```bash
+cd ~/Job-Bot && git pull
+docker compose -f docker-compose.prod.yml up -d --build
+docker compose -f docker-compose.prod.yml logs -f bot   # look for: listing_built, published
+```
+
+The migration runs on start. `GITHUB_PUBLISH_LIMIT` is no longer read and can be
+removed from `.env`. The server needs outbound access to
+`boards-api.greenhouse.io`, `api.ashbyhq.com`, `api.lever.co` and
+`apply.workable.com`.
+
+---
+
 ## Remote management
 
 For a home server, SSH in from your LAN, or install

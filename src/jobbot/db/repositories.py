@@ -15,8 +15,10 @@ from jobbot.db.models import (
     ScanRun,
     ScanStatus,
     SearchQuery,
+    SourceHealth,
 )
 from jobbot.db.session import dialect_name
+from jobbot.parsing.models import NEW_GRAD
 
 # Advisory-lock key namespace for "only one scan at a time".
 SCAN_LOCK_KEY = 0x4A4F4253  # "JOBS"
@@ -124,22 +126,16 @@ async def candidate_jobs_for_dedup(
     dedup_key: str,
     platform_slug: str | None,
     external_job_id: str | None,
-    normalized_company: str | None,
-    canonical_url: str | None,
-    content_hash: str | None,
+    canonical_urls: list[str],
 ) -> list[Job]:
-    """Fetch a small set of jobs that could plausibly be duplicates."""
+    """Stored jobs that share an id or a URL with a new posting."""
     conditions = [Job.dedup_key == dedup_key]
     if platform_slug and external_job_id:
         conditions.append(
             (Job.platform_slug == platform_slug) & (Job.external_job_id == external_job_id)
         )
-    if canonical_url:
-        conditions.append(Job.canonical_url == canonical_url)
-    if content_hash:
-        conditions.append(Job.content_hash == content_hash)
-    if normalized_company:
-        conditions.append(Job.normalized_company == normalized_company)
+    if canonical_urls:
+        conditions.append(Job.canonical_url.in_(canonical_urls))
 
     from sqlalchemy import or_
 
@@ -158,30 +154,37 @@ async def recent_jobs(session: AsyncSession, hours: int = 24, limit: int = 25) -
     return list(rows.scalars())
 
 
-async def jobs_pending_post(session: AsyncSession, min_score: float, limit: int = 25) -> list[Job]:
+async def jobs_pending_post(session: AsyncSession, min_score: float) -> list[Job]:
     rows = await session.execute(
         select(Job)
         .where(
             Job.posted_to_discord.is_(False),
             Job.status == JobStatus.active,
             Job.relevance_score >= min_score,
+            # New-grad roles are collected for the published listing only.
+            func.coalesce(Job.employment_type, "") != NEW_GRAD,
         )
         .order_by(Job.relevance_score.desc())
-        .limit(limit)
     )
     return list(rows.scalars())
 
 
-async def jobs_for_publication(
-    session: AsyncSession, min_score: float, limit: int = 200
-) -> list[Job]:
-    """Open, relevant jobs for an external listing, newest first."""
+async def jobs_for_publication(session: AsyncSession, min_score: float) -> list[Job]:
+    """Every open, relevant job for an external listing, newest first.
+
+    Deliberately has no limit. The old one (200) sat on every published listing
+    for months, so the count said nothing and open roles fell off the end.
+    """
     rows = await session.execute(
         select(Job)
         .where(Job.status == JobStatus.active, Job.relevance_score >= min_score)
         .order_by(Job.first_seen_at.desc(), Job.relevance_score.desc())
-        .limit(limit)
     )
+    return list(rows.scalars())
+
+
+async def active_jobs(session: AsyncSession) -> list[Job]:
+    rows = await session.execute(select(Job).where(Job.status == JobStatus.active))
     return list(rows.scalars())
 
 
@@ -219,6 +222,27 @@ async def is_company_ignored(session: AsyncSession, guild_id: int, normalized_co
         )
     )
     return (rows.scalar() or 0) > 0
+
+
+# --- Source health -------------------------------------------------------- #
+async def record_source_result(session: AsyncSession, name: str, error: str | None) -> None:
+    """Store the outcome of one fetch. `error` None means it succeeded."""
+    now = datetime.now(UTC)
+    row = await session.get(SourceHealth, name)
+    if row is None:
+        row = SourceHealth(name=name)
+        session.add(row)
+    row.ok = error is None
+    if error is None:
+        row.last_success_at = now
+    else:
+        row.last_error_at = now
+        row.last_error = error
+
+
+async def source_health(session: AsyncSession, names: list[str]) -> dict[str, SourceHealth]:
+    rows = await session.execute(select(SourceHealth).where(SourceHealth.name.in_(names)))
+    return {row.name: row for row in rows.scalars()}
 
 
 # --- Scan runs ------------------------------------------------------------ #

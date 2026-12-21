@@ -64,6 +64,12 @@ class Settings(BaseSettings):
         "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/"
         "dev/.github/scripts/listings.json"
     )
+    # SimplifyJobs new-grad feed, same shape. Empty string turns it off. These
+    # roles are published to the README but not posted to Discord.
+    github_new_grad_listings_url: str = (
+        "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/"
+        "dev/.github/scripts/listings.json"
+    )
     # Only ingest postings posted within this window; 0 disables the cutoff.
     github_listings_lookback_days: int = 30
     github_listings_categories: Annotated[list[str], NoDecode] = Field(
@@ -82,7 +88,6 @@ class Settings(BaseSettings):
     github_publish_path: str = "README.md"
     github_publish_branch: str = "main"
     github_publish_title: str = "Software Engineering Internships"
-    github_publish_limit: int = 200
 
     # --- Quotas / budgets ---
     daily_search_budget: int = 1000

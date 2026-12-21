@@ -10,7 +10,7 @@ from __future__ import annotations
 
 import re
 
-from selectolax.parser import HTMLParser
+from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from jobbot.parsing.jsonld import extract_jobposting
 from jobbot.parsing.models import ExtractedJob, PageFetch

@@ -19,12 +19,13 @@ cheap pre-filter.
 from __future__ import annotations
 
 import json
-from datetime import UTC, datetime
+from datetime import UTC, datetime, timedelta
 from urllib.parse import urlsplit
 
 import httpx
 
 from jobbot.logging import get_logger
+from jobbot.parsing.identity import identity_key, job_id_from_url
 from jobbot.parsing.models import ExtractedJob
 from jobbot.parsing.term import parse_internship_term
 from jobbot.parsing.url import canonicalize_url
@@ -53,13 +54,9 @@ def _location(record: dict) -> str | None:
     locations = record.get("locations")
     if not isinstance(locations, list):
         return None
-    clean = [loc for loc in locations if isinstance(loc, str) and loc.strip()]
-    if not clean:
-        return None
-    joined = "; ".join(clean[:3])
-    if len(clean) > 3:
-        joined += f" (+{len(clean) - 3} more)"
-    return joined
+    # ";" separates locations downstream, so it cannot appear inside one.
+    clean = [loc.replace(";", ",").strip() for loc in locations if isinstance(loc, str)]
+    return "; ".join(dict.fromkeys(loc for loc in clean if loc)) or None
 
 
 def _remote_status(record: dict) -> str | None:
@@ -106,7 +103,27 @@ def _http_url(record: dict) -> str | None:
     return url
 
 
-def listing_to_job(record: dict, registry: PlatformRegistry | None = None) -> ExtractedJob | None:
+def _meta(record: dict) -> dict:
+    """Feed facts the published listing filters on."""
+
+    def strings(key: str) -> list[str]:
+        value = record.get(key)
+        return [v for v in value if isinstance(v, str)] if isinstance(value, list) else []
+
+    category = record.get("category")
+    return {
+        "category": category if isinstance(category, str) else None,
+        "degrees": strings("degrees"),
+        "terms": strings("terms"),
+    }
+
+
+def listing_to_job(
+    record: dict,
+    registry: PlatformRegistry | None = None,
+    *,
+    employment_type: str = "INTERN",
+) -> ExtractedJob | None:
     """Map one feed record to an ExtractedJob. Returns None if unusable."""
     url = _http_url(record)
     title = record.get("title")
@@ -127,13 +144,16 @@ def listing_to_job(record: dict, registry: PlatformRegistry | None = None) -> Ex
         location=_location(record),
         remote_status=_remote_status(record),
         internship_term=_term(record),
-        employment_type="INTERN",
+        employment_type=employment_type,
         posting_date=_posted_at(record),
-        external_job_id=record.get("id") if isinstance(record.get("id"), str) else None,
+        # The feed's own "id" is a UUID it made up. The employer's id is in the
+        # URL, and it is the one that search results and the ATS APIs share.
+        external_job_id=job_id_from_url(url),
         platform_slug=platform_slug,
         is_expired=not record.get("active", True),
         source=SOURCE_NAME,
         raw=record,
+        source_meta=_meta(record),
     )
 
 
@@ -158,8 +178,6 @@ def is_candidate(
 class GitHubListingsSource:
     """Fetches and filters a SimplifyJobs-style listings.json feed."""
 
-    name = SOURCE_NAME
-
     def __init__(
         self,
         client: httpx.AsyncClient,
@@ -168,6 +186,8 @@ class GitHubListingsSource:
         categories: tuple[str, ...] | list[str] = DEFAULT_CATEGORIES,
         lookback_days: int = 30,
         registry: PlatformRegistry | None = None,
+        name: str = SOURCE_NAME,
+        employment_type: str = "INTERN",
     ) -> None:
         if urlsplit(url).scheme.lower() != "https":
             raise ValueError("listings URL must be https")
@@ -176,56 +196,84 @@ class GitHubListingsSource:
         self._categories = tuple(categories)
         self._lookback_days = lookback_days
         self._registry = registry or PlatformRegistry.default()
+        self._employment_type = employment_type
         self._etag: str | None = None
+        self.name = name
+        # Outcome of the latest fetch(). A failure still returns [] so one bad
+        # feed cannot stop a scan, but it has to be told apart from "no news".
+        self.last_error: str | None = None
+        # Open postings older than the lookback window: too old to be news, but
+        # already stored ones are refreshed from them.
+        self.older_jobs: list[ExtractedJob] = []
+        # Identity keys the feed lists as closed, and lists nowhere as open.
+        # Kept over a 304, because an unchanged feed closes the same roles.
+        self.closed_keys: frozenset[str] = frozenset()
+
+    def _failed(self, event: str, error: str) -> list[ExtractedJob]:
+        self.last_error = error
+        log.warning(event, source=self.name, error=error)
+        return []
 
     async def fetch(self) -> list[ExtractedJob]:
+        self.last_error = None
+        self.older_jobs = []
+        headers = {"Accept": "application/json"}
+        if self._etag:
+            headers["If-None-Match"] = self._etag
         try:
-            headers = {"Accept": "application/json"}
-            if self._etag:
-                headers["If-None-Match"] = self._etag
             resp = await self._client.get(self._url, headers=headers)
         except httpx.HTTPError as exc:
-            log.warning("listings_fetch_failed", source=self.name, error=str(exc))
-            return []
+            return self._failed("listings_fetch_failed", type(exc).__name__)
 
         if resp.status_code == 304:
             log.info("listings_unchanged", source=self.name)
             return []
         if resp.status_code >= 400:
-            log.warning("listings_http_error", source=self.name, status=resp.status_code)
-            return []
-
-        self._etag = resp.headers.get("ETag") or self._etag
+            return self._failed("listings_http_error", f"HTTP {resp.status_code}")
 
         try:
             records = json.loads(resp.content)
-        except (json.JSONDecodeError, ValueError) as exc:
-            log.warning("listings_parse_failed", source=self.name, error=str(exc))
-            return []
-        if not isinstance(records, list):
-            log.warning("listings_unexpected_shape", source=self.name)
-            return []
+        except ValueError:
+            return self._failed("listings_parse_failed", "invalid JSON")
+        if not isinstance(records, list) or not any(isinstance(r, dict) for r in records):
+            return self._failed("listings_unexpected_shape", "unexpected response shape")
+
+        # Remember the ETag only for a body that parsed. Storing it earlier would
+        # turn a broken download into a 304 "unchanged" on every later scan.
+        self._etag = resp.headers.get("ETag")
 
         cutoff = None
         if self._lookback_days > 0:
-            cutoff = datetime.now(UTC).timestamp() - self._lookback_days * 86400
-            cutoff = datetime.fromtimestamp(cutoff, UTC)
+            cutoff = datetime.now(UTC) - timedelta(days=self._lookback_days)
 
         jobs: list[ExtractedJob] = []
+        open_keys: set[str | None] = set()
+        closed_keys: set[str] = set()
         for record in records:
             if not isinstance(record, dict):
                 continue
-            if not is_candidate(record, categories=self._categories, cutoff=cutoff):
+            key = identity_key(_http_url(record))
+            if not record.get("active") or not record.get("is_visible"):
+                if key:
+                    closed_keys.add(key)
                 continue
-            job = listing_to_job(record, self._registry)
-            if job is not None:
-                jobs.append(job)
+            open_keys.add(key)
+            if not is_candidate(record, categories=self._categories, cutoff=None):
+                continue
+            job = listing_to_job(record, self._registry, employment_type=self._employment_type)
+            if job is None:
+                continue
+            recent = is_candidate(record, categories=self._categories, cutoff=cutoff)
+            (jobs if recent else self.older_jobs).append(job)
+        self.closed_keys = frozenset(closed_keys - open_keys)
 
         log.info(
             "listings_fetched",
             source=self.name,
             total=len(records),
             candidates=len(jobs),
+            older=len(self.older_jobs),
+            closed=len(self.closed_keys),
             lookback_days=self._lookback_days,
         )
         return jobs
