@@ -40,6 +40,14 @@ SOFTWARE_INDICATORS: frozenset[str] = frozenset(
         "programming",
         "web developer",
         "qa automation",
+        "compiler",
+        "compilers",
+        "database",
+        "databases",
+        "distributed systems",
+        "member of technical staff",
+        "programmer",
+        "web development",
     }
 )
 

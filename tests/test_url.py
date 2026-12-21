@@ -31,7 +31,14 @@ def test_significant_query_params_are_sorted_and_kept():
     assert out.endswith("?a=1&b=2")
 
 
-def test_strip_tracking_preserves_gh_jid_on_greenhouse():
-    q = strip_tracking_params("gh_jid=999&utm_source=x", host="boards.greenhouse.io")
-    assert "gh_jid=999" in q
-    assert "utm_source" not in q
+def test_strip_tracking_preserves_gh_jid():
+    q = strip_tracking_params("gh_jid=999&utm_source=x")
+    assert q == "gh_jid=999"
+
+
+def test_gh_jid_survives_on_a_company_careers_site():
+    """It is the only thing that tells 40 Waymo roles apart."""
+    a = canonicalize_url("https://careers.withwaymo.com/jobs?gh_jid=1&gh_src=x")
+    b = canonicalize_url("https://careers.withwaymo.com/jobs?gh_jid=2")
+    assert a == "https://careers.withwaymo.com/jobs?gh_jid=1"
+    assert a != b

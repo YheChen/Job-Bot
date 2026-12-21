@@ -1,4 +1,4 @@
-"""ScanService — the orchestrator that ties the whole pipeline together.
+"""ScanService: the orchestrator that ties the whole pipeline together.
 
 A scan:
   1. Acquires a Postgres advisory lock (mutual exclusion; only one scan at once).
@@ -6,6 +6,7 @@ A scan:
   3. Runs each query through the SearchManager (provider fallback + quotas).
   4. Extracts, dedups, scores, and persists each result.
   5. Expiration-checks and posts the fresh, high-scoring jobs to Discord.
+  6. Verifies every open job with the employer's ATS and publishes the listing.
 
 Network I/O is done outside DB transactions; the advisory lock is held on a
 dedicated connection for the scan's duration.
@@ -30,15 +31,22 @@ from jobbot.db.models import (
 from jobbot.db.session import get_sessionmaker
 from jobbot.dedup import detector as dd
 from jobbot.expiration.checker import ExpirationChecker
+from jobbot.listing.ats import ATSVerifier
+from jobbot.listing.build import SourceStatus, build_listing
+from jobbot.listing.canada import is_target_canada
 from jobbot.logging import get_logger
 from jobbot.parsing.extractor import JobExtractor
 from jobbot.parsing.fetcher import PageFetcher
+from jobbot.parsing.identity import identity_key
+from jobbot.parsing.models import NEW_GRAD
 from jobbot.parsing.term import parse_internship_term
+from jobbot.parsing.url import canonicalize_url_dropping_embed_ids
 from jobbot.platforms.registry import PlatformRegistry
 from jobbot.publishers.github_readme import GitHubReadmePublisher
 from jobbot.queries.generator import QueryGenConfig, build_queries, select_batch
+from jobbot.scoring.locations import match_location
 from jobbot.scoring.relevance import ScoringPrefs, score_job
-from jobbot.search.manager import SearchManager
+from jobbot.search.manager import SearchManager, publishable_error
 from jobbot.services import job_service
 from jobbot.sources.github_listings import GitHubListingsSource
 
@@ -48,6 +56,11 @@ log = get_logger(__name__)
 # delivered. Only those are marked posted, so a failed send is retried next
 # scan instead of being silently dropped.
 Poster = Callable[[int, list[int]], Awaitable[dict[int, int]]]
+
+SEARCH_SOURCE = "search"
+NEW_GRAD_SOURCE = "github_new_grad_listings"
+# Discord deliveries per scan, so a backlog trickles out instead of flooding.
+_POSTS_PER_SCAN = 25
 
 
 class ScanReport(BaseModel):
@@ -105,6 +118,18 @@ class ScanService:
                     registry=registry,
                 )
             ]
+            if self._settings.github_new_grad_listings_url:
+                self._listing_sources.append(
+                    GitHubListingsSource(
+                        self._client,
+                        url=self._settings.github_new_grad_listings_url,
+                        categories=self._settings.github_listings_categories,
+                        lookback_days=self._settings.github_listings_lookback_days,
+                        registry=registry,
+                        name=NEW_GRAD_SOURCE,
+                        employment_type=NEW_GRAD,
+                    )
+                )
         return self._listing_sources
 
     @staticmethod
@@ -204,6 +229,7 @@ class ScanService:
                 report.jobs_new += new
                 report.listing_candidates = seen
 
+            query_errors: list[Exception] = []
             for gq in batch:
                 try:
                     found, new, relevant = await self._process_query(
@@ -214,8 +240,17 @@ class ScanService:
                     report.jobs_new += new
                 except Exception as exc:  # noqa: BLE001 - one bad query shouldn't kill the scan
                     log.error("query_failed", query=gq.text, error=str(exc))
+                    query_errors.append(exc)
+            if batch:
+                await self._record_source(
+                    SEARCH_SOURCE,
+                    f"{len(query_errors)} of {len(batch)} queries failed "
+                    f"({publishable_error(query_errors[-1])})"
+                    if query_errors
+                    else None,
+                )
 
-            posted = await self._post_pending(guild_id, prefs.min_score, expiration)
+            posted = await self._post_pending(guild_id, prefs, expiration)
             report.jobs_posted = posted
             report.published = await self._publish(prefs.min_score)
         except Exception as exc:  # noqa: BLE001
@@ -312,9 +347,14 @@ class ScanService:
                 dedup_key=key,
                 platform_slug=extracted.platform_slug,
                 external_job_id=extracted.external_job_id,
-                normalized_company=ncompany,
-                canonical_url=extracted.canonical_url,
-                content_hash=chash,
+                canonical_urls=[
+                    url
+                    for url in (
+                        extracted.canonical_url,
+                        canonicalize_url_dropping_embed_ids(extracted.canonical_url or ""),
+                    )
+                    if url
+                ],
             )
             existing_like = [
                 dd.ExistingJobLike(
@@ -346,11 +386,13 @@ class ScanService:
                 scored.is_internship
                 and scored.is_software
                 and not scored.negatives
-                and scored.location_ok
+                and (scored.location_ok or is_target_canada(extracted.location))
             ):
                 # Only persist genuine internships that clear every gate,
-                # including the optional location filter — otherwise a
-                # filtered-out job would still bloat the database.
+                # including the optional location filter, or a filtered-out job
+                # would still bloat the database. Canadian target cities always
+                # pass because the published listing has a section for them;
+                # _post_pending applies the guild's own filter again.
                 await self._insert_job(
                     session,
                     extracted,
@@ -376,7 +418,10 @@ class ScanService:
                 jobs = await source.fetch()
             except Exception as exc:  # noqa: BLE001 - one bad feed must not kill the scan
                 log.error("listing_source_failed", source=source.name, error=str(exc))
+                await self._record_source(source.name, type(exc).__name__)
                 continue
+            await self._record_source(source.name, source.last_error)
+            await self._refresh_older(source.older_jobs)
             seen += len(jobs)
             for extracted in jobs:
                 try:
@@ -421,6 +466,7 @@ class ScanService:
             internship_term=term,
             salary=extracted.salary,
             description=extracted.description,
+            source_meta=extracted.source_meta,
             posted_at=extracted.posting_date,
             status=JobStatus.expired if extracted.is_expired else JobStatus.active,
             relevance_score=scored.score,
@@ -441,6 +487,51 @@ class ScanService:
         for cat in scored.categories:
             session.add(JobCategory(job_id=job.id, category=cat))
 
+    @staticmethod
+    def _refresh_from_feed(job: Job, extracted) -> None:
+        """Bring a stored job up to date with what a source says now."""
+        job.last_seen_at = datetime.now(UTC)
+        # Rows stored before gh_jid was kept point at a generic careers page.
+        if extracted.canonical_url and job.canonical_url == canonicalize_url_dropping_embed_ids(
+            extracted.canonical_url
+        ):
+            job.canonical_url = extracted.canonical_url
+        if extracted.external_job_id:
+            job.external_job_id = extracted.external_job_id
+        if extracted.source_meta is not None:
+            # Feed records are complete; a scraped page often names one city.
+            job.source_meta = extracted.source_meta
+            job.location = extracted.location or job.location
+
+    async def _refresh_older(self, older: list) -> None:
+        """Refresh stored jobs from feed entries outside the lookback window.
+
+        New ones are not inserted. Without this, a role keeps whatever location
+        and term it was first stored with for as long as it stays open.
+        """
+        if not older:
+            return
+        async with get_sessionmaker()() as session:
+            stored: dict[str, Job] = {}
+            for job in await repo.active_jobs(session):
+                stored[identity_key(job.canonical_url) or ""] = job
+            for extracted in older:
+                job = stored.get(identity_key(extracted.canonical_url) or "-")
+                if job is None:
+                    # pop: one old row can stand for only one of the jobs that
+                    # used to share its URL.
+                    old_url = canonicalize_url_dropping_embed_ids(extracted.canonical_url)
+                    if old_url != extracted.canonical_url:
+                        job = stored.pop(identity_key(old_url) or "-", None)
+                if job is not None:
+                    self._refresh_from_feed(job, extracted)
+            await session.commit()
+
+    async def _record_source(self, name: str, error: str | None) -> None:
+        async with get_sessionmaker()() as session:
+            await repo.record_source_result(session, name, error)
+            await session.commit()
+
     async def _touch_existing(
         self, session, dedup_key_val, extracted, raw_url, query_id, provider
     ) -> None:
@@ -449,7 +540,7 @@ class ScanService:
         job = await repo.get_job_by_dedup_key(session, dedup_key_val)
         if job is None:
             return
-        job.last_seen_at = datetime.now(UTC)
+        self._refresh_from_feed(job, extracted)
 
         new_chash = dd.content_hash(extracted)
         if job.content_hash and new_chash != job.content_hash:
@@ -487,13 +578,18 @@ class ScanService:
             )
 
     # ------------------------------------------------------------------ #
-    async def _post_pending(self, guild_id, min_score, expiration) -> int:
+    async def _post_pending(self, guild_id, prefs: ScoringPrefs, expiration) -> int:
         maker = get_sessionmaker()
         posted_ids: list[int] = []
 
         async with maker() as session:
-            pending = await repo.jobs_pending_post(session, min_score)
-            for job in pending:
+            pending = [
+                job
+                for job in await repo.jobs_pending_post(session, prefs.min_score)
+                if not prefs.require_location
+                or match_location(job.location or job.title, prefs.locations)
+            ]
+            for job in pending[:_POSTS_PER_SCAN]:
                 # Expiration re-check right before posting.
                 result = await expiration.check(job.canonical_url)
                 job.last_checked_at = datetime.now(UTC)
@@ -561,6 +657,11 @@ class ScanService:
                 self._publishers = []
         return self._publishers
 
+    def _source_names(self) -> list[str]:
+        """Sources that a scan is configured to fetch."""
+        names = [source.name for source in self._listing_sources or []]
+        return names + ([SEARCH_SOURCE] if self._settings.max_queries_per_scan > 0 else [])
+
     async def _publish(self, min_score: float) -> bool:
         """Mirror the open listing to external destinations. Never raises."""
         publishers = self._build_publishers()
@@ -569,14 +670,40 @@ class ScanService:
 
         maker = get_sessionmaker()
         async with maker() as session:
-            jobs = await repo.jobs_for_publication(
-                session, min_score, limit=self._settings.github_publish_limit
+            jobs = await repo.jobs_for_publication(session, min_score)
+            names = self._source_names()
+            health = await repo.source_health(session, names)
+        statuses = [
+            SourceStatus(name, row.ok, row.last_success_at, None if row.ok else row.last_error)
+            if (row := health.get(name))
+            else SourceStatus(name, ok=False, error="has not run yet")
+            for name in names
+        ]
+        closed: set[str] = set()
+        for source in self._listing_sources or []:
+            closed |= source.closed_keys
+        try:
+            listing = await build_listing(
+                jobs,
+                verifier=ATSVerifier(self._client),
+                sources=statuses,
+                closed_links=closed,
             )
+        except Exception as exc:  # noqa: BLE001 - publishing must not abort a scan
+            log.error("listing_build_failed", error=str(exc))
+            return False
+        log.info(
+            "listing_built",
+            candidates=len(jobs),
+            rows=len(listing.rows),
+            dropped=dict(listing.dropped),
+            failures=listing.failures,
+        )
 
         wrote = False
         for publisher in publishers:
             try:
-                wrote |= await publisher.publish(jobs)
+                wrote |= await publisher.publish(listing)
             except Exception as exc:  # noqa: BLE001 - publishing must not abort a scan
                 log.error("publish_error", publisher=publisher.name, error=str(exc))
         return wrote

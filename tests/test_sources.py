@@ -7,6 +7,7 @@ from pathlib import Path
 import httpx
 import pytest
 
+from jobbot.parsing.identity import identity_key
 from jobbot.parsing.term import parse_internship_term
 from jobbot.platforms.registry import PlatformRegistry
 from jobbot.scoring.relevance import score_job
@@ -112,7 +113,9 @@ def test_maps_greenhouse_listing(records, registry):
     assert job.platform_slug == "greenhouse"  # resolved from the URL
     assert job.employment_type == "INTERN"
     assert job.source == "github_listings"
-    assert job.external_job_id == rec["id"]
+    # The employer's id from the URL, not the UUID the feed made up.
+    assert job.external_job_id != rec["id"]
+    assert job.external_job_id in rec["url"]
     assert not job.is_expired
     assert job.posting_date is not None and job.posting_date.tzinfo is not None
 
@@ -142,15 +145,15 @@ def test_multiple_terms_picks_first_parseable(registry):
     assert listing_to_job(rec, registry).internship_term == "Summer 2027"
 
 
-def test_many_locations_are_truncated(registry):
+def test_every_location_is_kept(registry):
     rec = {
         "url": "https://jobs.lever.co/acme/1",
         "title": "SWE Intern",
-        "locations": ["A", "B", "C", "D", "E"],
+        "locations": [f"City {n}, ON, Canada" for n in range(40)],
         "active": True,
     }
     loc = listing_to_job(rec, registry).location
-    assert loc == "A; B; C (+2 more)"
+    assert loc.split("; ") == rec["locations"]
 
 
 def test_remote_location_sets_remote_status(registry):
@@ -240,7 +243,9 @@ async def test_fetch_returns_empty_on_http_error():
         return httpx.Response(500, text="boom")
 
     async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
-        assert await GitHubListingsSource(client).fetch() == []
+        source = GitHubListingsSource(client)
+        assert await source.fetch() == []
+        assert source.last_error == "HTTP 500"
 
 
 async def test_fetch_returns_empty_on_transport_error():
@@ -272,3 +277,35 @@ async def test_fetch_tolerates_non_dict_entries():
 def test_non_https_feed_url_rejected():
     with pytest.raises(ValueError, match="https"):
         GitHubListingsSource(httpx.AsyncClient(), url="http://example.com/listings.json")
+
+
+async def test_error_clears_after_a_good_fetch_and_a_bad_body_keeps_no_etag(records):
+    """A broken body used to store its ETag, so every later scan got a 304."""
+    bodies = [b"{not json", json.dumps(records).encode()]
+    seen: list[str | None] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        seen.append(request.headers.get("if-none-match"))
+        return httpx.Response(200, content=bodies.pop(0), headers={"ETag": '"v1"'})
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
+        source = GitHubListingsSource(client, lookback_days=0)
+        assert await source.fetch() == []
+        assert source.last_error == "invalid JSON"
+        assert len(await source.fetch()) == 3
+        assert source.last_error is None
+    assert seen == [None, None]
+
+
+async def test_closed_and_older_records_are_reported_separately(records):
+    payload = json.dumps(records).encode()
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(200, content=payload)
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(handler)) as client:
+        source = GitHubListingsSource(client, lookback_days=1)
+        assert await source.fetch() == [], "fixture dates are older than a day"
+    assert len(source.older_jobs) == 3
+    inactive = [r for r in records if not r["active"]]
+    assert source.closed_keys == {identity_key(r["url"]) for r in inactive}

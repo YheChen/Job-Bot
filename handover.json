@@ -1,7 +1,7 @@
 {
   "_purpose": "Durable session-handover context for the Job Bot project. Update this file when compacting chat history so a fresh session can resume without re-deriving decisions. Keep it factual and current; prune anything stale. Update 'last_updated' and append to 'changelog' on each edit.",
   "schema_version": "1.0",
-  "last_updated": "2026-09-02",
+  "last_updated": "2026-12-21",
   "project": {
     "name": "jobbot",
     "description": "Discord bot that discovers software-engineering internships via a configurable search API (Serper/Bing/Brave/Google PSE), extracts + de-duplicates + relevance-filters postings across major ATS platforms, and posts them to Discord as embeds with action buttons.",
@@ -30,7 +30,7 @@
   ],
   "current_state": {
     "branch": "master (clean)",
-    "tests": "255 passing (pytest)",
+    "tests": "366 passing (pytest)",
     "db_schema": "15 tables. 0001_initial uses metadata.create_all (NOT a frozen snapshot); 0002 adds the platform-priority columns and is idempotent-by-inspection to survive both fresh and existing databases.",
     "lint": "ruff clean; ruff format applied across codebase (ruff 0.15.21)",
     "deployment_status": "LIVE on the ThinkPad since 2026-08-08 (docker-compose.prod.yml). Scans run every 6h and the pipeline works; the post channel was unset until 2026-08-17, so ~684 jobs queued up unposted. Delivery is capped at 25/scan.",
@@ -53,6 +53,13 @@
       "#16 Publish listings into a README section",
       "#17 Split docs into DOCS.md; README.md is the listings page"
     ]
+  },
+  "published_listing": {
+    "pipeline": "src/jobbot/listing/: closed in feed > role filter > dedupe by employer id > ATS check > term. Every drop is counted in jobs.json under 'dropped'. No row cap.",
+    "freshness": "'last updated' is the oldest last-success across all sources (source_health table, migration 0004), so a failing source freezes it.",
+    "dedupe": "Identity is the employer job id or normalized link (parsing/identity.py). Never company+title: it merged different teams' openings.",
+    "scheduler": "There is no scheduled GitHub workflow. The bot on the ThinkPad scans every 6h and commits through the API; merges take effect only after a rebuild there.",
+    "preview": "python scripts/build_listing.py --out DIR"
   },
   "discovery_paths": {
     "search": "SearchProvider (Serper/Bing/Brave/Google PSE) over generated site: queries \u2014 consumes API quota.",
@@ -109,7 +116,7 @@
     "User's guild still needs `/jobs set-locations locations:\"Bay Area, Toronto, Seattle, NYC, Redmond\" required:True` after deploying #11 \u2014 the filter is opt-in per guild and their existing row has require_location=false.",
     "Deploy to the ThinkPad home server via DEPLOY.md Path A (Docker Compose) \u2014 this is the first REAL run; watch how extraction/scoring behave on live ATS pages. Consider GITHUB_LISTINGS_LOOKBACK_DAYS=3 for the first scan so the feed backlog does not trickle out 25/scan.",
     "Optional: enable GitHub branch protection on master requiring the 'test' status check (must be toggled in GitHub Settings > Branches; cannot be set via CLI here).",
-    "KNOWN BUGS still open (all verified, none fixed yet): (1) normalize_title truncates at the first ' - ', so distinct roles at one company collapse to one dedup key and only one is ever posted (e.g. Notion 'SWE Intern - Summer 2027' vs '- Winter 2027'); (2) /jobs pause writes the flag but nothing reads it at scan time; (3) no on_guild_join handler, so a server joined after startup gets no scheduled scans until restart; (4) importing jobbot.platforms.* before jobbot.parsing.* raises ImportError (circular import); (5) APScheduler jobs have no misfire_grace_time, so a run whose fire time passes while the host is suspended is skipped entirely.",
+    "KNOWN BUGS still open (all verified, none fixed yet): (2) /jobs pause writes the flag but nothing reads it at scan time; (3) no on_guild_join handler, so a server joined after startup gets no scheduled scans until restart; (4) importing jobbot.platforms.* before jobbot.parsing.* raises ImportError (circular import); (5) APScheduler jobs have no misfire_grace_time, so a run whose fire time passes while the host is suspended is skipped entirely.",
     "Scorer precision: 'Business Systems Analyst Intern', 'Front-End AI Marketing Co-op' etc. score 0.9+ because systems/AI/data/front-end count as software indicators. Needs a role-noun requirement (engineer/developer/programmer), not just a software-adjacent token. Mitigable now via /jobs set-negative-keywords (which works as of PR #8).",
     "Consider Playwright path for Workday/Oracle/SuccessFactors postings if JSON-LD extraction returns empty over plain HTTP.",
     "Consider a live-API integration test (skipped unless a key env var is set) to catch ATS HTML changes."

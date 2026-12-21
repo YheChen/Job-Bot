@@ -1,12 +1,9 @@
-"""Render discovered jobs as a Markdown listing table.
-
-Output mirrors the SimplifyJobs-style internship READMEs: one row per open
-role with a direct application link.
+"""Render the listing as a Markdown section and as jobs.json.
 
 Everything here is pure so it can be unit-tested without network or database.
 
 Cell contents come from third-party feeds and scraped pages, and the result is
-published to a public repository — so every value is escaped. Pipes would break
+published to a public repository, so every value is escaped. Pipes would break
 the table, newlines would split rows, and raw brackets/HTML could inject markup
 into someone else's README.
 """
@@ -14,12 +11,13 @@ into someone else's README.
 from __future__ import annotations
 
 import hashlib
+import json
 import re
 from collections.abc import Sequence
 from datetime import UTC, datetime
 
-# Marker used to detect whether the *content* changed, independent of the
-# "last updated" line — otherwise every run would produce a commit.
+from jobbot.listing.build import Listing, ListingRow
+
 # When these markers are present in the target file, only the region between
 # them is replaced. That lets the listing live inside a hand-written README
 # (GitHub only renders a file named README, so the table has to go there) while
@@ -27,25 +25,32 @@ from datetime import UTC, datetime
 SECTION_BEGIN = "<!-- jobbot:begin -->"
 SECTION_END = "<!-- jobbot:end -->"
 
+# Digest of what was published, so an identical listing makes no commit.
 _HASH_MARKER = "<!-- jobbot:content-hash="
 _HASH_RE = re.compile(re.escape(_HASH_MARKER) + r"([0-9a-f]{8,64})\s*-->")
 
 _CONTROL_CHARS = re.compile(r"[\x00-\x1f\x7f]")
 _MD_SPECIALS = re.compile(r"([\\`*_\[\]])")
 
-_MAX_CELL = 120
+EMPTY_CELL = "Unknown"
+UNVERIFIED = "UNVERIFIED"
+_TABLE_HEAD = (
+    "| Company | Role | Location | Term | Application | Age |",
+    "| --- | --- | --- | --- | --- | --- |",
+)
 
 
-def escape_cell(value: str | None, limit: int = _MAX_CELL) -> str:
-    """Make an arbitrary string safe inside a Markdown table cell."""
-    if not value:
-        return "—"
-    text = _CONTROL_CHARS.sub(" ", str(value))
-    text = re.sub(r"\s+", " ", text).strip()
+def clean_text(value: str | None) -> str:
+    """Collapse whitespace and control characters; plain hyphens for em dashes."""
+    text = _CONTROL_CHARS.sub(" ", value or "").replace("\u2014", "-")
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def escape_cell(value: str | None) -> str:
+    """Make an arbitrary string safe inside a Markdown table cell. Never cuts it."""
+    text = clean_text(value)
     if not text:
-        return "—"
-    if len(text) > limit:
-        text = text[: limit - 1].rstrip() + "…"
+        return EMPTY_CELL
     # Angle brackets become entities so no raw HTML can reach the rendered
     # page; the remaining Markdown specials are backslash-escaped; pipes last
     # because an unescaped one would split the table row.
@@ -61,116 +66,179 @@ def safe_url(url: str | None) -> str | None:
     url = url.strip()
     if not url.lower().startswith(("http://", "https://")):
         return None
-    if any(ch in url for ch in " \n\r\t<>"):
+    if any(ch in url for ch in " \n\r\t<>|"):
         return None
     return url
 
 
-def _age(job) -> str:
-    # Accepts either a DB Job (posted_at/first_seen_at) or an ExtractedJob
-    # (posting_date), so the renderer works before persistence too.
-    stamp = (
-        getattr(job, "posted_at", None)
-        or getattr(job, "posting_date", None)
-        or getattr(job, "first_seen_at", None)
-    )
-    if stamp is None:
-        return "—"
-    if stamp.tzinfo is None:
-        stamp = stamp.replace(tzinfo=UTC)
-    days = max(0, (datetime.now(UTC) - stamp).days)
+def _utc(stamp: datetime) -> datetime:
+    # SQLite hands back naive datetimes; everything stored is UTC.
+    return stamp.astimezone(UTC) if stamp.tzinfo else stamp.replace(tzinfo=UTC)
+
+
+def format_stamp(stamp: datetime | None) -> str:
+    return f"{_utc(stamp):%Y-%m-%d %H:%M} UTC" if stamp else "never"
+
+
+def _age(row: ListingRow, now: datetime) -> str:
+    days = row.age_days(now)
+    if days is None:
+        return EMPTY_CELL
     return "today" if days == 0 else f"{days}d"
 
 
-def _row(job) -> str:
-    url = safe_url(getattr(job, "canonical_url", None))
-    apply_cell = f"[Apply](<{url}>)" if url else "—"
+def _table_row(row: ListingRow, now: datetime) -> str:
+    url = safe_url(row.url)
+    apply_cell = f"[Apply](<{url}>)" if url else "No link"
+    if not row.verified:
+        apply_cell += f" {UNVERIFIED}"
     return (
-        f"| {escape_cell(getattr(job, 'company', None), 60)} "
-        f"| {escape_cell(getattr(job, 'title', None))} "
-        f"| {escape_cell(getattr(job, 'location', None), 60)} "
-        f"| {escape_cell(getattr(job, 'internship_term', None), 30)} "
-        f"| {apply_cell} "
-        f"| {_age(job)} |"
+        f"| {escape_cell(row.company)} | {escape_cell(row.title)} "
+        f"| {escape_cell('; '.join(row.locations))} | {escape_cell(row.term)} "
+        f"| {apply_cell} | {_age(row, now)} |"
     )
 
 
-def content_hash(jobs: Sequence) -> str:
-    """Digest of the rendered rows only — excludes the timestamp."""
-    basis = "\n".join(_row(job) for job in jobs)
-    return hashlib.sha256(basis.encode()).hexdigest()[:16]
+def _count(rows: Sequence[ListingRow]) -> str:
+    return f"{len(rows)} open role{'' if len(rows) == 1 else 's'}"
+
+
+def header_line(listing: Listing) -> str:
+    return f"_{_count(listing.rows)} · last updated {format_stamp(listing.last_updated)}_"
+
+
+def _failure_lines(listing: Listing) -> list[str]:
+    if not listing.failures:
+        return [f"_Source failures: none ({len(listing.sources)} sources checked)_"]
+    lines = ["> **Source failures in the last run.** Some roles may be missing or out of date."]
+    for source in listing.sources:
+        if not source.ok:
+            lines.append(
+                f"> - {escape_cell(source.name)}: {escape_cell(source.error or 'failed')} "
+                f"(last success: {format_stamp(source.last_success_at)})"
+            )
+    lines += [f"> - {escape_cell(error)}" for error in listing.verification_errors]
+    return lines
+
+
+def _section_table(heading: str, rows: Sequence[ListingRow], now: datetime) -> list[str]:
+    lines = [f"### {heading} ({len(rows)})", ""]
+    if not rows:
+        return [*lines, "_No open roles right now._"]
+    return [*lines, *_TABLE_HEAD, *(_table_row(row, now) for row in rows)]
+
+
+def content_hash(listing: Listing) -> str:
+    """Digest of everything published except ages, which move on their own.
+
+    The fetch date is included: a successful fetch that changed no rows still
+    has to move "last updated", or a healthy listing would look stale.
+    """
+    epoch = datetime.min.replace(tzinfo=UTC)
+    basis = [header_line(listing), *_failure_lines(listing)]
+    basis += [f"{row.canada}{_table_row(row, epoch)}" for row in listing.rows]
+    return hashlib.sha256("\n".join(basis).encode()).hexdigest()[:16]
 
 
 def extract_content_hash(markdown: str | None) -> str | None:
     """Read the marker back out of a previously published document."""
-    if not markdown:
-        return None
-    match = _HASH_RE.search(markdown)
+    match = _HASH_RE.search(markdown or "")
     return match.group(1) if match else None
 
 
-def render_readme(
-    jobs: Sequence,
-    *,
-    title: str = "Software Engineering Internships",
-    generated_at: datetime | None = None,
-    footer: str | None = None,
-) -> str:
-    """Render the full document. Deterministic apart from the timestamp."""
-    generated_at = generated_at or datetime.now(UTC)
-    digest = content_hash(jobs)
-
+def render_body(listing: Listing, *, now: datetime | None = None) -> str:
+    now = now or datetime.now(UTC)
+    unverified = sum(not row.verified for row in listing.rows)
     lines = [
-        f"# {title}",
+        f"{_HASH_MARKER}{content_hash(listing)} -->",
+        *_failure_lines(listing),
         "",
-        f"{_HASH_MARKER}{digest} -->",
-        f"_{len(jobs)} open role{'' if len(jobs) == 1 else 's'} · "
-        f"last updated {generated_at.strftime('%Y-%m-%d %H:%M')} UTC_",
+        header_line(listing),
         "",
+        f"_{len(listing.rows) - unverified} confirmed open with the employer's job board, "
+        f"{unverified} marked {UNVERIFIED}. Age counts from the employer's own posting date._",
+        "",
+        *_section_table("Canada", listing.canada, now),
+        "",
+        *_section_table("Everywhere else", listing.elsewhere, now),
     ]
-
-    if not jobs:
-        lines.append("_No open roles right now._")
-    else:
-        lines += [
-            "| Company | Role | Location | Term | Application | Age |",
-            "| --- | --- | --- | --- | --- | --- |",
-            *(_row(job) for job in jobs),
-        ]
-
-    # `footer or default` would ignore an explicit "" — a caller embedding this
-    # table inside a larger document needs a way to suppress the footer.
-    if footer is None:
-        footer = "_Generated automatically by [jobbot](https://github.com/YheChen/Job-Bot)._"
-    lines += ["", footer, ""] if footer else [""]
     return "\n".join(lines)
 
 
-def render_section(
-    jobs: Sequence,
+def render_section(listing: Listing, *, now: datetime | None = None) -> str:
+    """The managed block, wrapped in the section markers."""
+    return f"{SECTION_BEGIN}\n{render_body(listing, now=now)}\n{SECTION_END}"
+
+
+def render_readme(
+    listing: Listing,
     *,
-    title: str | None = "Software Engineering Internships",
-    generated_at: datetime | None = None,
+    title: str = "Software Engineering Internships",
+    now: datetime | None = None,
 ) -> str:
-    """Render just the managed block, wrapped in the section markers."""
-    body = render_readme(jobs, title=title or "", generated_at=generated_at, footer="")
-    if not title:
-        # Drop the leading "# " heading when the host document supplies its own.
-        body = "\n".join(body.splitlines()[2:])
-    return f"{SECTION_BEGIN}\n{body.strip()}\n{SECTION_END}"
+    """A standalone document, for a target file that has no section markers."""
+    footer = "_Generated automatically by [jobbot](https://github.com/YheChen/Job-Bot)._"
+    return f"# {title}\n\n{render_section(listing, now=now)}\n\n{footer}\n"
 
 
 def merge_section(existing: str | None, section: str) -> str:
     """Splice `section` into `existing` between the markers.
 
-    Falls back to returning the section alone when the target has no markers,
-    which is the standalone-file case (e.g. a dedicated LISTINGS.md).
+    With no markers at all the section stands alone, which is the dedicated
+    LISTINGS.md case. Damaged markers leave the file untouched.
     """
-    if not existing or SECTION_BEGIN not in existing or SECTION_END not in existing:
+    if not existing or (SECTION_BEGIN not in existing and SECTION_END not in existing):
         return section
-
-    start = existing.index(SECTION_BEGIN)
-    end = existing.index(SECTION_END) + len(SECTION_END)
-    if end <= start:  # markers out of order; refuse to mangle the file
+    start = existing.find(SECTION_BEGIN)
+    end = existing.find(SECTION_END)
+    if start == -1 or end < start:
         return existing
-    return existing[:start] + section + existing[end:]
+    return existing[:start] + section + existing[end + len(SECTION_END) :]
+
+
+def _iso(stamp: datetime | None) -> str | None:
+    return f"{_utc(stamp):%Y-%m-%dT%H:%M:%SZ}" if stamp else None
+
+
+def _json_row(row: ListingRow, now: datetime) -> dict:
+    return {
+        "section": "canada" if row.canada else "elsewhere",
+        "company": clean_text(row.company) or None,
+        "title": clean_text(row.title),
+        "locations": [clean_text(loc) for loc in row.locations],
+        "employer_locations": [clean_text(loc) for loc in row.employer_locations],
+        "term": row.term,
+        "url": safe_url(row.url),
+        "ats": row.ats,
+        "job_id": row.job_id,
+        "verified": row.verified,
+        "unverified_reason": row.unverified_reason,
+        "employer_posted_at": _iso(row.employer_posted_at),
+        "age_days": row.age_days(now),
+        "feed_posted_at": _iso(row.feed_posted_at),
+    }
+
+
+def render_json(listing: Listing, *, now: datetime | None = None) -> str:
+    """The same rows as the README, in the same order, for machines."""
+    now = now or datetime.now(UTC)
+    document = {
+        "generated_at": _iso(now),
+        "last_updated": _iso(listing.last_updated),
+        "count": len(listing.rows),
+        "canada_count": len(listing.canada),
+        "verified_count": sum(row.verified for row in listing.rows),
+        "failures": listing.failures,
+        "sources": [
+            {
+                "name": source.name,
+                "ok": source.ok,
+                "last_success_at": _iso(source.last_success_at),
+                "error": source.error,
+            }
+            for source in listing.sources
+        ],
+        "dropped": dict(listing.dropped.most_common()),
+        "jobs": [_json_row(row, now) for row in (*listing.canada, *listing.elsewhere)],
+    }
+    return json.dumps(document, indent=2, ensure_ascii=False) + "\n"

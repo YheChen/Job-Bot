@@ -6,6 +6,9 @@ from datetime import datetime
 
 from pydantic import BaseModel, Field
 
+# employment_type of roles from a new-grad feed.
+NEW_GRAD = "NEW_GRAD"
+
 
 class ExtractedJob(BaseModel):
     """Everything we could extract about a single job posting."""
@@ -27,6 +30,7 @@ class ExtractedJob(BaseModel):
     is_expired: bool = False
     source: str = "html"  # "jsonld" | "html" | "search"
     raw: dict = Field(default_factory=dict)
+    source_meta: dict | None = None  # see Job.source_meta
 
 
 class PageFetch(BaseModel):

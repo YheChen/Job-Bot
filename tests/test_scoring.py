@@ -135,9 +135,9 @@ def test_prefs_negative_keywords_are_applied():
 
 
 def test_prefs_extra_keywords_widen_the_software_gate():
-    job = _job("Compiler Intern", desc="work on our toolchain", posted=NOW)
+    job = _job("Haskell Intern", desc="work on our toolchain", posted=NOW)
     assert not score_job(job, now=NOW).is_software
-    widened = score_job(job, prefs=ScoringPrefs(extra_keywords=["compiler"]), now=NOW)
+    widened = score_job(job, prefs=ScoringPrefs(extra_keywords=["haskell"]), now=NOW)
     assert widened.is_software
     assert widened.is_relevant
 

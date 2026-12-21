@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import re
+
 import httpx
 
 from jobbot.config import Settings
@@ -15,6 +17,19 @@ from jobbot.search.models import ProviderError, QuotaExceeded, SearchResult
 from jobbot.search.serper import SerperProvider
 
 log = get_logger(__name__)
+
+
+def publishable_error(exc: BaseException) -> str:
+    """A cause that is safe on a public page.
+
+    Provider messages can hold request URLs and response bodies, and one
+    provider passes its API key in the query string.
+    """
+    cause = exc.__cause__ or exc
+    if isinstance(cause, QuotaExceeded):
+        return "quota exceeded"
+    status = re.search(r"\b[45]\d\d\b", str(cause).split(":", 1)[0])
+    return f"HTTP {status.group()}" if status else type(cause).__name__
 
 
 class SearchManager:
@@ -72,4 +87,4 @@ class SearchManager:
                 log.error("provider_unexpected", provider=provider.name, error=str(exc))
                 last_err = exc
                 continue
-        raise ProviderError(f"all providers failed: {last_err}")
+        raise ProviderError(f"all providers failed: {last_err}") from last_err

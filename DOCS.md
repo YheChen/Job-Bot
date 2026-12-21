@@ -34,7 +34,7 @@ feature flags.
 │      → SearchManager → provider (Serper/Bing/Brave/PSE) w/ fallback    │
 │      → JobExtractor → canonicalize, SSRF-guard, fetch, JSON-LD parse   │
 │  ── both paths converge on the shared _ingest tail ──                  │
-│  3. DedupDetector → url / job-id / company+title / content-hash / fuzzy│
+│  3. DedupDetector → employer job id / normalized link                 │
 │  4. RelevanceScorer → weighted deterministic signals (+ optional LLM)  │
 │  5. persist jobs/sources/versions                                      │
 │  6. ExpirationChecker → HTTP + phrases + validThrough before posting   │
@@ -104,11 +104,12 @@ Job Bot/
 │   ├── parsing/                    # url, ssrf, sanitize, jsonld, fetcher, extractor
 │   ├── scoring/                    # keywords, relevance, llm (optional)
 │   ├── dedup/                      # detector
+│   ├── listing/                    # published listing: roles, terms, Canada, ATS checks
 │   ├── expiration/                 # checker
 │   ├── scheduler/                  # APScheduler runner
 │   ├── services/                   # scan_service, settings_service, job_service
 │   └── bot/                        # client, embeds, views, permissions, cogs/
-└── tests/                          # 64 tests + HTML fixtures for each ATS
+└── tests/                          # unit and pipeline tests + HTML fixtures for each ATS
 ```
 
 ---
@@ -333,15 +334,43 @@ GITHUB_PUBLISH_TOKEN=github_pat_...   # fine-grained PAT, Contents: Read and wri
 GITHUB_PUBLISH_REPO=you/your-internships-repo
 GITHUB_PUBLISH_PATH=README.md
 GITHUB_PUBLISH_BRANCH=main
-GITHUB_PUBLISH_LIMIT=200
 ```
 
 Create the target repository yourself first. Scope the token to **only** that
 repo — it is a write credential.
 
-After each scan the bot renders the open, above-threshold jobs (newest first)
-and commits via the GitHub Contents API — no git binary, no clone, no
-credentials on disk.
+After each scan the bot builds the listing from every open, above-threshold job
+and commits `README.md` and `jobs.json` together through the GitHub Git Data API.
+No git binary, no clone, no credentials on disk, and no row limit.
+
+**What a row has to pass** (`src/jobbot/listing/`), in this order. Every job that
+is left out is counted by reason under `dropped` in `jobs.json`.
+
+1. The feed does not mark it closed.
+2. The title is a software role. Hardware, firmware, FPGA, mechanical, PhD,
+   research scientist, product or program management, design, data science,
+   sales and senior titles are dropped.
+3. It is not a repeat of the same employer job id or normalized link.
+4. The employer's ATS still lists it. Greenhouse, Ashby (`isListed` true), Lever
+   and Workable are asked directly and a delisted role is dropped. Anything
+   nobody can confirm, including every Workday role, is marked `UNVERIFIED`.
+5. Its term is not over. The term comes from the title, then the employer's
+   description, then the feed. A role with no stated term says `Unknown`.
+
+**Reading the header.** `last updated` is the last time *every* source was
+fetched successfully, so one failing source holds it back. The block above it
+names each source that failed in the last run. `Age` counts from the employer's
+own posting date and says `Unknown` where the employer's date is not available.
+
+**Canada** comes first. Toronto, Waterloo, Vancouver, Montreal and Canada-wide
+roles are collected even when `/jobs set-locations` leaves them out; Discord
+still follows that setting.
+
+Preview the result without a database, a token or a commit:
+
+```bash
+python scripts/build_listing.py --out /tmp/listing
+```
 
 **Putting the listing on the repo landing page.** GitHub only renders a file
 named `README` (it looks in `.github/`, the repo root, then `docs/`), so the
@@ -361,9 +390,9 @@ This repository uses that layout: `README.md` is a short landing page whose
 marker block holds the live table, and this file (`DOCS.md`) holds the
 documentation that would otherwise be buried underneath it.
 
-- **No commit churn.** The document embeds a content-hash marker covering the
-  table rows but *not* the "last updated" line, so an unchanged listing costs
-  one GET and produces no commit.
+- **Commits mean something.** The document embeds a content-hash marker that
+  covers rows, failures and the fetch date but not ages. A scan where the feeds
+  failed and nothing else changed makes no commit.
 - **Untrusted input is escaped.** Titles and company names come from
   third-party feeds and land on a public page, so pipes, newlines, control
   characters, Markdown syntax and angle brackets are all neutralized, and only
@@ -372,7 +401,7 @@ documentation that would otherwise be buried underneath it.
   and skipped — publishing never aborts a scan.
 
 Add another destination by implementing the `Publisher` protocol
-(`publish(jobs) -> bool`) in `jobbot/publishers/` and registering it in
+(`publish(listing) -> bool`) in `jobbot/publishers/` and registering it in
 `ScanService._build_publishers`.
 
 ---
@@ -393,6 +422,8 @@ GITHUB_LISTINGS_LOOKBACK_DAYS=30      # 0 = ingest the whole feed
 GITHUB_LISTINGS_CATEGORIES=Software;AI/ML/Data    # semicolon-separated
 ```
 
+- **New-grad roles** come from the sister feed (`GITHUB_NEW_GRAD_LISTINGS_URL`).
+  They appear in the README and are never posted to Discord.
 - **Cheap.** The feed is ~11 MB, so requests are conditional on the previous
   `ETag`; an unchanged feed costs a 304 and does no work.
 - **Same guarantees as search.** Feed jobs go through the identical dedup,
@@ -463,7 +494,7 @@ forwarding, or firewall changes are needed on any path. Never commit `.env`.
 
 ## Testing
 
-`pytest -q` runs 64 tests covering query generation, URL canonicalization,
+`pytest -q` covers query generation, URL canonicalization,
 duplicate detection, job classification, negative-keyword filtering, relevance
 scoring, expired-job detection, platform recognition, provider quota/fallback,
 extraction, and Discord permission checks. HTML fixtures for Ashby, Greenhouse,

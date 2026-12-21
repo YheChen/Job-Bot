@@ -11,7 +11,7 @@ from datetime import datetime
 from typing import Any
 
 from dateutil import parser as dateparser
-from selectolax.parser import HTMLParser
+from selectolax.lexbor import LexborHTMLParser as HTMLParser
 
 from jobbot.parsing.models import ExtractedJob
 from jobbot.parsing.sanitize import html_to_text
@@ -59,24 +59,21 @@ def _job_type(node: dict) -> str | None:
     return t if t == "JobPosting" else None
 
 
+def _address(place: Any) -> str | None:
+    address = place.get("address") if isinstance(place, dict) else None
+    if not isinstance(address, dict):
+        return None
+    parts = [address.get(key) for key in ("addressLocality", "addressRegion", "addressCountry")]
+    return ", ".join(p for p in parts if isinstance(p, str) and p) or None
+
+
 def _location(node: dict) -> str | None:
-    loc = node.get("jobLocation")
-    if isinstance(loc, list) and loc:
-        loc = loc[0]
-    if isinstance(loc, dict):
-        addr = loc.get("address", {})
-        if isinstance(addr, dict):
-            parts = [
-                addr.get("addressLocality"),
-                addr.get("addressRegion"),
-                addr.get("addressCountry"),
-            ]
-            parts = [p for p in parts if isinstance(p, str) and p]
-            if parts:
-                return ", ".join(parts)
-    if node.get("jobLocationType") == "TELECOMMUTE":
-        return "Remote"
-    return None
+    """Every job location, separated by "; "."""
+    places = node.get("jobLocation")
+    named = [_address(p) for p in (places if isinstance(places, list) else [places])]
+    if any(named):
+        return "; ".join(dict.fromkeys(name for name in named if name))
+    return "Remote" if node.get("jobLocationType") == "TELECOMMUTE" else None
 
 
 def extract_jobposting(html: str) -> ExtractedJob | None:
