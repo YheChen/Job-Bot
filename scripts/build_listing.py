@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the published listing locally: fetch, verify, render. No commit.
 
-Runs the same feeds, scorer, ATS checks and renderer as the bot, but needs no
+Runs the same feeds, job boards, scorer, ATS checks and renderer as the bot, but needs no
 database, no Discord token and no GitHub token. Search is not run, because it
 spends API quota. Output goes to a directory you choose:
 
@@ -29,11 +29,13 @@ from jobbot.listing.ats import ATSVerifier
 from jobbot.listing.build import SourceStatus, build_listing
 from jobbot.listing.canada import is_target_canada
 from jobbot.logging import configure_logging
+from jobbot.parsing.identity import identity_key
 from jobbot.parsing.models import NEW_GRAD, ExtractedJob
 from jobbot.publishers.markdown import header_line, render_json, render_section
 from jobbot.scoring.relevance import ScoringPrefs, score_job
 from jobbot.services.scan_service import NEW_GRAD_SOURCE
 from jobbot.sources.github_listings import GitHubListingsSource
+from jobbot.sources.job_boards import Board, JobBoardsSource
 
 
 def _stored(job: ExtractedJob) -> SimpleNamespace:
@@ -99,6 +101,18 @@ async def main() -> int:
             ),
         ]
         fetched = await asyncio.gather(*(feed.fetch() for feed in feeds))
+        boards: dict[Board, str | None] = {}
+        for feed in feeds:
+            boards |= feed.boards
+        job_boards = JobBoardsSource(client)
+        from_feeds = {identity_key(job.canonical_url) for jobs in fetched for job in jobs}
+        fetched.append(
+            [
+                job
+                for job in await job_boards.fetch(boards)
+                if identity_key(job.canonical_url) not in from_feeds
+            ]
+        )
         now = datetime.now(UTC)
         sources = [
             SourceStatus(
@@ -107,7 +121,7 @@ async def main() -> int:
                 last_success_at=None if feed.last_error else now,
                 error=feed.last_error,
             )
-            for feed in feeds
+            for feed in (*feeds, job_boards)
         ]
 
         gated: Counter[str] = Counter()
@@ -119,12 +133,14 @@ async def main() -> int:
             else:
                 selected.append(_stored(job))
 
-        verifier = ATSVerifier(client)
+        open_jobs = job_boards.open_jobs
+        verifier = ATSVerifier(client, known_boards=open_jobs)
         listing = await build_listing(
             selected,
             verifier=verifier,
             sources=sources,
-            closed_links=frozenset().union(*(feed.closed_keys for feed in feeds)),
+            closed_links=frozenset().union(*(feed.closed_keys for feed in feeds))
+            - open_jobs.keys(),
             now=now,
         )
 
@@ -132,7 +148,9 @@ async def main() -> int:
     (args.out / "README.section.md").write_text(render_section(listing, now=now) + "\n")
     (args.out / "jobs.json").write_text(render_json(listing, now=now))
 
-    print(f"open roles in the feeds      {sum(map(len, fetched)):6d}")
+    print(f"company job boards read      {len(boards):6d}")
+    print(f"open roles found             {sum(map(len, fetched)):6d}")
+    print(f"  only on a job board        {len(fetched[-1]):6d}")
     for reason, count in gated.most_common():
         print(f"  - {reason:<33}{count:6d}")
     print(f"candidates for the listing   {len(selected):6d}")

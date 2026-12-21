@@ -2,8 +2,9 @@
 
 A scan:
   1. Acquires a Postgres advisory lock (mutual exclusion; only one scan at once).
-  2. Selects a prioritized, rotated batch of queries.
-  3. Runs each query through the SearchManager (provider fallback + quotas).
+  2. Reads the curated feeds, then the job boards of every company seen so far.
+  3. Runs a rotated batch of queries through the SearchManager, if a search
+     provider is configured.
   4. Extracts, dedups, scores, and persists each result.
   5. Expiration-checks and posts the fresh, high-scoring jobs to Discord.
   6. Verifies every open job with the employer's ATS and publishes the listing.
@@ -49,6 +50,7 @@ from jobbot.scoring.relevance import ScoringPrefs, score_job
 from jobbot.search.manager import SearchManager, publishable_error
 from jobbot.services import job_service
 from jobbot.sources.github_listings import GitHubListingsSource
+from jobbot.sources.job_boards import BOARD_ATS, Board, JobBoardsSource, boards_from_links
 
 log = get_logger(__name__)
 
@@ -87,12 +89,13 @@ class ScanService:
         self._scan_counter = 0
         # Cached across scans so listing sources keep their ETags.
         self._listing_sources: list | None = None
+        self._job_boards = JobBoardsSource(client) if settings.enable_job_boards else None
         self._publishers: list | None = None
 
     # ------------------------------------------------------------------ #
     def _build_components(
         self, company_domains: list[str]
-    ) -> tuple[PlatformRegistry, JobExtractor, ExpirationChecker, SearchManager]:
+    ) -> tuple[PlatformRegistry, JobExtractor, ExpirationChecker, SearchManager | None]:
         registry = PlatformRegistry.default(company_domains)
         fetcher = PageFetcher(
             self._client,
@@ -101,7 +104,11 @@ class ScanService:
         )
         extractor = JobExtractor(registry, fetcher, fetch_pages=True)
         expiration = ExpirationChecker(registry, fetcher)
-        manager = SearchManager.from_settings(self._settings, self._client)
+        manager = (
+            SearchManager.from_settings(self._settings, self._client)
+            if self._settings.search_providers
+            else None
+        )
         return registry, extractor, expiration, manager
 
     def _build_listing_sources(self, registry: PlatformRegistry) -> list:
@@ -197,6 +204,7 @@ class ScanService:
             company_domains = list(settings_row.company_domains or [])
             prefs = self._scoring_prefs(settings_row)
             qconfig = self._query_config(settings_row)
+            disabled = set(settings_row.disabled_platforms or [])
             overrides = await repo.query_priority_overrides(session)
             scan_run = await repo.start_scan_run(
                 session, guild_id=guild_id, triggered_by=triggered_by
@@ -215,6 +223,8 @@ class ScanService:
         )
 
         registry, extractor, expiration, manager = self._build_components(company_domains)
+        if manager is None:
+            batch = []
 
         error: str | None = None
         try:
@@ -228,6 +238,17 @@ class ScanService:
                 report.results_found += seen
                 report.jobs_new += new
                 report.listing_candidates = seen
+
+            board_ats = {
+                ats for ats in BOARD_ATS if ats not in disabled and platform_filter in (None, ats)
+            }
+            if self._job_boards is not None and board_ats:
+                seen, new = await self._process_job_boards(
+                    self._job_boards, prefs, board_ats, partial=platform_filter is not None
+                )
+                report.results_found += seen
+                report.jobs_new += new
+                report.listing_candidates += seen
 
             query_errors: list[Exception] = []
             for gq in batch:
@@ -423,24 +444,58 @@ class ScanService:
             await self._record_source(source.name, source.last_error)
             await self._refresh_older(source.older_jobs)
             seen += len(jobs)
-            for extracted in jobs:
-                try:
-                    was_new, _ = await self._ingest(
-                        extracted,
-                        prefs=prefs,
-                        raw_url=extracted.url,
-                        query_id=None,
-                        provider=source.name,
-                    )
-                    new_jobs += int(was_new)
-                except Exception as exc:  # noqa: BLE001
-                    log.error(
-                        "listing_ingest_failed",
-                        source=source.name,
-                        url=extracted.url,
-                        error=str(exc),
-                    )
+            new_jobs += await self._ingest_all(source.name, jobs, prefs)
         return seen, new_jobs
+
+    async def _process_job_boards(
+        self,
+        source: JobBoardsSource,
+        prefs: ScoringPrefs,
+        ats: set[str],
+        *,
+        partial: bool,
+    ) -> tuple[int, int]:
+        """Read the board of every known company. Returns (candidates_seen, new_jobs).
+
+        `partial` is a scan of one platform, which says nothing about the health
+        of the whole source.
+        """
+        boards: dict[Board, str | None] = {}
+        for feed in self._listing_sources or []:
+            boards |= feed.boards
+        async with get_sessionmaker()() as session:
+            stored = boards_from_links(await repo.job_links(session))
+        try:
+            jobs = await source.fetch(stored | boards, ats=ats)
+            error = source.last_error
+        except Exception as exc:  # noqa: BLE001 - the scan goes on without the boards
+            log.error("job_boards_failed", error=str(exc))
+            jobs, error = [], type(exc).__name__
+        if not partial:
+            await self._record_source(source.name, error)
+        return len(jobs), await self._ingest_all(source.name, jobs, prefs)
+
+    async def _ingest_all(self, source_name: str, jobs: list, prefs: ScoringPrefs) -> int:
+        """Ingest every job from one source. Returns how many were new."""
+        new_jobs = 0
+        for extracted in jobs:
+            try:
+                was_new, _ = await self._ingest(
+                    extracted,
+                    prefs=prefs,
+                    raw_url=extracted.url,
+                    query_id=None,
+                    provider=source_name,
+                )
+                new_jobs += int(was_new)
+            except Exception as exc:  # noqa: BLE001
+                log.error(
+                    "listing_ingest_failed",
+                    source=source_name,
+                    url=extracted.url,
+                    error=str(exc),
+                )
+        return new_jobs
 
     async def _insert_job(
         self, session, extracted, scored, key, chash, ncompany, raw_url, query_id, provider
@@ -541,9 +596,15 @@ class ScanService:
         if job is None:
             return
         self._refresh_from_feed(job, extracted)
+        from_board = provider == JobBoardsSource.name
+        if from_board and job.status == JobStatus.expired:
+            job.status = JobStatus.active  # the employer lists it as open again
 
+        # Feeds and boards word the same job differently. The feed's version
+        # stays, or the two would overwrite each other on every scan.
+        feed_owned = job.source_meta is not None and extracted.source_meta is None
         new_chash = dd.content_hash(extracted)
-        if job.content_hash and new_chash != job.content_hash:
+        if not feed_owned and job.content_hash and new_chash != job.content_hash:
             # Material change → snapshot the old version, update current.
             session.add(
                 JobVersion(
@@ -558,6 +619,8 @@ class ScanService:
                 job.title = extracted.title
             if extracted.description:
                 job.description = extracted.description
+            if from_board and extracted.location:
+                job.location = extracted.location
 
         # Record the new discovery source if the URL differs. Query explicitly
         # rather than walking job.sources: the lazy relationship would trigger
@@ -660,7 +723,11 @@ class ScanService:
     def _source_names(self) -> list[str]:
         """Sources that a scan is configured to fetch."""
         names = [source.name for source in self._listing_sources or []]
-        return names + ([SEARCH_SOURCE] if self._settings.max_queries_per_scan > 0 else [])
+        if self._job_boards is not None:
+            names.append(self._job_boards.name)
+        if self._settings.search_providers and self._settings.max_queries_per_scan > 0:
+            names.append(SEARCH_SOURCE)
+        return names
 
     async def _publish(self, min_score: float) -> bool:
         """Mirror the open listing to external destinations. Never raises."""
@@ -682,10 +749,13 @@ class ScanService:
         closed: set[str] = set()
         for source in self._listing_sources or []:
             closed |= source.closed_keys
+        # The employer's own board outranks a feed that says a role has closed.
+        open_jobs = self._job_boards.open_jobs if self._job_boards is not None else {}
+        closed -= open_jobs.keys()
         try:
             listing = await build_listing(
                 jobs,
-                verifier=ATSVerifier(self._client),
+                verifier=ATSVerifier(self._client, known_boards=open_jobs),
                 sources=statuses,
                 closed_links=closed,
             )

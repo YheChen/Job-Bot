@@ -277,7 +277,7 @@ async def _scan(settings, handler, service_holder: dict | None = None):
         service = holder.get("service") or ScanService(settings, client, poster=_no_post)
         holder["service"] = service
         service._client = client
-        for source in service._listing_sources or []:
+        for source in (*(service._listing_sources or []), service._job_boards):
             source._client = client
         capture = CapturingPublisher()
         service._publishers = [capture]
@@ -397,3 +397,133 @@ async def test_new_grad_and_canadian_roles_are_listed_but_not_posted(db, publish
     async with get_sessionmaker()() as session:
         jobs = list((await session.execute(select(Job))).scalars())
     assert len(jobs) == 2 and not any(job.posted_to_discord for job in jobs)
+
+
+# --- company job boards ------------------------------------------------------ #
+def _board_record(job_id: int, **overrides) -> dict:
+    return {
+        "url": f"https://job-boards.greenhouse.io/acme/jobs/{job_id}",
+        "title": "Software Engineer Intern",
+        "company_name": "Acme",
+        "active": True,
+        "is_visible": True,
+        "category": "Software",
+        "date_posted": 1797811200,
+        "locations": ["SF"],
+        "terms": ["Summer 2039"],
+    } | overrides
+
+
+def _acme(records: list[dict]):
+    """A feed with `records`, and a board where jobs 1 and 2 are open."""
+    jobs = [
+        {
+            "id": job_id,
+            "title": f"Software Engineer Intern, Team {job_id} (Summer 2039)",
+            "absolute_url": f"https://job-boards.greenhouse.io/acme/jobs/{job_id}",
+            "location": {"name": "San Francisco, California"},
+            "first_published": "2026-12-01T00:00:00Z",
+            "company_name": "Acme",
+        }
+        for job_id in (1, 2)
+    ]
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if "listings.json" in str(request.url):
+            return httpx.Response(200, json=records)
+        if request.url.host == "boards-api.greenhouse.io":
+            if request.url.path.endswith("/acme/jobs"):
+                return httpx.Response(200, json={"jobs": jobs})
+            job_id = int(request.url.path.rsplit("/", 1)[1])
+            return httpx.Response(200, json=jobs[job_id - 1])
+        return _handler(request)
+
+    return handler
+
+
+async def _jobs_by_id() -> dict[str | None, Job]:
+    async with get_sessionmaker()() as session:
+        return {j.external_job_id: j for j in (await session.execute(select(Job))).scalars()}
+
+
+async def test_board_of_a_known_company_adds_roles_the_feed_lacks(db, publishing):
+    holder: dict = {}
+    handler = _acme([_board_record(1)])
+    listing = await _scan(publishing, handler, holder)
+    assert {row.job_id for row in listing.rows} == {"1", "2"}
+    assert all(row.verified for row in listing.rows)
+    assert listing.failures == [] and listing.last_updated is not None
+
+    jobs = await _jobs_by_id()
+    assert jobs["1"].title == "Software Engineer Intern" and jobs["1"].location == "SF", (
+        "the feed's wording stays"
+    )
+
+    await _scan(publishing, handler, holder)
+    from jobbot.db.models import JobVersion
+
+    async with get_sessionmaker()() as session:
+        versions = (await session.execute(select(func.count()).select_from(JobVersion))).scalar()
+    assert versions == 0, "feed and board must not overwrite each other every scan"
+
+
+async def test_employer_board_outranks_a_feed_that_says_closed(db, publishing):
+    holder: dict = {}
+    await _scan(publishing, _acme([_board_record(1)]), holder)
+    listing = await _scan(publishing, _acme([_board_record(1, active=False)]), holder)
+    assert "1" in {row.job_id for row in listing.rows}
+
+
+async def test_role_open_on_the_board_again_is_listed_again(db, publishing):
+    from jobbot.db.models import JobStatus
+
+    holder: dict = {}
+    await _scan(publishing, _acme([_board_record(1)]), holder)
+    async with get_sessionmaker()() as session:
+        job = (await session.execute(select(Job).where(Job.external_job_id == "2"))).scalar_one()
+        job.status = JobStatus.expired
+        await session.commit()
+    listing = await _scan(publishing, _acme([_board_record(1)]), holder)
+    assert "2" in {row.job_id for row in listing.rows}
+
+
+async def test_boards_are_remembered_from_stored_jobs_when_the_feed_is_down(db, publishing):
+    await _scan(publishing, _acme([_board_record(1)]))
+    up = _acme([])
+
+    def feed_down(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(503) if "listings.json" in str(request.url) else up(request)
+
+    listing = await _scan(publishing, feed_down)  # a new service, as after a restart
+    assert listing.failures == ["github_listings: HTTP 503"], "the boards were still read"
+
+
+async def test_platform_scan_reads_only_that_ats(db, publishing):
+    await _scan(publishing, _acme([_board_record(1)]))
+    hosts: list[str] = []
+    up = _acme([])
+
+    def record(request: httpx.Request) -> httpx.Response:
+        hosts.append(request.url.host)
+        return up(request)
+
+    async with httpx.AsyncClient(transport=httpx.MockTransport(record)) as client:
+        publishing.enable_github_publish = False
+        service = ScanService(publishing, client, poster=_no_post)
+        await service.run_scan(guild_id=1, platform_filter="lever")
+        assert hosts == [], "Acme is not on Lever"
+        await service.run_scan(guild_id=1, platform_filter="greenhouse")
+        assert "boards-api.greenhouse.io" in hosts
+
+
+async def test_without_a_search_provider_search_is_off_and_not_a_failure(db, publishing):
+    publishing.search_providers = []
+    publishing.max_queries_per_scan = 40
+    listing = await _scan(publishing, _acme([_board_record(1)]))
+    assert [source.name for source in listing.sources] == ["github_listings", "job_boards"]
+    assert listing.failures == []
+
+
+def test_no_search_provider_is_a_valid_configuration(monkeypatch):
+    monkeypatch.setenv("SEARCH_PROVIDERS", "")
+    assert Settings(discord_token="x" * 20, _env_file=None).search_providers == []

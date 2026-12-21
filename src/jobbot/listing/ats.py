@@ -16,7 +16,7 @@ from __future__ import annotations
 import asyncio
 import re
 from collections import Counter
-from collections.abc import Awaitable, Callable
+from collections.abc import Awaitable, Callable, Mapping
 from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from enum import StrEnum
@@ -67,7 +67,7 @@ class VerifierStats:
         self.errors.setdefault(ats, Counter())[message] += 1
 
 
-def _parse_date(value: Any) -> datetime | None:
+def parse_date(value: Any) -> datetime | None:
     try:
         if isinstance(value, int | float) and value > 0:
             return datetime.fromtimestamp(value / 1000, UTC)
@@ -79,7 +79,7 @@ def _parse_date(value: Any) -> datetime | None:
     return None
 
 
-def _strings(*values: Any) -> tuple[str, ...]:
+def strings(*values: Any) -> tuple[str, ...]:
     clean = (v.strip() for v in values if isinstance(v, str) and v.strip())
     return tuple(dict.fromkeys(clean))
 
@@ -88,11 +88,54 @@ def _slug(text: str) -> str:
     return re.sub(r"[^a-z0-9]", "", text.lower())
 
 
-class ATSVerifier:
-    """One instance per listing build: board responses are cached inside it."""
+def hidden_board_guesses(url: str, company: str | None) -> list[str]:
+    """Likely names of a board embedded in a careers site, best first."""
+    labels = (urlsplit(url).hostname or "").removeprefix("www.").split(".")
+    domain = labels[-2] if len(labels) >= 2 else ""
+    return list(dict.fromkeys(filter(None, (_slug(company or ""), _slug(domain)))))
 
-    def __init__(self, client: httpx.AsyncClient, *, concurrency: int = 8) -> None:
+
+async def get_json(client: httpx.AsyncClient, url: str, semaphore: asyncio.Semaphore) -> Any | None:
+    """JSON body, or None for 404. Raises ATSError for anything else."""
+    error = "no response"
+    for attempt in range(3):
+        if attempt:
+            await asyncio.sleep(attempt)
+        async with semaphore:
+            try:
+                resp = await client.get(url, headers={"Accept": "application/json"})
+            except httpx.HTTPError as exc:
+                error = type(exc).__name__
+                continue
+        if resp.status_code == 404:
+            return None
+        if resp.status_code == 200:
+            try:
+                return resp.json()
+            except ValueError as exc:
+                raise ATSError("invalid JSON") from exc
+        error = f"HTTP {resp.status_code}"
+        if resp.status_code not in _RETRY_STATUS:
+            break
+    raise ATSError(error)
+
+
+class ATSVerifier:
+    """One instance per listing build: board responses are cached inside it.
+
+    `known_boards` maps an identity key to the board it was just read from, for
+    links that do not name their board.
+    """
+
+    def __init__(
+        self,
+        client: httpx.AsyncClient,
+        *,
+        concurrency: int = 8,
+        known_boards: Mapping[str, str] | None = None,
+    ) -> None:
         self._client = client
+        self._known_boards = known_boards or {}
         self._semaphore = asyncio.Semaphore(concurrency)
         self._cache: dict[str, asyncio.Future[Any]] = {}
         self.stats = VerifierStats()
@@ -133,31 +176,8 @@ class ATSVerifier:
         Concurrent callers for the same URL share one request.
         """
         if url not in self._cache:
-            self._cache[url] = asyncio.ensure_future(self._request(url))
+            self._cache[url] = asyncio.ensure_future(get_json(self._client, url, self._semaphore))
         return await self._cache[url]
-
-    async def _request(self, url: str) -> Any | None:
-        error = "no response"
-        for attempt in range(3):
-            if attempt:
-                await asyncio.sleep(attempt)
-            async with self._semaphore:
-                try:
-                    resp = await self._client.get(url, headers={"Accept": "application/json"})
-                except httpx.HTTPError as exc:
-                    error = type(exc).__name__
-                    continue
-            if resp.status_code == 404:
-                return None
-            if resp.status_code == 200:
-                try:
-                    return resp.json()
-                except ValueError as exc:
-                    raise ATSError("invalid JSON") from exc
-            error = f"HTTP {resp.status_code}"
-            if resp.status_code not in _RETRY_STATUS:
-                break
-        raise ATSError(error)
 
     # --- per ATS ---------------------------------------------------------- #
     async def _greenhouse(self, identity: EmployerIdentity) -> Verification:
@@ -174,8 +194,8 @@ class ATSVerifier:
             job_id=str(data.get("id") or identity.job_id),
             title=data.get("title"),
             description=html_to_text(html_to_text(data.get("content"))),
-            posted_at=_parse_date(data.get("first_published") or data.get("updated_at")),
-            locations=_strings((data.get("location") or {}).get("name")),
+            posted_at=parse_date(data.get("first_published") or data.get("updated_at")),
+            locations=strings((data.get("location") or {}).get("name")),
         )
 
     async def _ashby(self, identity: EmployerIdentity) -> Verification:
@@ -197,8 +217,8 @@ class ATSVerifier:
             job_id=identity.job_id,
             title=job.get("title"),
             description=job.get("descriptionPlain") or html_to_text(job.get("descriptionHtml")),
-            posted_at=_parse_date(job.get("publishedAt") or job.get("updatedAt")),
-            locations=_strings(job.get("location"), *secondary),
+            posted_at=parse_date(job.get("publishedAt") or job.get("updatedAt")),
+            locations=strings(job.get("location"), *secondary),
         )
 
     async def _lever(self, identity: EmployerIdentity) -> Verification:
@@ -216,9 +236,9 @@ class ATSVerifier:
             ats="lever",
             job_id=str(data.get("id") or identity.job_id),
             title=data.get("text"),
-            description=" ".join(_strings(*body)),
-            posted_at=_parse_date(data.get("createdAt")),
-            locations=_strings(categories.get("location"), *(categories.get("allLocations") or [])),
+            description=" ".join(strings(*body)),
+            posted_at=parse_date(data.get("createdAt")),
+            locations=strings(categories.get("location"), *(categories.get("allLocations") or [])),
         )
 
     async def _workable(self, identity: EmployerIdentity) -> Verification:
@@ -238,7 +258,7 @@ class ATSVerifier:
             return self._delisted(identity, "not on the workable board")
         places = job.get("locations") or [job]
         named = [
-            ", ".join(_strings(p.get("city"), p.get("region") or p.get("state"), p.get("country")))
+            ", ".join(strings(p.get("city"), p.get("region") or p.get("state"), p.get("country")))
             for p in places
         ]
         return Verification(
@@ -247,8 +267,8 @@ class ATSVerifier:
             job_id=identity.job_id,
             title=job.get("title"),
             description=html_to_text(job.get("description")),
-            posted_at=_parse_date(job.get("published_on") or job.get("created_at")),
-            locations=_strings(*named),
+            posted_at=parse_date(job.get("published_on") or job.get("created_at")),
+            locations=strings(*named),
         )
 
     async def _verify_hidden_board(
@@ -259,9 +279,10 @@ class ATSVerifier:
         Job ids are unique across the whole ATS, so finding this id on a guessed
         board proves the guess. A miss proves nothing and stays UNVERIFIED.
         """
-        labels = (urlsplit(url).hostname or "").removeprefix("www.").split(".")
-        domain = labels[-2] if len(labels) >= 2 else ""
-        for guess in dict.fromkeys(filter(None, (_slug(company or ""), _slug(domain)))):
+        guesses = hidden_board_guesses(url, company)
+        if known := self._known_boards.get(identity.key):
+            guesses = [known]
+        for guess in guesses:
             found = await checker(self, EmployerIdentity(identity.ats, guess, identity.job_id))
             if found.liveness is Liveness.live:
                 return found

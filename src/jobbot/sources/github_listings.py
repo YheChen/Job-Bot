@@ -30,6 +30,7 @@ from jobbot.parsing.models import ExtractedJob
 from jobbot.parsing.term import parse_internship_term
 from jobbot.parsing.url import canonicalize_url
 from jobbot.platforms.registry import PlatformRegistry
+from jobbot.sources.job_boards import Board, boards_from_links
 
 log = get_logger(__name__)
 
@@ -208,6 +209,9 @@ class GitHubListingsSource:
         # Identity keys the feed lists as closed, and lists nowhere as open.
         # Kept over a 304, because an unchanged feed closes the same roles.
         self.closed_keys: frozenset[str] = frozenset()
+        # Job boards of every company in the feed, closed roles included. Kept
+        # over a 304 for the same reason.
+        self.boards: dict[Board, str | None] = {}
 
     def _failed(self, event: str, error: str) -> list[ExtractedJob]:
         self.last_error = error
@@ -266,6 +270,14 @@ class GitHubListingsSource:
             recent = is_candidate(record, categories=self._categories, cutoff=cutoff)
             (jobs if recent else self.older_jobs).append(job)
         self.closed_keys = frozenset(closed_keys - open_keys)
+        self.boards = boards_from_links(
+            (
+                _http_url(record),
+                name if isinstance(name := record.get("company_name"), str) else None,
+            )
+            for record in records
+            if isinstance(record, dict)
+        )
 
         log.info(
             "listings_fetched",
