@@ -3,9 +3,9 @@
 Full documentation for the internship discovery bot. The repository
 [README](README.md) is generated and shows the current openings.
 
-A production-ready Discord bot that regularly searches applicant tracking systems
-(Ashby, Greenhouse, Lever, Workday, SmartRecruiters, Workable, and more) via a
-configurable **search API**, extracts and de-duplicates postings, filters them
+A production-ready Discord bot that regularly reads curated job feeds and company
+job boards (Greenhouse, Lever, Ashby), plus an optional **search API** for other
+applicant tracking systems, extracts and de-duplicates postings, filters them
 down to genuine software-engineering internships, and posts them to Discord as
 rich embeds with action buttons.
 
@@ -30,10 +30,11 @@ feature flags.
 │                              ScanService                               │
 │  1. pg advisory lock (only one scan at a time)                         │
 │  2a. ListingSources → curated feeds (SimplifyJobs), no quota, no fetch │
-│  2b. QueryGenerator → prioritized, rotated batch of `site:` queries    │
+│  2b. JobBoardsSource → Greenhouse/Lever/Ashby boards of known companies │
+│  2c. QueryGenerator → rotated `site:` queries (only with a provider)   │
 │      → SearchManager → provider (Serper/Bing/Brave/PSE) w/ fallback    │
 │      → JobExtractor → canonicalize, SSRF-guard, fetch, JSON-LD parse   │
-│  ── both paths converge on the shared _ingest tail ──                  │
+│  ── all paths converge on the shared _ingest tail ──                  │
 │  3. DedupDetector → employer job id / normalized link                 │
 │  4. RelevanceScorer → weighted deterministic signals (+ optional LLM)  │
 │  5. persist jobs/sources/versions                                      │
@@ -92,7 +93,7 @@ Job Bot/
 │   ├── env.py
 │   └── versions/0001_initial.py
 ├── src/jobbot/
-│   ├── sources/                    # curated listing feeds (SimplifyJobs)
+│   ├── sources/                    # SimplifyJobs feeds + company job boards
 │   ├── config.py                   # Pydantic settings + validation
 │   ├── logging.py                  # structlog setup
 │   ├── health.py                   # /health, /ready HTTP endpoint
@@ -122,8 +123,7 @@ so all you need is Python 3.12+.
 ```bash
 cp .env.example .env
 # Edit .env: set DISCORD_TOKEN. Leave DATABASE_URL as the SQLite default.
-# Set SEARCH_PROVIDERS=mock to try the whole pipeline with no API key,
-# or set a real provider key (e.g. SERPER_API_KEY).
+# No search API key is needed; see "Search providers" to add one.
 
 make install     # creates .venv and installs the package
 make migrate     # creates jobbot.db and its tables
@@ -228,8 +228,13 @@ format check, the pytest suite, and a SQLite `alembic upgrade head` smoke test.
 
 ## Search providers
 
-Set `SEARCH_PROVIDERS` to an ordered, comma-separated list. The first with
-remaining quota is used; the rest are automatic fallbacks.
+Optional. With `SEARCH_PROVIDERS` empty (the default) the bot uses no search
+engine: it reads the [feeds](#listing-sources) and
+[company job boards](#company-job-boards) only. Search adds one thing, finding
+companies that neither of those has ever mentioned.
+
+To turn it on, set `SEARCH_PROVIDERS` to an ordered, comma-separated list. The
+first with remaining quota is used; the rest are automatic fallbacks.
 
 | Provider     | Env vars                              | Notes                          |
 |--------------|---------------------------------------|--------------------------------|
@@ -346,7 +351,7 @@ No git binary, no clone, no credentials on disk, and no row limit.
 **What a row has to pass** (`src/jobbot/listing/`), in this order. Every job that
 is left out is counted by reason under `dropped` in `jobs.json`.
 
-1. The feed does not mark it closed.
+1. The feed does not mark it closed, or the employer's own board still lists it.
 2. The title is a software role. Hardware, firmware, FPGA, mechanical, PhD,
    research scientist, product or program management, design, data science,
    sales and senior titles are dropped.
@@ -408,8 +413,7 @@ Add another destination by implementing the `Publisher` protocol
 
 ## Listing sources
 
-Besides search, the bot ingests **curated feeds** — a second discovery path that
-consumes **no search-API quota**. Feeds carry better metadata than we could
+The bot ingests **curated feeds**, which consume **no search-API quota**. Feeds carry better metadata than we could
 scrape back off a job page, so records map straight to a job with no page fetch.
 
 Enabled by default: **[SimplifyJobs](https://github.com/SimplifyJobs/Summer2027-Internships)**
@@ -439,6 +443,32 @@ GITHUB_LISTINGS_CATEGORIES=Software;AI/ML/Data    # semicolon-separated
 > backlog trickles out over several scans rather than flooding the channel. To
 > start with only genuinely new postings, set a small
 > `GITHUB_LISTINGS_LOOKBACK_DAYS` (e.g. `3`) for the first scan.
+
+### Company job boards
+
+Greenhouse, Lever and Ashby each publish a company's open roles on a free JSON
+API. Every posting URL the bot has seen, in a feed (closed roles included) or in
+its own database, names a board on one of them. Each scan reads all of those
+boards, about 2,300 of them, and keeps the intern and new-grad software roles.
+
+```bash
+ENABLE_JOB_BOARDS=true
+```
+
+- **Title decides.** It has to say intern, internship, co-op, new grad, graduate,
+  early career or entry level, and pass the role rules of the published listing.
+- **No lookback window.** A role on the board is open now, however old it is. The
+  first scan can add a backlog; Discord delivery stays capped per scan.
+- **The employer wins.** A role the feed calls closed, or that the bot had marked
+  expired, is listed again while the board still has it.
+- **Failures show.** A board that cannot be read after three tries is reported as
+  `job_boards` at the top of the README and holds back `last updated`. A board
+  that no longer exists (404) is not a failure.
+- **Limits.** Workday, SmartRecruiters, Workable and Lever's EU site are not
+  read this way. A company nobody has listed yet is not found until a feed
+  mentions it.
+- `/jobs scan platform:ashby` (or `greenhouse`, `lever`) reads only those boards,
+  and `/jobs disable-platform` leaves them out.
 
 Add a source by implementing the `ListingSource` protocol (`fetch() ->
 list[ExtractedJob]`) in `jobbot/sources/` and registering it in

@@ -188,6 +188,12 @@ async def active_jobs(session: AsyncSession) -> list[Job]:
     return list(rows.scalars())
 
 
+async def job_links(session: AsyncSession) -> list[tuple[str, str | None]]:
+    """(URL, company) of every stored job, open or not."""
+    rows = await session.execute(select(Job.canonical_url, Job.company))
+    return [(url, company) for url, company in rows]
+
+
 async def jobs_to_recheck(
     session: AsyncSession, older_than_hours: float, limit: int = 50
 ) -> list[Job]:

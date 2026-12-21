@@ -49,7 +49,8 @@ class Settings(BaseSettings):
 
     # --- Search providers ---
     # Ordered list; the first with remaining quota is used, others are fallbacks.
-    search_providers: Annotated[list[SearchProviderName], NoDecode] = Field(default=["serper"])
+    # Empty means no search engine: jobs come from the feeds and job boards only.
+    search_providers: Annotated[list[SearchProviderName], NoDecode] = Field(default_factory=list)
     serper_api_key: str | None = None
     bing_api_key: str | None = None
     brave_api_key: str | None = None
@@ -80,6 +81,10 @@ class Settings(BaseSettings):
             "Data Science, AI & Machine Learning",
         ]
     )
+
+    # Greenhouse, Lever and Ashby boards of every company seen in a feed or
+    # stored job. Free, no key, about 2,300 requests per scan.
+    enable_job_boards: bool = True
 
     # --- GitHub README publishing (off by default: writes to a public repo) ---
     enable_github_publish: bool = False

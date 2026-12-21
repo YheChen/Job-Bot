@@ -16,6 +16,9 @@ def configure_logging(level: str = "INFO", json: bool = False) -> None:
         level=getattr(logging, level.upper(), logging.INFO),
     )
 
+    # httpx logs every request at INFO, and a scan makes thousands.
+    logging.getLogger("httpx").setLevel(logging.WARNING)
+
     processors = [
         structlog.contextvars.merge_contextvars,
         structlog.processors.add_log_level,

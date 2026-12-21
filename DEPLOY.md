@@ -26,8 +26,8 @@ any path. Never commit `.env` — all secrets go through environment variables.
 4. Enable Developer Mode (User Settings → Advanced), then right-click your
    server icon → **Copy Server ID** (this is `DISCORD_GUILD_IDS` — setting it
    makes slash commands appear instantly; global sync can take up to an hour).
-5. Get a search API key — [serper.dev](https://serper.dev) is the cheapest to
-   start. (Or set `SEARCH_PROVIDERS=mock` for a keyless dry run.)
+5. Nothing else is required: jobs come from free feeds and company job boards. A
+   search API key is optional, see "Search providers" in [DOCS.md](DOCS.md).
 
 After the bot is online (any path): in Discord run `/jobs set-channel
 #your-channel`, then `/jobs scan` to trigger the first scan.
@@ -84,8 +84,6 @@ cp .env.example .env
 vim .env
 #   DISCORD_TOKEN=...
 #   DISCORD_GUILD_IDS=<your server id>
-#   SEARCH_PROVIDERS=serper
-#   SERPER_API_KEY=...
 #   POSTGRES_PASSWORD=               # REQUIRED — pick a strong one
 # (DATABASE_URL is set by the compose file — leave the SQLite default alone.)
 
@@ -156,8 +154,6 @@ sudo -u jobbot cp .env.example .env
 sudo -u jobbot nano .env
 #   DISCORD_TOKEN=...
 #   DISCORD_GUILD_IDS=...
-#   SEARCH_PROVIDERS=serper
-#   SERPER_API_KEY=...
 #   DATABASE_URL=sqlite+aiosqlite:////opt/jobbot/jobbot.db
 
 # 5. Create the database
@@ -200,7 +196,7 @@ env vars from `.env.example` via the platform's secret manager.
 ```bash
 fly launch --no-deploy                       # generates fly.toml
 fly postgres create && fly postgres attach <db-app>   # sets DATABASE_URL
-fly secrets set DISCORD_TOKEN=<token> SERPER_API_KEY=<key>
+fly secrets set DISCORD_TOKEN=<token>
 # In fly.toml: set internal_port = 8080 and a [[services.http_checks]] path "/health"
 fly deploy
 ```
@@ -262,7 +258,7 @@ firewalld.
 |---|---|
 | Slash commands don't appear | Set `DISCORD_GUILD_IDS` in `.env` and restart — per-guild sync is instant, global sync can take up to 1 h. |
 | Bot online but never posts | Run `/jobs set-channel` first; check the bot has View Channel / Send Messages / Embed Links in that channel; check logs for `no_post_channel` or provider errors. |
-| Config validation error at startup | `.env` is missing `DISCORD_TOKEN` or the API key for an enabled provider. For a keyless test set `SEARCH_PROVIDERS=mock`. |
+| Config validation error at startup | `.env` is missing `DISCORD_TOKEN` or the API key for an enabled provider. To run without a search engine, leave `SEARCH_PROVIDERS=` empty. |
 | `port is already allocated` (Path A) | Something on the host already uses 5432/8080 — change the published port in `docker-compose.prod.yml` (e.g. `127.0.0.1:5433:5432`). |
 | `python3.12: command not found` (Path B) | Ubuntu 22.04 ships 3.10 — use 24.04, the deadsnakes PPA, or `dnf install python3.12` on Fedora. |
 | Machine sleeps and the bot goes offline | Apply the laptop prep in Path A (lid switch + mask sleep targets). |
