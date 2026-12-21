@@ -60,7 +60,7 @@ _DROP_RULES: tuple[tuple[str, re.Pattern[str], bool], ...] = (
         "senior",
         re.compile(
             r"(?<!rising )\bsenior\b|\bsr\.?\b|\bstaff (?:software|engineer|machine)|\bprincipal\b"
-            r"|\bengineering manager\b|\b(?:tech|team|shift) lead\b"
+            r"|\bengineering manager\b|\b(?:tech|team|shift) lead\b|^lead\b"
             r"|\b(?:engineer|developer) (?:3|4|5|iii|iv|v)\b",
             _FLAGS,
         ),

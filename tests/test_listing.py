@@ -60,6 +60,7 @@ def test_software_roles_stay(title):
         ("Data Science Intern", "data_science"),
         ("AI GTM Engineer Intern", "sales"),
         ("Senior Software Engineer", "senior"),
+        ("Lead Data Engineer", "senior"),
         ("HR Operations & AI Intern", "not_software"),
         ("Legal AI Enablement Intern", "not_software"),
     ],
