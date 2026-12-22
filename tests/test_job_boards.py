@@ -186,3 +186,41 @@ def test_boards_from_links():
 )
 def test_employment_type_from_title(title, expected):
     assert employment_type_from_title(title) == expected
+
+
+async def test_rate_limited_boards_are_retried_after_the_wait_the_api_asks_for(monkeypatch):
+    waits: list[float] = []
+
+    async def record(seconds):
+        waits.append(seconds)
+
+    monkeypatch.setattr(ats_module.asyncio, "sleep", record)
+    refusals = 4
+
+    def limited(request: httpx.Request) -> httpx.Response:
+        nonlocal refusals
+        if "lever" in request.url.host and refusals:
+            refusals -= 1
+            return httpx.Response(429, headers={"Retry-After": "30"})
+        return _respond(request)
+
+    source, jobs = await _fetch(BOARDS, limited)
+    assert source.last_error is None and UUID_A in jobs
+    assert sum(wait > 29 for wait in waits) == 4
+
+
+async def test_a_board_that_stays_rate_limited_is_reported():
+    source, _ = await _fetch(BOARDS, lambda request: httpx.Response(429))
+    assert source.last_error == "3 of 3 boards failed (HTTP 429 x3)"
+
+
+async def test_requests_to_one_host_are_spaced_out(monkeypatch):
+    waits: list[float] = []
+
+    async def record(seconds):
+        waits.append(seconds)
+
+    monkeypatch.setattr(ats_module.asyncio, "sleep", record)
+    boards = {Board("lever", f"org{n}"): None for n in range(10)}
+    await _fetch(boards)
+    assert len(waits) == 9 and max(waits) > 1.5, "the tenth request waits about 1.8 s"

@@ -33,7 +33,10 @@ from jobbot.parsing.sanitize import html_to_text
 log = get_logger(__name__)
 
 VERIFIABLE_ATS = ("greenhouse", "ashby", "lever", "workable")
-_RETRY_STATUS = frozenset({429, 500, 502, 503, 504})
+_RETRY_STATUS = frozenset({500, 502, 503, 504})
+_MAX_FAILURES = 3
+_MAX_LIMITED = 5  # HTTP 429 answers per request before giving up
+_MAX_PAUSE_SECONDS = 120.0
 
 
 class Liveness(StrEnum):
@@ -95,29 +98,82 @@ def hidden_board_guesses(url: str, company: str | None) -> list[str]:
     return list(dict.fromkeys(filter(None, (_slug(company or ""), _slug(domain)))))
 
 
-async def get_json(client: httpx.AsyncClient, url: str, semaphore: asyncio.Semaphore) -> Any | None:
-    """JSON body, or None for 404. Raises ATSError for anything else."""
-    error = "no response"
-    for attempt in range(3):
-        if attempt:
-            await asyncio.sleep(attempt)
-        async with semaphore:
-            try:
-                resp = await client.get(url, headers={"Accept": "application/json"})
-            except httpx.HTTPError as exc:
-                error = type(exc).__name__
-                continue
-        if resp.status_code == 404:
-            return None
-        if resp.status_code == 200:
-            try:
-                return resp.json()
-            except ValueError as exc:
-                raise ATSError("invalid JSON") from exc
-        error = f"HTTP {resp.status_code}"
-        if resp.status_code not in _RETRY_STATUS:
-            break
-    raise ATSError(error)
+def _retry_after(resp: httpx.Response) -> float:
+    """Seconds the server asked for, or 0. Date values are ignored."""
+    value = resp.headers.get("Retry-After", "")
+    return float(value) if value.isdigit() else 0.0
+
+
+class _HostGate:
+    """Spaces out requests to one host, and holds them all when it says stop."""
+
+    def __init__(self, concurrency: int, per_second: float) -> None:
+        self.slots = asyncio.Semaphore(concurrency)
+        self._interval = 1 / per_second
+        self._next = 0.0
+
+    async def wait_turn(self) -> None:
+        now = asyncio.get_running_loop().time()
+        turn = max(now, self._next)
+        self._next = turn + self._interval
+        if turn > now:
+            await asyncio.sleep(turn - now)
+
+    def pause(self, seconds: float) -> None:
+        self._next = max(self._next, asyncio.get_running_loop().time() + seconds)
+
+
+class ATSClient:
+    """GETs JSON from the ATS APIs at a polite pace.
+
+    The limits are per host. The first scan on the home server read 2,293 boards
+    as fast as it could and got HTTP 429 for 229 of them.
+    """
+
+    def __init__(
+        self, client: httpx.AsyncClient, *, concurrency: int = 4, per_second: float = 5
+    ) -> None:
+        self._client = client
+        self._concurrency = concurrency
+        self._per_second = per_second
+        self._gates: dict[str, _HostGate] = {}
+
+    async def get_json(self, url: str) -> Any | None:
+        """JSON body, or None for 404. Raises ATSError for anything else."""
+        host = urlsplit(url).hostname or ""
+        gate = self._gates.setdefault(host, _HostGate(self._concurrency, self._per_second))
+        error = "no response"
+        failures = limited = 0
+        while failures < _MAX_FAILURES and limited < _MAX_LIMITED:
+            if failures:
+                await asyncio.sleep(failures)
+            async with gate.slots:
+                await gate.wait_turn()
+                try:
+                    resp = await self._client.get(url, headers={"Accept": "application/json"})
+                except httpx.HTTPError as exc:
+                    error = type(exc).__name__
+                    failures += 1
+                    continue
+                if resp.status_code == 429:
+                    # Everyone waits: more requests would only extend the block.
+                    error = "HTTP 429"
+                    delay = max(_retry_after(resp), 5 * 2**limited)
+                    gate.pause(min(delay, _MAX_PAUSE_SECONDS))
+                    limited += 1
+                    continue
+            if resp.status_code == 404:
+                return None
+            if resp.status_code == 200:
+                try:
+                    return resp.json()
+                except ValueError as exc:
+                    raise ATSError("invalid JSON") from exc
+            error = f"HTTP {resp.status_code}"
+            if resp.status_code not in _RETRY_STATUS:
+                break
+            failures += 1
+        raise ATSError(error)
 
 
 class ATSVerifier:
@@ -131,12 +187,10 @@ class ATSVerifier:
         self,
         client: httpx.AsyncClient,
         *,
-        concurrency: int = 8,
         known_boards: Mapping[str, str] | None = None,
     ) -> None:
-        self._client = client
+        self._api = ATSClient(client)
         self._known_boards = known_boards or {}
-        self._semaphore = asyncio.Semaphore(concurrency)
         self._cache: dict[str, asyncio.Future[Any]] = {}
         self.stats = VerifierStats()
 
@@ -176,7 +230,7 @@ class ATSVerifier:
         Concurrent callers for the same URL share one request.
         """
         if url not in self._cache:
-            self._cache[url] = asyncio.ensure_future(get_json(self._client, url, self._semaphore))
+            self._cache[url] = asyncio.ensure_future(self._api.get_json(url))
         return await self._cache[url]
 
     # --- per ATS ---------------------------------------------------------- #
