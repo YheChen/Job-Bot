@@ -464,6 +464,8 @@ ENABLE_JOB_BOARDS=true
 - **Failures show.** A board that cannot be read after three tries is reported as
   `job_boards` at the top of the README and holds back `last updated`. A board
   that no longer exists (404) is not a failure.
+- **Polite.** Each API gets at most 5 requests a second, and all of its requests
+  wait when it answers 429. A scan takes several minutes because of this.
 - **Limits.** Workday, SmartRecruiters, Workable and Lever's EU site are not
   read this way. A company nobody has listed yet is not found until a feed
   mentions it.

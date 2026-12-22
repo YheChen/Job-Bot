@@ -26,8 +26,8 @@ from urllib.parse import quote, urlsplit
 import httpx
 
 from jobbot.listing.ats import (
+    ATSClient,
     ATSError,
-    get_json,
     hidden_board_guesses,
     parse_date,
     strings,
@@ -179,9 +179,8 @@ class JobBoardsSource:
 
     name = SOURCE_NAME
 
-    def __init__(self, client: httpx.AsyncClient, *, concurrency: int = 12) -> None:
+    def __init__(self, client: httpx.AsyncClient) -> None:
         self._client = client
-        self._semaphore = asyncio.Semaphore(concurrency)
         self._open: dict[str, dict[str, str]] = {}
         # Set when any board could not be read: its new roles are missing, so
         # the listing must not claim to be fully up to date.
@@ -204,7 +203,8 @@ class JobBoardsSource:
             self.last_error = "no company job boards known yet"
             return []
 
-        results = await asyncio.gather(*(self._read(board, wanted[board]) for board in wanted))
+        api = ATSClient(self._client)
+        results = await asyncio.gather(*(self._read(api, board, wanted[board]) for board in wanted))
         jobs: dict[str, ExtractedJob] = {}
         errors: Counter[str] = Counter()
         missing = 0
@@ -231,12 +231,12 @@ class JobBoardsSource:
         return list(jobs.values())
 
     async def _read(
-        self, board: Board, company: str | None
+        self, api: ATSClient, board: Board, company: str | None
     ) -> dict[str, ExtractedJob] | str | None:
         """Matching jobs by identity key, None for no such board, or an error."""
         url = _BOARD_URLS[board.ats].format(quote(board.org, safe=""))
         try:
-            data = await get_json(self._client, url, self._semaphore)
+            data = await api.get_json(url)
             if data is None:
                 return None
             jobs: dict[str, ExtractedJob] = {}
