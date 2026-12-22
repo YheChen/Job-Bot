@@ -5,18 +5,19 @@ hours. Every row links straight to the company's own application page — no
 aggregators, no logins.
 
 <!-- jobbot:begin -->
-<!-- jobbot:content-hash=e019fa67385da1cb -->
+<!-- jobbot:content-hash=6dd4a3fd14d528b0 -->
 > **Source failures in the last run.** Some roles may be missing or out of date.
-> - job\_boards: 229 of 2293 boards failed (HTTP 429 x229) (last success: never)
+> - job\_boards: 193 of 2299 boards failed (HTTP 429 x193) (last success: never)
 
-_820 open roles · last updated never_
+_808 open roles · last updated never_
 
-_511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age counts from the employer's own posting date._
+_500 confirmed open with the employer's job board, 308 marked UNVERIFIED. Age counts from the employer's own posting date._
 
 ### Canada (114)
 
 | Company | Role | Location | Term | Application | Age |
 | --- | --- | --- | --- | --- | --- |
+| Affirm | Software Engineer 1 | Remote in Canada | Full-time | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8234910003>) | today |
 | Royal Bank of Canada | Data Engineer New Grad | Toronto, ON, Canada | Full-time | [Apply](<https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391>) UNVERIFIED | Unknown |
 | Royal Bank of Canada | Machine Learning Software Engineer New Grad | Montreal, QC, Canada | Full-time | [Apply](<https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MONTRAL-Quebec-Canada/Machine-Learning-Software-Engineer---New-Grad_R-0000195033>) UNVERIFIED | Unknown |
 | Royal Bank of Canada | GenAI Engineer Co-op | Toronto, ON, Canada | Summer 2027 | [Apply](<https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701>) UNVERIFIED | Unknown |
@@ -26,7 +27,7 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | InstaLILY | Software Engineer 1 | Toronto, ON, Canada | Full-time | [Apply](<https://job-boards.greenhouse.io/instalilyai/jobs/4421635009>) | 4d |
 | Rocscience | Software Developer | Toronto, ON, Canada | Full-time | [Apply](<https://rocscience.bamboohr.com/careers/146>) UNVERIFIED | Unknown |
 | Gauntlet Networks | Software Engineer – Early Career | SF; LA; Remote in USA; NYC; Remote in Canada | Full-time | [Apply](<https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply>) | 4d |
-| Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote - Multiple Locations; United States; Canada | Full-time | [Apply](<https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0>) | 5d |
+| Quora | Software Engineer New Grad, Machine Learning Platform - Quora (Remote) | Remote in USA; Remote in Canada | Full-time | [Apply](<https://jobs.ashbyhq.com/quora/cf34f80e-fe5c-454d-bc9a-4c59993ffda0>) | 5d |
 | Synopsys | AI Engineering Intern | Mississauga, ON, Canada | Summer 2027 | [Apply](<https://synopsys.avature.net/careers/JobDetail/20043>) UNVERIFIED | Unknown |
 | Scotiabank | GBM Trade Floor Technology Consultant Full Stack Developer Co-op Intern | Toronto, ON, Canada | Summer 2027 | [Apply](<https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017?ats=successfactors>) UNVERIFIED | Unknown |
 | Celestica | Engineering AI Development Intern | Toronto, ON, Canada | Spring 2027 | [Apply](<https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233?ats=successfactors>) UNVERIFIED | Unknown |
@@ -86,53 +87,52 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Brave | Software Development Intern - Web3 Core | Remote in Canada | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/brave/jobs/8412532>) | 28d |
 | AON3D | Software Developer Intern | Montréal, Quebec, Canada | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/aon3d/jobs/4504702009>) | 31d |
 | Qualcomm | GPU Compiler Development Intern - Interim Engineering Intern - HW | Markham, ON, Canada | Summer 2027 | [Apply](<https://qualcomm.eightfold.ai/careers/job/446722198182>) UNVERIFIED | Unknown |
-| Roblox | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, British Columbia, Canada | Summer 2027 | [Apply](<https://careers.roblox.com/jobs/8386080?gh_jid=8386080>) | 33d |
+| Roblox | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC, Canada | Summer 2027 | [Apply](<https://careers.roblox.com/jobs/8386080?gh_jid=8386080>) | 33d |
 | Birdseye Security Solutions | Software Developer Intern | Mississauga, ON, Canada | Unknown | [Apply](<https://birdseyeaccount.bamboohr.com/careers/286>) UNVERIFIED | Unknown |
 | Steel | Software Engineer Intern | Toronto, ON, Canada | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true>) | 36d |
-| Stripe | Master's Machine Learning Engineer, Intern | Toronto | Summer 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8333122>) | 52d |
+| Stripe | Master's Machine Learning Engineer, Intern | Toronto, ON, Canada | Summer 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8333122>) | 52d |
 | Ryan | Software Engineer Intern | North York, ON, Canada | Summer 2027 | [Apply](<https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1>) UNVERIFIED | Unknown |
-| TELUS Digital | Software Engineering Intern/Co-op (Canada) - Summer 2027 | Vancouver | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2>) | 59d |
+| TELUS Digital | Software Engineering Intern/Co-op (Canada) - Summer 2027 | Vancouver, BC, Canada | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2>) | 59d |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (May - December 2027) | Vancouver, British Columbia | 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0>) | 60d |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (May - December 2027) | Vancouver, British Columbia | 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/c6ae5fc4-ac16-450c-ac07-3efd6f0411a1>) | 60d |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (May - December 2027) | Vancouver, British Columbia | 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec>) | 60d |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027) | Vancouver, British Columbia; Toronto, Ontario | 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b>) | 60d |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (May - December 2027) | Vancouver, BC, Canada | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec>) | 60d |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027) | Toronto, ON, Canada; Vancouver, BC, Canada | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b>) | 60d |
 | Veeda AI | Software Engineering Intern | Toronto, ON, Canada | Unknown | [Apply](<https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true>) | 60d |
 | Intel | Compiler Engineering Intern | Toronto, ON, Canada | Unknown | [Apply](<https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933>) UNVERIFIED | Unknown |
-| Quora | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote - Multiple Locations; United States; Canada | Full-time | [Apply](<https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52>) | 62d |
+| Quora | Full Stack Software Engineer, New Grad - Quora (Remote) | Remote in USA; Remote in Canada | Full-time | [Apply](<https://jobs.ashbyhq.com/quora/5494e6a1-a973-46af-b9f3-57208eb91b52>) | 62d |
 | Citco | Software Engineer Intern | Toronto, ON, Canada | Unknown | [Apply](<https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964>) UNVERIFIED | Unknown |
-| Capital de Recherche Tower | Stagiaire en machine learning / Machine Learning Intern | Montreal | Unknown | [Apply](<https://www.tower-research.ca/postes-vacants?gh_jid=8286965>) | 67d |
-| Tower Research Capital | Stagiaire en machine learning / Machine Learning Intern | Montreal | Unknown | [Apply](<https://www.tower-research.com/open-positions?gh_jid=7077280>) | 67d |
-| Tenstorrent | AI Software Intern (Canada) | Toronto, Ontario, Canada | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007>) | 74d |
-| Tenstorrent | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada) | Toronto, Ontario, Canada | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007>) | 76d |
-| Pinterest | Software Engineering Intern 2027 (Toronto) | Toronto, ON, CA | 2027 | [Apply](<https://www.pinterestcareers.com/jobs?gh_jid=8138039>) | 81d |
+| Capital de Recherche Tower | Stagiaire en machine learning / Machine Learning Intern | Montreal, QC, Canada | Unknown | [Apply](<https://www.tower-research.ca/postes-vacants?gh_jid=8286965>) | 67d |
+| Tower Research Capital | Stagiaire en machine learning / Machine Learning Intern | Montreal, QC, Canada | Unknown | [Apply](<https://www.tower-research.com/open-positions?gh_jid=7077280>) | 67d |
+| Tenstorrent | AI Software Intern (Canada) | Toronto, ON, Canada | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007>) | 75d |
+| Tenstorrent | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada) | Toronto, Ontario, Canada | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007>) | 77d |
+| Pinterest | Software Engineering Intern 2027 (Toronto) | Toronto, ON, Canada | Winter 2027 | [Apply](<https://www.pinterestcareers.com/jobs?gh_jid=8138039>) | 81d |
 | Lyft | Business Systems Engineer Intern, Finance Technology (Summer 2027) | Toronto, Canada | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8802222002?gh_jid=8802222002>) | 84d |
-| Stripe | Software Engineer, Early Career - Immediate Start | Toronto | Full-time 2026 | [Apply](<https://stripe.com/jobs/search?gh_jid=8212517>) | 95d |
-| Capital de Recherche Tower | Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027) | Montreal | Summer 2027 | [Apply](<https://www.tower-research.ca/postes-vacants?gh_jid=8212194>) | 95d |
+| Stripe | Software Engineer, Early Career - Immediate Start | Toronto, ON, Canada | Full-time 2026 | [Apply](<https://stripe.com/jobs/search?gh_jid=8212517>) | 95d |
+| Capital de Recherche Tower | Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027) | Montreal, QC, Canada | Summer 2027 | [Apply](<https://www.tower-research.ca/postes-vacants?gh_jid=8212194>) | 95d |
 | Tower Research Capital | Machine Learning Intern | Montreal, QC, Canada | Summer 2027 | [Apply](<https://www.tower-research.com/open-positions?gh_jid=8212179>) | 95d |
-| Capital de Recherche Tower | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montréal | Full-time | [Apply](<https://www.tower-research.ca/postes-vacants?gh_jid=8126668>) | 97d |
-| Tower Research Capital | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal | Full-time | [Apply](<https://www.tower-research.com/open-positions?gh_jid=8126667>) | 97d |
-| DoorDash | Software Engineer, Intern (Summer 2027) - TOR | Toronto, ON | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/doordashcanada/jobs/8170944>) | 98d |
+| Capital de Recherche Tower | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal, QC, Canada | Full-time | [Apply](<https://www.tower-research.ca/postes-vacants?gh_jid=8126668>) | 97d |
+| Tower Research Capital | Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer | Montreal, QC, Canada | Full-time | [Apply](<https://www.tower-research.com/open-positions?gh_jid=8126667>) | 97d |
+| DoorDash | Software Engineer, Intern (Summer 2027) - TOR | Toronto, ON, Canada | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/doordashcanada/jobs/8170944>) | 98d |
 | BDO Canada | Full-Stack Developer Co-op Intern | Toronto, ON, Canada; Oakville, ON, Canada; Ottawa, ON, Canada | Winter 2027 | [Apply](<https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057>) UNVERIFIED | Unknown |
 | Amazon | Machine Learning Systems Software Development Engineer Intern - Annapurna Labs | Toronto, ON, Canada | Winter 2027 | [Apply](<https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027>) UNVERIFIED | Unknown |
 | Lyft | Data Engineer Intern | Toronto, ON, Canada | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8797376002>) UNVERIFIED | Unknown |
-| Lyft | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, Canada | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002>) | 101d |
-| Lyft | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) | Toronto, Canada | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002>) | 101d |
-| DoorDash | Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027) | Toronto, ON | Full-time 2026 | [Apply](<https://job-boards.greenhouse.io/doordashcanada/jobs/8176003>) | 108d |
-| Stripe | Software Engineer, Intern (Summer) | Toronto | Unknown | [Apply](<https://stripe.com/jobs/search?gh_jid=8130805>) | 112d |
-| Stripe | Software Engineer, New Grad | Toronto | Full-time | [Apply](<https://stripe.com/jobs/search?gh_jid=8157838>) | 112d |
-| Epic Games | Machine Learning Intern | Montreal,Quebec,Canada | Unknown | [Apply](<https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004>) | 136d |
+| Lyft | Software Engineer Intern, Machine Learning (Summer 2027 - Toronto) | Toronto, ON, Canada | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002>) | 101d |
+| Lyft | Software Engineer Intern, Fullstack (Summer 2027 - Toronto) | Toronto, ON, Canada | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002>) | 101d |
+| DoorDash | Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027) | Toronto, ON, Canada | Full-time 2026 | [Apply](<https://job-boards.greenhouse.io/doordashcanada/jobs/8176003>) | 109d |
+| Stripe | Software Engineer, Intern (Summer) | Toronto, ON, Canada | Winter 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8130805>) | 112d |
+| Stripe | Software Engineer, New Grad | Toronto, ON, Canada | Full-time | [Apply](<https://stripe.com/jobs/search?gh_jid=8157838>) | 112d |
+| Epic Games | Machine Learning Intern | Montreal, QC, Canada | Winter 2027 | [Apply](<https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004>) | 136d |
 | Georgian Partners Growth | AI/ML Engineer Intern | Toronto, ON, Canada | Fall 2027 | [Apply](<https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab/application?embed=true>) | 160d |
 | Squarepoint Capital | Graduate Quant Developer | London, Montreal, Singapore | Full-time | [Apply](<https://www.squarepoint-capital.com/open-opportunities?gh_jid=7918610&id=7918610>) | 223d |
-| Squarepoint Capital | Intern Software Developer - Montreal - 2027 | Montreal | 2027 | [Apply](<https://www.squarepoint-capital.com/open-opportunities?gh_jid=7905463&id=7905463>) | 228d |
-| Squarepoint Capital | Trading Infrastructure Specialist – Graduate Program | London, Montreal, Hong Kong, New York, Singapore | Full-time | [Apply](<https://www.squarepoint-capital.com/open-opportunities?gh_jid=7757021&id=7757021>) | 230d |
-| Feathery | Full Stack Engineer, Early Career | Toronto | Full-time | [Apply](<https://jobs.ashbyhq.com/feathery/0814d62d-2742-454a-b8f4-7e302fdf5a24>) | 246d |
+| Squarepoint Capital | Trading Infrastructure Specialist – Graduate Program | London, Montreal, Hong Kong, New York, Singapore | Full-time | [Apply](<https://www.squarepoint-capital.com/open-opportunities?gh_jid=7757021&id=7757021>) | 231d |
+| Preference Model | Member of Technical Staff - Machine Learning Capabilities, New Graduates | Seattle, WA; Toronto, ON, Canada; SF | Full-time | [Apply](<https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6>) | 231d |
+| Feathery | Full Stack Engineer, Early Career | Toronto, ON, Canada | Full-time | [Apply](<https://jobs.ashbyhq.com/feathery/0814d62d-2742-454a-b8f4-7e302fdf5a24>) | 246d |
 | Cresta | Forward Deployed Engineering Intern (AI Agent) | Toronto, Canada (Hybrid) | Unknown | [Apply](<https://job-boards.greenhouse.io/cresta/jobs/5106468008>) | 322d |
 | mthree | Ingénieur(e) en soutien de production \| Programme diplômés Cloud, DevOps et SRE / Production Support Engineer \| Cloud, DevOps & SRE Graduate Programme | Montréal, Quebec, Canada | Full-time | [Apply](<https://mthree.com/careers/job?gh_jid=4454650006>) | 608d |
 | Squarepoint Capital | Graduate Software Developer | London, Montreal, Singapore, Warsaw | Full-time | [Apply](<https://www.squarepoint-capital.com/open-opportunities?gh_jid=6040910&id=6040910>) | 920d |
-| Acceldata | Software Engineering Co-op | Kitchener | Unknown | [Apply](<https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4>) | 1064d |
-| Databricks | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | Summer 2027 | [Apply](<https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002>) | 1235d |
+| Databricks | Software Engineering Intern (2027) | SF; Bellevue, WA; Mountain View, CA; Vancouver, BC, Canada | Summer 2027 | [Apply](<https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002>) | 1235d |
 
-### Everywhere else (706)
+### Everywhere else (694)
 
 | Company | Role | Location | Term | Application | Age |
 | --- | --- | --- | --- | --- | --- |
@@ -224,12 +224,10 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Foot Locker | Technology Intern - iOS Mobile Engineering | NYC | Summer 2027 | [Apply](<https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us>) UNVERIFIED | Unknown |
 | DMC Engineering | Automation Engineer Intern (UW Seattle Summer 2027) | Seattle | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508378008>) | 7d |
 | Skydio | Wireless Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true>) | 7d |
-| Warp Sciences | Member of Technical Staff Intern, Post-Training | South San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9>) | 7d |
 | eClerx | AI Engineer | NYC | Full-time | [Apply](<https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124>) UNVERIFIED | Unknown |
 | T-Mobile | AI Engineering Intern - IntentCX AI Agents Team | Bellevue, WA | Summer 2027 | [Apply](<https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384639>) UNVERIFIED | Unknown |
 | Snap | Machine Learning Engineer Intern | LA; Bellevue, WA; Sunnyvale, CA | Summer 2027 | [Apply](<https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI>) UNVERIFIED | Unknown |
 | Snap | Software Engineer Intern - Summer 2027 | LA; NYC; Bellevue, WA; Sunnyvale, CA | Summer 2027 | [Apply](<https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI>) UNVERIFIED | Unknown |
-| T-Mobile | AI Engineer Intern | Bellevue, WA | Summer 2027 | [Apply](<https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737>) UNVERIFIED | Unknown |
 | United Imaging Healthcare | AI Engineer Intern | Bellevue, WA | Unknown | [Apply](<https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730450>) UNVERIFIED | Unknown |
 | Microsoft | Software Engineer | Annapolis Junction, MD; Redmond, WA; Reston, VA | Full-time | [Apply](<https://apply.careers.microsoft.com/careers/job/1970393557098591>) UNVERIFIED | Unknown |
 | Charta Health | Forward Deployed AI Engineer Intern | SF; NYC | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/chartahealth/0c76d54d-0ca8-4ab6-b360-c2dbae7b17cf/application?embed=true>) | 10d |
@@ -240,7 +238,7 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | DMC Engineering | Entry Level Software Engineer (Missouri S&T Spring 2027) | Chicago (Headquarters); Seattle | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509041008>) | 10d |
 | DMC Engineering | Entry Level Software Engineer (WashU Spring 2027) | Chicago (Headquarters); Seattle | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509038008>) | 10d |
 | DMC Engineering | Entry Level Software Engineer | Seattle, WA; Chicago, IL | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509035008>) | 10d |
-| DMC Engineering | Entry Level Software Engineer (NC State Spring 2027) | Chicago (Headquarters); Seattle | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008>) | 10d |
+| DMC Engineering | Entry Level Software Engineer - NC State Spring 2027 | United States | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5509001008>) | 10d |
 | DMC Engineering | Entry Level Software Engineer - Mines Spring 2027 | Seattle, WA; Chicago, IL | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5508984008>) | 10d |
 | Perplexity AI | Member of Technical Staff - Software Engineer - AI Policy and Strategic Initiatives | Washington, DC; SF | Full-time | [Apply](<https://jobs.ashbyhq.com/perplexity/db7270c8-3eeb-45aa-b759-b65b9638c4a0/application?embed=true>) | 10d |
 | Genius Sports | Engineering Intern | NYC | Summer 2027 | [Apply](<https://boards.greenhouse.io/geniussports/jobs/7988854003>) | 10d |
@@ -253,14 +251,14 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Planet Labs | Software Engineer Intern - Enterprise AI | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/planetlabs/jobs/8448489>) | 11d |
 | Apple | AR/VR Applications Engineer - VisionOS Spatial Media - Vision Products Software | Sunnyvale, CA | Full-time | [Apply](<https://jobs.apple.com/en-us/details/200698930>) UNVERIFIED | Unknown |
 | Genentech | Technical Development Intern - Pharma - Engineering and Computer Science Focus | South SF | Summer 2027 | [Apply](<https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Engineering-and-Computer-Science-Focus_202612-131522>) UNVERIFIED | Unknown |
-| Parasail | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo | Full-time | [Apply](<https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7>) | 11d |
+| Parasail | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA | Full-time | [Apply](<https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7>) | 11d |
 | Samsung Research America | Software Engineer Intern - Knox Security | Mountain View, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002>) | 11d |
 | Celonis | Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern | New York, US, New York | Unknown | [Apply](<https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003>) | 11d |
 | Humble Robotics | Autonomy Engineer Intern - Data | SF | Summer 2027 | [Apply](<https://jobs.lever.co/humble-robotics/01948ad0-47d3-48c0-9961-340c0d8e6aeb/apply>) | 11d |
 | Gauntlet Networks | Quant Developer (Early Career) | New York City / San Francisco / Los Angeles / Remote | Full-time | [Apply](<https://jobs.lever.co/gauntlet/978063ac-f71a-4bfa-973a-4de0c65ec344>) | 11d |
 | Winklevoss Capital | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28/application?embed=true>) | 11d |
-| AgentDynamics | Forward Deployed Software Engineer – Early Career | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true>) | 11d |
-| UntilLabs | Robotics & Software Intern | Bay Area | Summer 2027 | [Apply](<https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c>) | 12d |
+| AgentDynamics | Forward Deployed Software Engineer – Early Career | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346/application?embed=true>) | 12d |
+| UntilLabs | Robotics & Software Intern | United States | Summer 2027 | [Apply](<https://jobs.lever.co/until/b4d67737-7062-458d-8fa9-96faef5f320c>) | 12d |
 | Hewlett Packard Enterprise | Cloud Developer Intern | Sunnyvale, CA | Unknown | [Apply](<https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074>) UNVERIFIED | Unknown |
 | Sinclair | Associate Engineer - Software Development | Seattle, WA | Full-time | [Apply](<https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17757>) UNVERIFIED | Unknown |
 | Amazon | Forward Deployed Engineer – Software Engineer Early Career | Seattle, WA; Arlington County, Arlington, VA | Full-time | [Apply](<https://amazon.jobs/en/jobs/10624864/forward-deployed-engineer-aws-sde-early-career-us-gov-cleared-2027>) UNVERIFIED | Unknown |
@@ -283,7 +281,7 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Amazon | Software Engineer Intern | SF | Winter 2027 | [Apply](<https://amazon.jobs/en/jobs/10622150/software-engineering-intern>) UNVERIFIED | Unknown |
 | Amazon | Software Engineer Intern | SF | Winter 2027 | [Apply](<https://amazon.jobs/en/jobs/10622149/software-engineering-intern>) UNVERIFIED | Unknown |
 | Scout AI | Embedded Software Engineer Intern (Summer 2027) | Sunnyvale, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/scout-ai/58cb9e6d-c026-4318-8f0f-4f34ca159292>) | 13d |
-| Philo Labs | Member of Technical Staff Intern | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true>) | 13d |
+| Philo Labs | Member of Technical Staff Intern | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/philolabs/1b8fea9c-5a1c-48af-b201-1fdd6c3f88a8/application?embed=true>) | 14d |
 | Samsung | Generative AI Software Engineer Intern | San Jose, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003>) | 14d |
 | Echodyne | Summer Intern - Software Test Engineering | Kirkland, WA | Unknown | [Apply](<https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006>) | 14d |
 | Woven | Machine Learning Engineer Intern - Vehicle Pose Sensor Fusion | Palo Alto, CA | Unknown | [Apply](<https://jobs.lever.co/woven-by-toyota/11749443-9b77-4ab9-8f88-3a60a73fcbcd/apply>) | 14d |
@@ -293,9 +291,9 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | HeartFlow | Software Development Intern - Reporting and Visualization | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004>) | 14d |
 | CodeRabbit | Software Engineer Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/coderabbit/3e1860f2-46d9-4141-8618-ea8491e2723a/application?embed=true>) | 14d |
 | Intuitive Surgical | Computer Vision Engineer Intern | Sunnyvale, CA | Summer 2027 | [Apply](<https://jobs.smartrecruiters.com/Intuitive/744000165830379>) UNVERIFIED | Unknown |
-| Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US | Unknown | [Apply](<https://www.pinterestcareers.com/jobs?gh_jid=8443043>) | 14d |
+| Pinterest | Software Engineer Intern | Remote in USA | Summer 2027 | [Apply](<https://www.pinterestcareers.com/jobs?gh_jid=8443043>) | 14d |
 | KLA | AI and Machine Learning Engineering Intern - Multiple Teams | Milpitas, CA | Unknown | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389>) UNVERIFIED | Unknown |
-| Seven Research | Machine Learning Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | 16d |
+| Seven Research | Machine Learning Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008>) | 17d |
 | KLA | Software Engineer Intern | Milpitas, CA | Winter 2027 | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462>) UNVERIFIED | Unknown |
 | Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | Summer 2027 | [Apply](<https://www.tesla.com/careers/search/job/292179>) UNVERIFIED | Unknown |
 | TerraPower | Digital Twin Developer Intern | Bellevue, WA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009>) | 17d |
@@ -328,7 +326,7 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Coco Robotics | System Software Engineer | Palo Alto, CA; SF; LA; United States | Full-time | [Apply](<https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64/application?embed=true>) | 20d |
 | TikTok | AI Agent Research Engineer Project Intern - TikTok Generalized Arch | San Jose, CA | Winter 2027 | [Apply](<https://lifeattiktok.com/search/7712474541516687621>) UNVERIFIED | Unknown |
 | ByteDance | Software Engineer Graduate Intern | San Jose, CA | Fall 2027 | [Apply](<https://jobs.bytedance.com/en/position/7714218114375764277/detail>) UNVERIFIED | Unknown |
-| Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 | [Apply](<https://boards.greenhouse.io/robinhood/jobs/8417735>) | 20d |
+| Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | Summer 2027 | [Apply](<https://boards.greenhouse.io/robinhood/jobs/8417735>) | 21d |
 | Simons Foundation | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210>) UNVERIFIED | Unknown |
 | Solidigm | AI Software Engineer Intern | San Jose, CA | Unknown | [Apply](<https://jobs.smartrecruiters.com/Solidigm/744000164417609>) UNVERIFIED | Unknown |
 | Amazon | Software Developer Engineer Intern | San Jose, CA; San José Province, San José, Costa Rica | Unknown | [Apply](<https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern>) UNVERIFIED | Unknown |
@@ -345,7 +343,7 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | SambaNova | Cloud Platform Engineer Intern (San Jose) | San Jose, California, United States | Unknown | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6271352004>) | 26d |
 | SambaNova Systems | Runtime Engineer Intern | Austin, TX; San Jose, CA | Summer 2027 | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6270727004>) | 27d |
 | Amazon | Front-End Engineer Intern | Seattle, WA; Chicago, IL; Bellevue, WA | Winter 2027 | [Apply](<https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us>) UNVERIFIED | Unknown |
-| Swarm Aero | Software Engineer, Real-Time Systems (Early Career) | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e>) | 27d |
+| Swarm Aero | Software Engineer, Real-Time Systems (Early Career) | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e>) | 27d |
 | Illumio | Engineering Intern - Architecture Platform | Sunnyvale, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true>) | 28d |
 | Serko | Software Engineer 1 | Seattle, WA | Full-time | [Apply](<https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply>) | 28d |
 | Illumio | Security Platforms Engineer Intern - Security Platforms | Sunnyvale, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/illumio/95bc7491-9b2f-493c-9297-e9cb36a63b45/application?embed=true>) | 28d |
@@ -353,25 +351,25 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | PhysicsX | Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027 | New York, United States | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101>) | 28d |
 | PhysicsX | Simulation Engineer Intern – Explicit FEA - Summer 2027 | New York, United States | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044995101>) | 28d |
 | Benchling | Software Engineer Intern | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099/application?embed=true>) | 28d |
-| PhysicsX | Simulation Engineer Intern - Casting Specialist - Summer 2027 | New York, United States | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101>) | 28d |
+| PhysicsX | Simulation Engineer Intern - Casting Specialist - Summer 2027 | New York, United States | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101>) | 29d |
 | KLA | Software Engineer Intern | Milpitas, CA | Unknown | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2642953>) UNVERIFIED | Unknown |
 | Samsung | Software Development Engineer Intern | Mountain View, CA | Unknown | [Apply](<https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018>) UNVERIFIED | Unknown |
 | PhysicsX | Simulation Engineer Intern – CFD - Summer 2027 | New York, United States | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043646101>) | 31d |
 | PhysicsX | Simulation Engineer Intern – FEA - Summer 2027 | New York, United States | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043709101>) | 31d |
-| Trener Robotics | Robotics Engineer / Lab Technician Intern | San Jose, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74/application?embed=true>) | 31d |
+| Trener Robotics | Robotics Engineer / Lab Technician Intern | San Jose, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/trener-robotics/49c2c8a6-7016-4c54-895e-9a3a4a060a74/application?embed=true>) | 32d |
 | HeartFlow | Platform Engineering Intern (Summer 2027) | San Francisco, California | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004>) | 32d |
 | Amperity | Software Development Engineer Intern | Seattle, WA | Summer 2027 | [Apply](<https://amperity.com/careers>) UNVERIFIED | Unknown |
-| Inferact | Inference Engineer Co-op | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa/application?embed=true>) | 32d |
+| Inferact | Inference Engineer Co-op | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/inferact/2b6032f9-12a5-4083-b5e6-4bec5376cbaa/application?embed=true>) | 33d |
 | Aurora Innovation | Safety & Systems Engineering Intern | Mountain View, CA; Pittsburgh, PA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/aurora-operations-inc/058e3b3a-dd13-4736-84a8-b19d5de2c9f5>) | 33d |
 | Cadence Design Systems | Software Engineer Intern | San Jose, CA | Unknown | [Apply](<https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254>) UNVERIFIED | Unknown |
 | Samsung | Intern, Architecture Research Engineer (Agentic AI Workload Characterization) | San Jose, California, United States | Unknown | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208600003>) | 33d |
-| Kira Learning | Software Engineer (Entry Level) | New York or San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7>) | 33d |
+| Kira Learning | Software Engineer (Entry Level) | SF; NYC | Full-time | [Apply](<https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7>) | 33d |
 | Kira Learning | Software Engineer Intern | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe/application?embed=true>) | 33d |
 | Truveta | Software Engineer Intern | Seattle, WA | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/truveta/jobs/6249810004>) | 33d |
 | Samsung | Architecture Research Engineer Intern - MoE Placement for Serving at Scale | San Jose, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208494003>) | 33d |
 | Airbnb | Software Engineer Intern | SF | Summer 2027 | [Apply](<https://careers.airbnb.com/positions/8360478>) UNVERIFIED | Unknown |
 | KLA | Software Applications Engineer Intern | Milpitas, CA | Unknown | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337>) UNVERIFIED | Unknown |
-| Warp Sciences | Member of Technical Staff Intern - Robotics Learning | South San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9>) | 34d |
+| Warp Sciences | Member of Technical Staff Intern - Robotics Learning | South SF | Unknown | [Apply](<https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9>) | 34d |
 | Marvell | AI Infrastructure Engineer Intern | Santa Clara, CA | Summer 2027 | [Apply](<https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/AI-Infrastructure-Engineer-Intern--MS---Summer-2027_2604829>) UNVERIFIED | Unknown |
 | NeuroSpark | AI Inference & Training Framework Engineer Intern | Santa Clara, CA | Unknown | [Apply](<https://ats.rippling.com/neurospark/jobs/349c061d-1b7b-4876-acf0-57f53c7263ea>) UNVERIFIED | Unknown |
 | Forterra | Software Engineer Intern | Winter Park, FL; Durham, NC; East Palo Alto, CA; Clarksburg, MD; Arlington County, Arlington, VA | Unknown | [Apply](<https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395>) UNVERIFIED | Unknown |
@@ -380,49 +378,49 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | ICONIQ Capital | AI Engineer Intern | NYC | 2027 | [Apply](<https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455>) | 38d |
 | Reliable Robotics | Flight Software Engineer Intern (Summer 2027) | Mountain View, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/reliable-robotics/cbd31c94-5a83-4d1e-8252-de67a5e594ed>) | 38d |
 | Reliable Robotics | Flight Simulation Engineering Intern (Summer 2027) | Mountain View, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/reliable-robotics/0cd44e07-169f-4664-bf31-cded94b93deb>) | 38d |
-| Samsung | Compiler Engineer Intern | San Jose, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003>) | 38d |
+| Samsung | Compiler Engineer Intern | San Jose, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202902003>) | 39d |
 | Muon Space | Software Engineer Intern - Information Systems | San Jose, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/muonspace/jobs/5293973007>) | 39d |
 | Octant Bio | Software Engineering Intern | Emeryville, CA | Summer 2027 | [Apply](<https://www.octant.bio/jobs>) UNVERIFIED | Unknown |
-| Shield AI | Summer 2027 - Software Engineer Intern | San Diego, CA, US; Seattle, WA, US; Arlington, VA, US; Dallas, TX, US | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a>) | 39d |
+| Shield AI | Summer 2027 - Software Engineer Intern | San Diego, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/shield/db04c516-d21a-449c-8bfd-1cf830eafb5a>) | 39d |
 | SK hynix | Embedded Software Engineer Intern | San Jose | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4504499009>) | 40d |
 | Lightmatter | Systems Engineering, Intern Summer 2027 | Mountain View, CA | Summer 2027 | [Apply](<https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008>) | 40d |
 | Brex | Software Engineer Intern | SF | Summer 2027 | [Apply](<https://www.brex.com/careers/8936403002>) UNVERIFIED | Unknown |
 | Astranis | Embedded Software Developer, Network/Payload Intern (Summer 2027) | San Francisco | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/astranis/jobs/4704569006>) | 41d |
-| Chalk | Forward Deployed Engineer - New Grad | SF; NY | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f>) | 41d |
+| Chalk | Forward Deployed Engineer - New Grad | SF; NYC | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/chalk/927c74a5-1b40-490d-b3be-a29baec4db6f>) | 41d |
 | Skydio | Middleware Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03/application?embed=true>) | 41d |
 | Skydio | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, California, United States | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded>) | 41d |
 | Addepar | Data Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/addepar1/jobs/8910327002>) | 41d |
 | Addepar | AI Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/addepar1/jobs/8927543002>) | 41d |
 | Addepar | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/addepar1/jobs/8927531002>) | 41d |
-| Etched | Chip Simulation Software Intern | San Jose | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8>) | 42d |
+| Etched | Chip Simulation Software Intern | San Jose, CA | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/Etched/27e5bd6b-9357-45f0-9e79-cfa2bf4eeba8>) | 42d |
 | Pivotal Aero | Internship, Software Engineering (Summer 2027) | Palo Alto, CA | Summer 2027 | [Apply](<https://jobs.lever.co/pivotal/3a80913d-886a-4d22-bf5e-9a011b157ec4>) | 42d |
 | Illumio | Engineering Intern, SRE | Sunnyvale, California - HQ | Unknown | [Apply](<https://jobs.ashbyhq.com/illumio/2bcba5c3-c6e7-407c-92b2-73027594789e>) | 42d |
 | Lila Sciences | Applied AI Platform Engineer Co-op | SF | Unknown | [Apply](<https://job-boards.greenhouse.io/lilasciences/jobs/4472540009>) | 42d |
-| Ande | Software Engineer, AI (Early Career) | New York City | Full-time | [Apply](<https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1>) | 44d |
+| Ande | Software Engineer, AI (Early Career) | NYC | Full-time | [Apply](<https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1>) | 44d |
 | Parspec | Applied AI Engineer Intern | San Mateo, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/parspec/0a897c21-0df7-40ba-85f2-694bf6678504/application?embed=true>) | 45d |
 | Astranis | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/astranis/jobs/4704571006>) | 45d |
 | Docusign | Agentic AI Engineer Intern | SF | Unknown | [Apply](<https://careers.docusign.com/jobs/30587?icims=1&lang=en-us>) UNVERIFIED | Unknown |
-| Notion | Software Engineering Intern, Full Stack (Summer 2027) | San Francisco, California | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413>) | 45d |
-| Notion | Software Engineering Intern, iOS (Summer 2027) | New York, New York | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947>) | 45d |
+| Notion | Software Engineering Intern, Full Stack (Summer 2027) | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413>) | 45d |
+| Notion | Software Engineering Intern, iOS (Summer 2027) | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947>) | 45d |
 | Shield AI | Perception Software Engineering Intern - Hardware Test - Software Engineering | Seattle, WA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29/application?embed=true>) | 45d |
 | Samsara | Software Engineer Intern | SF | Unknown | [Apply](<https://www.samsara.com/company/careers/roles/8358786>) UNVERIFIED | Unknown |
-| Waymo | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | Summer 2027 | [Apply](<https://careers.withwaymo.com/jobs?gh_jid=8350832>) | 45d |
+| Waymo | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | SF | Summer 2027 | [Apply](<https://careers.withwaymo.com/jobs?gh_jid=8350832>) | 45d |
 | Galaxy | 2027 Digital Infrastructure Intern - NYC | New York | 2027 | [Apply](<https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6250002004>) | 45d |
 | Tinder | Backend Engineer Intern | Palo Alto, CA; LA | Summer 2027 | [Apply](<https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply>) | 46d |
 | Tinder | Machine Learning Engineer Intern | Palo Alto, CA | Summer 2027 | [Apply](<https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72/apply>) | 46d |
 | Tinder | iOS Engineer Intern | Palo Alto, CA; LA | Summer 2027 | [Apply](<https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef/apply>) | 46d |
 | Etched | Infrastructure Engineering & Projects Intern | San Jose | Unknown | [Apply](<https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b>) | 46d |
 | Nooks | Software Engineer Intern | Seattle, WA; SF | Unknown | [Apply](<https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb/application?embed=true>) | 46d |
-| Palantir | Software Engineer, Internship - Sovereign AI Systems | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312>) | 46d |
-| StubHub | Software Engineer I (New Grad) - Consumer Experience | New York, New York, United States | Full-time | [Apply](<https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101>) | 46d |
-| Palantir | Software Engineer, Internship - Connectivity Platform and Product | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743>) | 47d |
-| Palantir | Software Engineer, Internship - Data Connectors | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a>) | 47d |
+| Palantir | Software Engineer, Internship - Sovereign AI Systems | NYC | Unknown | [Apply](<https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312>) | 46d |
+| StubHub | Software Engineer I (New Grad) - Consumer Experience | NYC | Full-time | [Apply](<https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101>) | 46d |
+| Palantir | Software Engineer, Internship - Connectivity Platform and Product | NYC | Unknown | [Apply](<https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743>) | 47d |
+| Palantir | Software Engineer, Internship - Data Connectors | NYC | Unknown | [Apply](<https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a>) | 47d |
 | Etched | IA Research Engineer Intern - Kernels | San Jose, CA | Fall 2027 | [Apply](<https://jobs.ashbyhq.com/etched/05d67dff-a7a4-4ece-a809-3200d95e7440/application?embed=true>) | 48d |
 | Nex | Software Engineer Intern - Sports & Fitness - Game Development | San Jose, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/nex/jobs/5421056008>) | 48d |
-| SambaNova | Machine Learning Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6240725004>) | 48d |
+| SambaNova | Machine Learning Engineer - New Grad | Austin, TX; San Jose, CA | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6240725004>) | 48d |
 | GenMD | Member of Technical Staff Intern - Applied AI | Palo Alto, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/genmd/47c4fc76-f21f-402b-9d5c-45bafe30aa2c/application?embed=true>) | 49d |
 | Astro Mechanica | Software Engineering Intern | San Francisco | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/Astro-Mechanica/740cedb6-3c69-49c2-8662-7997799b8c87>) | 49d |
-| Verkada | Backend Software Engineer - University Graduate 2027 | San Mateo, CA United States | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5280545007>) | 49d |
+| Verkada | Backend Software Engineer - University Graduate 2027 | San Mateo, CA | Full-time 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5280545007>) | 49d |
 | ID.me | Summer Intern 2027 - Product Security Engineering Intern | Mountain View, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8076649003>) | 49d |
 | Roku | Software Engineer Intern - AI Engineering | San Jose, CA | Summer 2027 | [Apply](<https://www.weareroku.com/jobs/8258241>) UNVERIFIED | Unknown |
 | Firework | Data Engineer Intern | San Mateo, CA | Unknown | [Apply](<https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09/apply>) | 52d |
@@ -430,10 +428,10 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Zoox | Software Engineer Intern, Software Platforms & Product \[Summer 2027\] | Foster City, CA | Summer 2027 | [Apply](<https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520>) | 52d |
 | Nintendo | Intern - Software Engineer, Performance Tools (NTD) | Redmond, WA | Summer 2027 | [Apply](<https://careers.nintendo.com/?gh_jid=4473568009>) | 52d |
 | Nintendo | Intern - Software Engineer, Graphics (NTD) | Redmond, WA | Summer 2027 | [Apply](<https://careers.nintendo.com/?gh_jid=4473550009>) | 52d |
-| Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | Summer 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8333074>) | 52d |
+| Stripe | Master's Machine Learning Engineer, Intern | Seattle, WA; SF; NYC | Summer 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8333074>) | 52d |
 | Overland AI | Software Engineering Intern | Seattle, WA | Summer 2027 | [Apply](<https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e>) UNVERIFIED | Unknown |
 | Nintendo | Intern - Software Engineer, Connectivity (NTD) | Redmond, WA | Summer 2027 | [Apply](<https://careers.nintendo.com/?gh_jid=4472147009>) | 53d |
-| Talos | Software Engineer Intern, Dealer | New York | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977>) | 53d |
+| Talos | Software Engineer Intern, Dealer | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/Talos-Trading/91fd5274-3b6b-43cf-b366-9f6dc2ae5977>) | 53d |
 | Talos | Software Engineer Intern - Trading | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/Talos-Trading/2c833180-484f-4657-80e3-f822cf1a0285/application?embed=true>) | 53d |
 | PTC | Arena Engineering Intern | San Mateo, CA | Summer 2027 | [Apply](<https://ptc.wd1.myworkdayjobs.com/ptc/job/USA-San-Mateo-CA/Arena-Engineering-Intern_JR112955>) UNVERIFIED | Unknown |
 | NVIDIA | Compiler Software Engineer Intern | Redmond, WA | Summer 2027 | [Apply](<https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607>) UNVERIFIED | Unknown |
@@ -442,26 +440,26 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Nintendo | Intern - Software Engineer, CPU Profiler (NTD) | Redmond, WA | Summer 2027 | [Apply](<https://careers.nintendo.com/?gh_jid=4469762009>) | 54d |
 | Nintendo | Intern - Software Engineer, CPU Debugger (NTD) | Redmond, WA | Summer 2027 | [Apply](<https://careers.nintendo.com/?gh_jid=4471972009>) | 54d |
 | Nintendo | Intern - Software Engineer, DevOps (NTD) | Redmond, WA | Summer 2027 | [Apply](<https://careers.nintendo.com/?gh_jid=4472002009>) | 54d |
-| Axiom Math | Member of Technical Staff Intern | Palo Alto; London | Unknown | [Apply](<https://jobs.ashbyhq.com/axiommath/bc494f2d-64d0-4f8e-a18a-3c9059d5940e>) | 54d |
-| Certa | Frontend Engineer Intern | London, UK; Remote in India; SF; Jaipur, Rajasthan, India | Unknown | [Apply](<https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true>) | 54d |
-| Mercor | Research Engineer, Intern – Benchmarking | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae>) | 55d |
+| Axiom Math | Member of Technical Staff Intern | Palo Alto, CA; London, UK | Unknown | [Apply](<https://jobs.ashbyhq.com/axiommath/bc494f2d-64d0-4f8e-a18a-3c9059d5940e>) | 55d |
+| Certa | Frontend Engineer Intern | London, UK; Remote in India; SF; Jaipur, Rajasthan, India | Unknown | [Apply](<https://jobs.ashbyhq.com/certa/9f7caf0b-46ff-49ab-ae78-62deadec106e/application?embed=true>) | 55d |
+| Mercor | Research Engineer, Intern – Benchmarking | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae>) | 55d |
 | Mercor | Research Engineer Intern - Multiple Teams | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca/application?embed=true>) | 55d |
 | SambaNova | Cloud Platform Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224940004>) | 55d |
-| SambaNova | ML Infrastructure Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224938004>) | 55d |
-| SambaNova | Compiler Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224835004>) | 55d |
+| SambaNova | ML Infrastructure Engineer - New Grad | Austin, TX; San Jose, CA | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224938004>) | 55d |
+| SambaNova | Compiler Engineer - New Grad | Austin, TX; San Jose, CA | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224835004>) | 55d |
 | Vigil Labs | Software Engineer Intern | Palo Alto, CA | Unknown | [Apply](<https://simplify.jobs/p/4712ce89-b48c-4c1c-9db2-5b03917f8bb2>) UNVERIFIED | Unknown |
 | Cohesity | Software Engineer Intern | Santa Clara, CA | Summer 2027 | [Apply](<https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2>) UNVERIFIED | Unknown |
-| Skydio | Autonomy Engineer Intern, 2027 | San Mateo, California, United States | 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b>) | 57d |
+| Skydio | Autonomy Engineer Intern, 2027 | San Mateo, CA | 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b>) | 57d |
 | Hewlett Packard Enterprise | AI/ML Developer Intern | San Jose, CA | Unknown | [Apply](<https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California/AI-ML-Developer-Intern_1217413>) UNVERIFIED | Unknown |
 | Scout AI | AI Engineer Intern - Fury Team | Sunnyvale, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99/application?embed=true>) | 59d |
 | MongoDB | 2027 - Summer Software Engineer Intern, Dublin | Dublin | Summer 2027 | [Apply](<https://www.mongodb.com/careers/job?gh_jid=8267099>) | 59d |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Vehicle Controls (Summer 2027) | Palo Alto, California; Irvine, California | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c>) | 60d |
 | Rivian and Volkswagen Group Technologies | Software Engineering Intern - Embedded Platforms (Summer 2027) | Palo Alto, California; Irvine, California; Champaign, Illinois | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048>) | 60d |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (Summer 2027) | Palo Alto, California; Irvine, California | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f>) | 60d |
-| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027) | Palo Alto, California; Irvine, California | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160>) | 60d |
-| Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics (Summer 2027) | Palo Alto, California; Irvine, California | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464>) | 60d |
-| Palantir | Forward Deployed Software Engineer, Internship - Warp Speed | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb>) | 60d |
-| Palantir | Forward Deployed Software Engineer, New Grad - Warp Speed | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7>) | 60d |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Connected Systems (Summer 2027) | Palo Alto, CA; Irvine, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f>) | 60d |
+| Rivian and Volkswagen Group Technologies | Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027) | Palo Alto, CA; Irvine, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160>) | 60d |
+| Rivian and Volkswagen Group Technologies | Data Engineering Intern - AI & Analytics (Summer 2027) | Palo Alto, CA; Irvine, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/rivianvw.tech/7967cd44-5469-48b8-b69f-f036e4098464>) | 60d |
+| Palantir | Forward Deployed Software Engineer, Internship - Warp Speed | NYC | Unknown | [Apply](<https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb>) | 60d |
+| Palantir | Forward Deployed Software Engineer, New Grad - Warp Speed | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7>) | 60d |
 | Skydio | Frontend Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application?embed=true>) | 60d |
 | Twitch | Undergrad Software Engineer Intern | SF | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/twitch/jobs/8886605002>) | 60d |
 | Twitch | Undergrad Software Engineering Intern | SF | Spring 2028 | [Apply](<https://job-boards.greenhouse.io/twitch/jobs/8886748002>) | 60d |
@@ -471,11 +469,11 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Uber | Software Engineer Intern | Seattle, WA; SF; Sunnyvale, CA | Unknown | [Apply](<https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/303922>) UNVERIFIED | Unknown |
 | GlobalFoundries | AI Software Intern | Santa Clara, CA; Richardson, TX | Summer 2027 | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Intern--Summer-2027-_JR-2604029>) UNVERIFIED | Unknown |
 | Integrate | Software Engineer Intern | Seattle, WA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3/application?embed=true>) | 62d |
-| SambaNova | AI Performance Engineer - New Grad | Austin, Texas, United States; San Jose, California, United States | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224936004>) | 62d |
+| SambaNova | AI Performance Engineer - New Grad | Austin, TX; San Jose, CA | Full-time | [Apply](<https://sambanova.ai/sambanova-available-positions?gh_jid=6224936004>) | 62d |
 | Skydio | Mobile Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52/application?embed=true>) | 62d |
 | Humble Robotics | Embedded Software Engineer, 2027 Internship | San Francisco | 2027 | [Apply](<https://jobs.lever.co/humble-robotics/8d1fb5d7-9b07-4fac-8c39-e395dca7f2b3>) | 62d |
-| Palantir | Software Engineer, Internship - Query Engines | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13>) | 63d |
-| Palantir | Software Engineer, New Grad - Query Engines | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac>) | 63d |
+| Palantir | Software Engineer, Internship - Query Engines | NYC | Unknown | [Apply](<https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13>) | 63d |
+| Palantir | Software Engineer, New Grad - Query Engines | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac>) | 63d |
 | Healthpeak Properties | Forward Deployed Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://healthpeak.applytojob.com/apply/ss4v1Qi95q/Forward-Deployed-Software-Engineer-Internship>) UNVERIFIED | Unknown |
 | AiDash | Software Engineer Intern - Backend | Palo Alto, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/aidashinc/jobs/4436057009>) | 67d |
 | Engramme | Back-End Software Engineer Co-op Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696/application?embed=true>) | 68d |
@@ -483,32 +481,32 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Engramme | Machine Learning Engineer Co-op Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/engramme/36691537-e0fd-4aa9-9fcd-2618b433fac1/application?embed=true>) | 68d |
 | Point72 | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://boards.greenhouse.io/point72/jobs/8885733002>) | 68d |
 | Simbe Robotics | Robot Software Engineer Intern - Spring & Summer 2027 | San Francisco Bay Area | Spring 2027 | [Apply](<https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c>) | 69d |
-| Armadin | Summer 2027 Internship - Member of Technical Staff - Frontend | Palo Alto | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b>) | 69d |
+| Armadin | Summer 2027 Internship - Member of Technical Staff - Frontend | Palo Alto, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/armadin/571d7673-ce4b-414c-b736-38297d1d2b8b>) | 69d |
 | Skydio | Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c/application?embed=true>) | 69d |
 | KLA | Computer Vision/Machine Learning Intern | Milpitas, CA | Unknown | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Computer-Vision-Machine-Learning-Intern_2641921>) UNVERIFIED | Unknown |
 | Astera Labs | CyberSecurity Engineer Intern | San Jose, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4743021005>) | 70d |
 | KLA | Algorithm Engineer Intern - GPU/CUDA | Milpitas, CA | Unknown | [Apply](<https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Algorithm-Engineering-Intern--GPU-CUDA-_2642044-2>) UNVERIFIED | Unknown |
 | Affirm | IT Engineer Intern - Early Careers | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8011375003>) | 73d |
-| SageSure | Software Engineer Intern | Chicago, Illinois, United States; Jersey City, New Jersey, United States; Mountain View, California, United States | Unknown | [Apply](<https://www.sagesure.com/careers/current-job-openings?gh_jid=4719536006>) | 73d |
+| SageSure | Software Engineer Intern | Chicago, IL; Jersey City, NJ; Mountain View, CA | Unknown | [Apply](<https://www.sagesure.com/careers/current-job-openings?gh_jid=4719536006>) | 73d |
 | Coinbase | Forward Deployed Engineer Intern - HR Technology | NYC | Summer 2027 | [Apply](<https://boards.greenhouse.io/embed/job_app?token=8175510>) | 73d |
 | Anduril | 2027 Early Career Systems Engineer | Boston, Massachusetts, United States; Boulder, Colorado, United States; Costa Mesa, California, United States; Foothill Ranch, California, United States; Huntsville, Alabama, United States; Reston, Virginia, United States; Seattle, Washington, United States; Washington, District of Columbia, United States | Full-time 2027 | [Apply](<https://boards.greenhouse.io/andurilindustries/jobs/5262340007?gh_jid=5262340007>) | 73d |
 | Arcesium | Infrastructure Engineer Intern | New York | Unknown | [Apply](<https://job-boards.greenhouse.io/arcesiumllc/jobs/5257199007>) | 73d |
-| Aurelian | Software Engineer (New Grad) | Seattle | Full-time | [Apply](<https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e>) | 74d |
+| Aurelian | Software Engineer (New Grad) | Seattle, WA | Full-time | [Apply](<https://jobs.ashbyhq.com/aurelian/a2bc965f-d639-41f7-946a-67c05c22e04e>) | 74d |
 | Semgrep | Software Engineer Intern - Cloud Platform | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/semgrep/8e64dc7f-e925-4361-86d5-b01ee518c987/application?embed=true>) | 74d |
 | IMC Trading | Machine Learning Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/imc/jobs/4962456101>) | 74d |
-| DoorDash | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/doordashusa/jobs/8263774>) | 74d |
+| DoorDash | Software Engineer, Intern - Labs (Summer 2027) | SF; Sunnyvale, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/doordashusa/jobs/8263774>) | 75d |
 | Amazon | Data Engineer Intern | Seattle, WA | Winter 2027 | [Apply](<https://amazon.jobs/en/jobs/10553907/data-engineer-internship-2027-us>) UNVERIFIED | Unknown |
 | IXL Learning | Software Engineer, New Grad | San Mateo, CA | Full-time | [Apply](<https://www.ixl.com/company/jobs?gh_jid=8862043002>) | 75d |
 | Happyrobot | Product Operations Engineer Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/happyrobot.ai/875c5335-97a5-4408-a9ae-9fdefdd3b768/application?embed=true>) | 75d |
 | Skyband Systems | Summer 2027 Internship: Software Engineering | Kirkland | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/Skyband%20Systems/1e68c6d9-c810-418d-9171-f2a23f013d06>) | 75d |
-| Tenstorrent | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA) | Austin, Texas, United States; Santa Clara, California, United States | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007>) | 75d |
-| Tenstorrent | AI Software Intern | Austin, TX; Santa Clara, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007>) | 75d |
+| Tenstorrent | AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (USA) | Austin, Texas, United States; Santa Clara, California, United States | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256686007>) | 76d |
+| Tenstorrent | AI Software Intern | Austin, TX; Santa Clara, CA | Unknown | [Apply](<https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5258901007>) | 76d |
 | Meta | Software Engineer Intern - Machine Learning | Seattle, WA; Burlingame, CA; Redmond, WA; Menlo Park, CA; NYC; Bellevue, WA; Sunnyvale, CA | Winter 2027 | [Apply](<https://www.metacareers.com/jobs/945520495299801>) UNVERIFIED | Unknown |
-| Affirm | Software Engineer, Early Career (SF) | San Francisco, California, United States | Full-time | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8010617003>) | 76d |
-| Affirm | Software Engineer, Early Career (NYC) | New York, New York, United States | Full-time | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8008649003>) | 76d |
+| Affirm | Software Engineer, Early Career (SF) | SF; NYC | Full-time | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8010617003>) | 76d |
+| Affirm | Software Engineer, Early Career (NYC) | NYC | Full-time | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8008649003>) | 76d |
 | Pure Storage | Software Engineer Intern | Santa Clara, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/purestorage/jobs/8249749>) | 76d |
 | Courier Health | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/courierhealth/jobs/5258913007>) | 76d |
-| Dryft | Member of Technical Staff Intern - US | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/dryft/d4c7d1cd-a4e3-440e-ad53-4dab3391d883>) | 76d |
+| Dryft | Member of Technical Staff Intern - US | SF; Munich, Germany | Unknown | [Apply](<https://jobs.ashbyhq.com/dryft/d4c7d1cd-a4e3-440e-ad53-4dab3391d883>) | 76d |
 | Macy's | Data Systems Intern - Multiple Teams | NYC | Summer 2027 | [Apply](<https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/93388>) UNVERIFIED | Unknown |
 | West Monroe | Software Engineering Consultant Intern - AI Concentration | NYC | Unknown | [Apply](<https://westmonroe.com/careers/job-details-students>) UNVERIFIED | Unknown |
 | Roku | Software Engineer, Early Careers AI/UI | San Jose, California | Full-time | [Apply](<https://www.weareroku.com/jobs/8188704?gh_jid=8188704>) | 77d |
@@ -519,18 +517,18 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Jain Global | Data Engineer Intern | NYC | Summer 2027 | [Apply](<https://jainglobal.wd5.myworkdayjobs.com/ExternalSite/job/New-York-New-York/Data-Engineer-Intern_JR100605-1>) UNVERIFIED | Unknown |
 | Expedia Group | Mobile Engineer Intern | Seattle, WA; Austin, TX; San Jose, CA | Summer 2027 | [Apply](<https://expedia.wd108.myworkdayjobs.com/private/job/Austin-Domain-11---HomeAway/Mobile-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110306>) UNVERIFIED | Unknown |
 | Expedia Group | Software Development Engineer Intern | Seattle, WA; Austin, TX; San Jose, CA | Summer 2027 | [Apply](<https://expedia.wd108.myworkdayjobs.com/private/job/Washington---Seattle-Campus/Software-Development-Engineering-Intern---2027---Austin--San-Jose--Seattle_R-110311>) UNVERIFIED | Unknown |
-| Affirm | Software Engineer Intern (Summer 2027), Early Career | San Francisco, California, United States | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8011590003>) | 80d |
+| Affirm | Software Engineer Intern (Summer 2027), Early Career | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/affirm/jobs/8011590003>) | 80d |
 | Relling | Robotics Software Engineer Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/relling/fd72719f-24d6-4b1c-9e34-285d6a575e3e/application?embed=true>) | 80d |
-| Relling | Robotics Software Engineer - New Grad | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e>) | 80d |
+| Relling | Robotics Software Engineer - New Grad | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/Relling/a31f91ae-30f9-4e36-b9d2-2cb74c398d2e>) | 80d |
 | Bedrock Robotics | Behavior ML Engineer Intern - Learned Manipulation Policies | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/bedrock-robotics/96a6423e-7439-4cb4-9109-117b14e47f7c/application?embed=true>) | 80d |
-| ShopBack | Software Engineer Intern | NYC | Winter 2027 | [Apply](<https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98/apply>) | 80d |
-| ShopBack | Software Engineer Intern | San Francisco, California | Unknown | [Apply](<https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15>) | 80d |
+| ShopBack | Software Engineer Intern | NYC | Winter 2027 | [Apply](<https://jobs.lever.co/shopback-2/e5f5e276-e7f7-43e0-a224-5259d242fe98/apply>) | 81d |
+| ShopBack | Software Engineer Intern | SF | Winter 2027 | [Apply](<https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15>) | 81d |
 | Amazon | Software Engineer Intern | Seattle, WA; Jessup, MD; Arlington County, Arlington, VA; Denver, CO | Summer 2027 | [Apply](<https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc>) UNVERIFIED | Unknown |
 | Pinterest | Software Engineer Intern | Palo Alto, CA; Seattle, WA; SF; NYC | Summer 2027 | [Apply](<https://www.pinterestcareers.com/jobs?gh_jid=8138090>) | 81d |
 | Rivian | Engineer Intern Co-op - ML Compilers | Palo Alto, CA | Spring 2027 | [Apply](<https://careers.rivian.com/jobs/33829?icims=1>) UNVERIFIED | Unknown |
 | General Motors | AI/ML Engineer Intern - Autonomous Vehicles | Sunnyvale, CA | Summer 2027 | [Apply](<https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer--Autonomous-Vehicle--Simulation_JR-202621508>) UNVERIFIED | Unknown |
 | Muon Space | Flight Software Engineering Intern (Summer 2027) | San Jose, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/muonspace/jobs/5247725007>) | 82d |
-| Stripe | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | Summer 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8241260>) | 82d |
+| Stripe | High School Internship, Software Engineering (Summer 2027) | Seattle, WA; SF | Summer 2027 | [Apply](<https://stripe.com/jobs/search?gh_jid=8241260>) | 82d |
 | Perplexity AI | Member of Technical Staff (New Grad) | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/Perplexity/5a4cec8b-5688-497c-a5ec-884f75d09511>) | 84d |
 | RosaicLabs | Software Engineering Intern | Austin, TX; Santa Clara, CA | Unknown | [Apply](<https://jobs.lever.co/rosaiclabs/740b53d3-dd36-41fb-b49c-ab7f97505aa8/apply>) | 84d |
 | onsemi | AI & Data Engineering Intern | San Jose, CA | Spring 2027 | [Apply](<https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506526>) UNVERIFIED | Unknown |
@@ -540,18 +538,18 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Astera Labs | Packaging Automation & Data Engineering Intern | San Jose, CA | Spring 2027 | [Apply](<https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4738127005>) | 87d |
 | Astranis | Software Developer – Network Software Intern | SF | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/astranis/jobs/4705599006>) | 88d |
 | Ramp | Software Engineer Intern - Android | NYC | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8/application?embed=true>) | 89d |
-| Ramp | Software Engineering Intern, Frontend | New York, NY (HQ) | Unknown | [Apply](<https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74>) | 89d |
+| Ramp | Software Engineering Intern, Frontend | NYC | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74>) | 89d |
 | DoorDash | Machine Learning Engineer Intern - Masters | Seattle, WA; SF; NYC; Sunnyvale, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/doordashusa/jobs/8204111>) | 89d |
 | SeatGeek | Software Engineer Intern | NYC | Summer 2028 | [Apply](<https://seatgeek.com/jobs/8227553>) UNVERIFIED | Unknown |
 | Perplexity AI | Member of Technical Staff, AI Products (Early Career - Industry) | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/Perplexity/daa9120e-94ff-46e0-b4bd-4d2d290cb409>) | 89d |
-| SeatGeek | Software Engineer - New Grad | New York, New York | Full-time | [Apply](<https://seatgeek.com/jobs/8227548?gh_jid=8227548>) | 89d |
+| SeatGeek | Software Engineer - New Grad | NYC | Full-time | [Apply](<https://seatgeek.com/jobs/8227548?gh_jid=8227548>) | 89d |
 | Bracket Bot | Robotics Engineering Intern | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/bracket-bot/aecb5cb3-a96b-4ba8-863d-a1ad45414086/application?embed=true>) | 89d |
 | Astranis | Flight Software Intern (Winter 2027) | San Francisco | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/astranis/jobs/4704595006>) | 90d |
 | Astranis | Flight Software Intern (Summer 2027) | San Francisco | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/astranis/jobs/4704598006>) | 90d |
 | Astranis | Backend Software Engineer Intern - Summer 2027 | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/astranis/jobs/4705214006>) | 90d |
 | Tesla | Robotics Modeling & Simulation Engineer Intern | Palo Alto, CA | Spring 2027 | [Apply](<https://www.tesla.com/careers/search/job/284436>) UNVERIFIED | Unknown |
 | Tesla | Residential Energy Device Software Engineer Intern - Energy Engineering | Palo Alto, CA | Winter 2027 | [Apply](<https://www.tesla.com/careers/search/job/284275>) UNVERIFIED | Unknown |
-| Qumulo | Software Development Engineer (New Grad / Entry Level) | Seattle (hybrid) | Full-time | [Apply](<https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc>) | 91d |
+| Qumulo | Software Development Engineer (New Grad / Entry Level) | Seattle, WA | Full-time | [Apply](<https://jobs.ashbyhq.com/qumulo/e1cebc33-3bfc-4c86-9581-4d558cd5f8cc>) | 91d |
 | Qumulo | Software Development Engineer Intern | Seattle, WA | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/qumulo/43855947-3a85-4d1c-8b8e-e0c0ddcaf183/application?embed=true>) | 91d |
 | Atlassian | Machine Learning Intern | Seattle, WA; SF | Summer 2027 | [Apply](<https://campus-americas.icims.com/jobs/26268/machine-learning-intern%2c-2027-summer-u.s./job>) UNVERIFIED | Unknown |
 | Lazard | AI Engineer Intern | NYC | Summer 2027 | [Apply](<https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6606>) UNVERIFIED | Unknown |
@@ -564,75 +562,75 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Rilla | Software Engineer Intern | NYC; Brooklyn, NY | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/rilla/0e111ca4-3837-43d2-8507-6030a0dc32d9/application?embed=true>) | 97d |
 | DoorDash | Software Engineer Intern | Seattle, WA; SF; LA; NYC; Sunnyvale, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/doordashusa/jobs/8171041>) | 98d |
 | Ernst & Young | Data Engineer Intern - Multiple Teams | Chicago, IL; NYC | Summer 2027 | [Apply](<https://eyglobal.yello.co/jobs/nuM1c7MBNjknCC8oSMvZMg?job_board_id=c1riT--B2O-KySgYWsZO1Q>) UNVERIFIED | Unknown |
-| Cogent Security | Forward Deployed Agent Engineer, Early Career | New York, NY | Full-time | [Apply](<https://jobs.ashbyhq.com/cogent-security/0ee6520e-8da8-4498-9580-57e9ff255d21>) | 98d |
-| Figma | Software Engineer Intern (Summer 2027) | San Francisco, CA • New York, NY | Summer 2027 | [Apply](<https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004>) | 98d |
-| Pace | Member of Technical Staff, Intern | New York City | Unknown | [Apply](<https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b>) | 98d |
+| Cogent Security | Forward Deployed Agent Engineer, Early Career | NYC | Full-time | [Apply](<https://jobs.ashbyhq.com/cogent-security/0ee6520e-8da8-4498-9580-57e9ff255d21>) | 98d |
+| Figma | Software Engineer Intern (Summer 2027) | SF; NYC | Summer 2027 | [Apply](<https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004>) | 98d |
+| Pace | Member of Technical Staff, Intern | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b>) | 98d |
 | Lyft | Software Engineer Intern - Machine Learning | SF | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/lyft/job/8767726002>) UNVERIFIED | Unknown |
 | Baidu USA | Forward Deployed Engineer Intern | Mountain View, CA | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/baidu/jobs/8197142>) | 101d |
 | Veeam Software | Machine Learning Intern - AI | San Jose, CA | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101>) | 101d |
 | Veeam Software | Policy Engineering Intern | San Jose, CA | Summer 2027 | [Apply](<https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955482101>) | 101d |
 | DV Trading | Software Developer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/dvtrading/jobs/4733138005>) | 101d |
-| SK hynix | Software Engineer Intern | San Jose | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009>) | 102d |
+| SK hynix | Software Engineer Intern | San Jose, CA | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009>) | 102d |
 | Bedrock Robotics | 2027 Internship Sensor Systems Engineer | San Francisco, CA | 2027 | [Apply](<https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c>) | 102d |
 | Bedrock Robotics | Behavior Machine Learning Engineer Intern - World Models | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/bedrock-robotics/c51d682e-58ee-44de-886f-4cfacb56d2e1/application?embed=true>) | 102d |
 | Tanium | Software Engineer Intern - Summer 2027 | Emeryville, CA; Durham, NC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/tanium/jobs/8181017>) | 102d |
 | DV Trading | Client Platforms Engineer Intern - Summer 2027 | New York | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/dvtrading/jobs/4732697005>) | 102d |
 | Brevan Howard | Summer Internship Program - Systematic Trading Technology Software Engineer | NYC | Summer 2027 | [Apply](<https://wd3.myworkdaysite.com/recruiting/brevanhoward/BH_ExternalCareers/job/New-York/XMLNAME-2027-Summer-Internship-Program---Systematic-Trading-Technology-Software-Engineer--New-York_JR101597>) UNVERIFIED | Unknown |
-| Abundant | Member of Technical Staff, Research (Intern) | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996>) | 103d |
+| Abundant | Member of Technical Staff, Research (Intern) | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996>) | 103d |
 | Domino Data Lab | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://app.careerpuck.com/job-board/domino-data-lab/job/7992560?gh_jid=7992560>) | 103d |
 | Domino Data Lab | Forward Deployed Engineer Intern - Campus Recruiting 2027 | NYC | Spring 2027 | [Apply](<https://app.careerpuck.com/job-board/domino-data-lab/job/7992534?gh_jid=7992534>) | 103d |
 | Two Sigma | Software Engineering Intern - Summer 2027 | NYC | Summer 2027 | [Apply](<https://twosigma.avature.net/careers/JobDetail/14016>) UNVERIFIED | Unknown |
 | Fab2 | Automation Software Engineering Intern - Summer | Austin; San Francisco Office | Unknown | [Apply](<https://jobs.ashbyhq.com/Fab2/602d73a8-d190-4fc1-97e9-99b7f5fa7475>) | 107d |
 | Fab2 | Embedded Software Engineering Intern - Summer | San Francisco Office | Unknown | [Apply](<https://jobs.ashbyhq.com/Fab2/15020e6e-be1c-4455-95a3-aa798474cec4>) | 107d |
-| Fab2 | Fab Software Engineering Intern - Summer | Austin; San Francisco Office | Unknown | [Apply](<https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0>) | 107d |
 | Fab2 | Infrastructure Software Engineering Intern - Summer | Austin; San Francisco Office | Unknown | [Apply](<https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7>) | 107d |
 | Zipline | Aircraft Software Integration Intern | South SF | Summer 2027 | [Apply](<https://www.zipline.com/open-roles/7986848003>) UNVERIFIED | Unknown |
-| Scale AI | Software Engineer - New Grad | San Francisco, CA | Full-time | [Apply](<https://job-boards.greenhouse.io/scaleai/jobs/4730836005>) | 108d |
-| DoorDash | Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US | Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA | Full-time 2026 | [Apply](<https://job-boards.greenhouse.io/doordashusa/jobs/8163709>) | 108d |
+| Scale AI | Software Engineer - New Grad | SF | Full-time | [Apply](<https://job-boards.greenhouse.io/scaleai/jobs/4730836005>) | 108d |
+| DoorDash | Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US | Seattle, WA; SF; LA; NYC; Sunnyvale, CA | Full-time 2026 | [Apply](<https://job-boards.greenhouse.io/doordashusa/jobs/8163709>) | 109d |
 | Skydio | Autonomy Engineer Intern - Computer Vision / Deep Learning - Summer 2027 | San Mateo, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/skydio/ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9/application?embed=true>) | 109d |
 | Adobe | Software Engineer Intern | Seattle, WA; SF; Austin, TX; San Jose, CA; Waltham, MA; NYC; Lehi, UT | Summer 2027 | [Apply](<https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Software-Engineer_R171666>) UNVERIFIED | Unknown |
-| Hadrian | Robotics Engineer Intern | Los Angeles, CA; San Francisco Bay Area, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584>) | 110d |
+| Hadrian | Data Science/ Data Engineer Intern | LA; Torrance, CA | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813>) | 110d |
+| Hadrian | Robotics Engineer Intern | LA; Torrance, CA | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584>) | 110d |
+| Hadrian | Software Engineer Intern | LA; Torrance, CA | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e>) | 110d |
 | Applied Intuition | Cybersecurity Software Engineer - New Grad (2027) | Sunnyvale | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/applied/a561fff8-aa38-4a5d-8b29-66c191f7328e>) | 110d |
-| Applied Intuition | Forward Deployed Engineer - New Grad (2027) | Sunnyvale | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943>) | 110d |
+| Applied Intuition | Forward Deployed Engineer - New Grad (2027) | Sunnyvale, CA | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/applied/31140958-d768-452c-8498-0b1c7f403943>) | 110d |
 | Armadin | Software Engineer Intern - Agent Systems | Palo Alto, CA | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/armadin/8ddb9c3a-3031-42d4-ad68-adcc865e32cf/application?embed=true>) | 110d |
 | Eulerity | Backend Developer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/eulerity/jobs/4709040006>) | 111d |
 | WhatNot | Software Engineer Intern | Seattle, WA; SF; LA; NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/whatnot/928ffdca-b316-40ce-b82b-94b570919bcd/application?embed=true>) UNVERIFIED | Unknown |
-| Stripe | Software Engineer, New Grad | San Francisco, Seattle, New York | Full-time | [Apply](<https://stripe.com/jobs/search?gh_jid=8128744>) | 112d |
+| Stripe | Software Engineer, New Grad | Seattle, WA; SF; NYC | Full-time | [Apply](<https://stripe.com/jobs/search?gh_jid=8128744>) | 112d |
 | Sierra | Software Engineer Intern - Agent | SF; NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e/application?embed=true>) | 112d |
-| HP IQ | Software Engineering Intern, AML Platform (Summer 2027) | San Francisco, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/hpiq/jobs/6114781004>) | 112d |
+| HP IQ | Software Engineering Intern, AML Platform (Summer 2027) | SF | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/hpiq/jobs/6114781004>) | 112d |
 | C3.ai | Software Engineer Intern | Redwood City, CA | Summer 2027 | [Apply](<https://c3.ai/job-description/8739037002?gh_jid=8739037002>) UNVERIFIED | Unknown |
 | C3.ai | Software Engineer - Intern (Summer 2027) | Redwood City, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/c3ascend/jobs/8739036002>) | 112d |
-| Sierra | Software Engineer, Agent (New Grad 2027) | San Francisco, CA; New York, NY | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00>) | 112d |
+| Sierra | Software Engineer, Agent (New Grad 2027) | SF; NYC | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/Sierra/149f368c-52d5-408f-ba26-ad888f318a00>) | 112d |
 | Adobe | Machine Learning Engineer Intern | Seattle, WA; SF; Austin, TX; San Jose, CA; NYC; Lehi, UT | Summer 2027 | [Apply](<https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Machine-Learning-Engineer_R171519>) UNVERIFIED | Unknown |
 | Exa | Software Engineer, Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16>) | 116d |
 | Astera Labs | Platform Software Diagnostics Intern | San Jose, California | Unknown | [Apply](<https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4724492005>) | 116d |
 | Tesla | Automated Diagnostics Intern - Software Engineer | Palo Alto, CA | Winter 2027 | [Apply](<https://www.tesla.com/careers/search/job/281623>) UNVERIFIED | Unknown |
-| Embedding VC | AI Engineer (Early Career) | San Francisco Bay Area | Full-time | [Apply](<https://jobs.ashbyhq.com/embedding-vc/5c8433ea-c7e6-4350-bbd5-2889e7fdb2b1>) | 118d |
+| Embedding VC | AI Engineer (Early Career) | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/embedding-vc/5c8433ea-c7e6-4350-bbd5-2889e7fdb2b1>) | 118d |
 | TikTok | AI Infrastructure Engineer Intern - Recommendation & LLM | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7672671220798818613>) UNVERIFIED | Unknown |
-| Hyphenate | Software Engineering Intern | New York City | Unknown | [Apply](<https://jobs.ashbyhq.com/hyphenate/3ff6e57d-5430-4836-b6f0-19044d8ee6d8>) | 118d |
 | Solace Health | Associate Software Engineer (College Grad 2027) | Redwood City, CA | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f>) | 118d |
 | Verkada | Mobile Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5219131007>) | 118d |
 | Verkada | Security Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5213881007>) | 118d |
 | Verkada | Frontend Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5210942007>) | 118d |
 | Verkada | Embedded Software Engineering Intern 2027 | San Mateo, CA United States | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5211595007>) | 118d |
 | Verkada | Backend Software Engineer Intern | San Mateo, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/verkada/jobs/5210813007>) | 118d |
-| Hyphenate | Software Engineer, Early Career | New York City | Full-time | [Apply](<https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e>) | 118d |
+| Hyphenate | Software Engineer, Early Career | NYC | Full-time | [Apply](<https://jobs.ashbyhq.com/hyphenate/67d0c7d0-fddb-4b8d-aed8-0647337a988e>) | 118d |
 | BNY | Software Developer Intern - Engineering | NYC | Summer 2027 | [Apply](<https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/81253>) UNVERIFIED | Unknown |
 | GE Vernova | Project Engineer Intern - Summer 2027 | Bellevue, WA | Summer 2027 | [Apply](<https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---Project-Engineer-Intern---Summer-2027_R5050023-1>) UNVERIFIED | Unknown |
 | Phoebe | Software Engineer Intern | NYC | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/phoebe-work/1ffe3e63-2163-447e-a8b0-1fff8b87e0ca/application?embed=true>) | 123d |
 | N1 | Software Engineer Intern (Backend, Rust) | New York City | Unknown | [Apply](<https://jobs.ashbyhq.com/n1/afe7deb5-9cfd-4926-bcb4-058d418592a6>) | 124d |
-| Weekday | Software Engineer Intern | Bengaluru | Unknown | [Apply](<https://jobs.lever.co/weekdayworks/a86efff4-1c2e-43fc-8ecb-dc8f873db2f1>) | 124d |
-| Koah | Software Engineer, Early Career | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/koahlabs/197c931d-3cda-44b3-b26b-470976730808>) | 125d |
+| Weekday | Software Engineer Intern | Bengaluru | Unknown | [Apply](<https://jobs.lever.co/weekdayworks/a86efff4-1c2e-43fc-8ecb-dc8f873db2f1>) | 125d |
+| Koah | Software Engineer, Early Career | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/koahlabs/197c931d-3cda-44b3-b26b-470976730808>) | 125d |
 | PIMCO | Software Engineering Intern - Technology Analyst | Austin, TX | Summer 2027 | [Apply](<https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Austin-TX-USA/XMLNAME-2027-Summer-Intern---Technology-Analyst--Software-Engineering_R106745>) UNVERIFIED | Unknown |
-| Ambral | Member of Technical Staff (New Grad) | New York; San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/Ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90>) | 126d |
+| Ambral | Member of Technical Staff (New Grad) | SF; NYC | Full-time | [Apply](<https://jobs.ashbyhq.com/Ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90>) | 126d |
 | Datadog | Software Engineer Intern - Observability and Security Platform | Boston, MA; NYC | Winter 2027 | [Apply](<https://careers.datadoghq.com/detail/8052095>) UNVERIFIED | Unknown |
 | Unknown | Software Engineer, Intern - Stripe Careers | Dublin | Unknown | [Apply](<https://job-boards.greenhouse.io/stripe/jobs/8097801>) | 126d |
-| Optiver | Software Engineer Intern | London, UK | Summer 2027 | [Apply](<https://www.optiver.com/join-us/jobs/8713435002?gh_jid=8713435002>) | 126d |
+| Optiver | Software Engineer Intern | London, UK | Summer 2027 | [Apply](<https://www.optiver.com/join-us/jobs/8713435002?gh_jid=8713435002>) | 127d |
 | GLOBALFOUNDRIES U.S. 2 LLC | Robotics and Automation Engineering Intern, Junior (Summer 2027) | USA - Vermont - Essex Junction, United States of America | Summer 2027 | [Apply](<https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/Robotics-and-Automation-Engineering-Intern--Junior--Summer-2027-_JR-2604660>) UNVERIFIED | Unknown |
 | Dedalus Labs | Platform Engineer Intern / Co-op | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c>) | 129d |
 | LiteLLM | Forward Deployed Engineer (New Grad) | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/litellm/769df1b5-70bb-40fe-b2e2-ef052eb3afa3>) | 129d |
 | Freeformfuturecorp | Software Engineering Intern (Summer 2027) | Los Angeles, CA (On-site) | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7872198003>) | 129d |
-| Notion | Software Engineer, New Grad (Dec 2026) | San Francisco, California | Full-time 2026 | [Apply](<https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816>) | 129d |
+| Notion | Software Engineer, New Grad (Dec 2026) | SF | Full-time 2026 | [Apply](<https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816>) | 129d |
 | Notion | Software Engineer Intern - iOS | SF; NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c>) | 129d |
 | SpaceX | New Graduate Engineer, Software - '26/'27 (Starlink) | Palo Alto, CA | Full-time | [Apply](<https://boards.greenhouse.io/spacex/jobs/8696080002?gh_jid=8696080002>) | 129d |
 | SpaceX | New Graduate Engineer, Software - '26/'27 (Starlink) | Redmond, WA | Full-time | [Apply](<https://boards.greenhouse.io/spacex/jobs/8696058002?gh_jid=8696058002>) | 129d |
@@ -642,29 +640,28 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Quantbot Technologies | Machine Learning Research Engineer Intern | NYC | Summer 2027 | [Apply](<https://www.quantbot.com/careers/4340833009>) UNVERIFIED | Unknown |
 | Quantbot Technologies | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://www.quantbot.com/careers/4299458009>) UNVERIFIED | Unknown |
 | DV Trading | Software Engineer Intern - DV Commodities | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/dvtrading/jobs/4719119005>) | 133d |
-| DV Trading | Graduate Software Engineer (DV Commodities) | New York | Full-time | [Apply](<https://job-boards.greenhouse.io/dvtrading/jobs/4719126005>) | 133d |
+| DV Trading | Graduate Software Engineer (DV Commodities) | NYC | Full-time | [Apply](<https://job-boards.greenhouse.io/dvtrading/jobs/4719126005>) | 133d |
 | Medpace | Data Engineer Intern - Spring 2027 | Cincinnati, OH | Spring 2027 | [Apply](<https://careers.medpace.com/jobs/12921?icims=1>) UNVERIFIED | Unknown |
 | Medpace | Software Development Co-op - Spring 2027 | Cincinnati, OH | Spring 2027 | [Apply](<https://careers.medpace.com/jobs/12922?icims=1>) UNVERIFIED | Unknown |
 | ByteDance | Visual Generation & Multimodal Evaluation Machine Learning Engineer Intern - AML-ARK | San Jose, CA | Summer 2027 | [Apply](<https://jobs.bytedance.com/en/position/7671105026009925893/detail>) UNVERIFIED | Unknown |
 | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern - Applied Machine Learning Ark | San Jose, CA | Summer 2027 | [Apply](<https://jobs.bytedance.com/en/position/7671096345243535669/detail>) UNVERIFIED | Unknown |
 | LPL Financial Holdings | Data Engineer Intern - Data | Austin, TX; Fort Mill, SC; Charlotte, NC | Summer 2027 | [Apply](<https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027---Data_R-052914>) UNVERIFIED | Unknown |
 | LPL Financial Holdings | Software Engineer Intern | Austin, TX; Fort Mill, SC; Charlotte, NC | Summer 2027 | [Apply](<https://lplfinancial.wd1.myworkdayjobs.com/university/job/Fort-MillCharlotte/Summer-Intern-2027--Software-Engineer_R-052921>) UNVERIFIED | Unknown |
-| Goaly | Applied AI Engineer - Early Career | Palo Alto, CA, USA | Full-time | [Apply](<https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89>) | 135d |
+| Goaly | Applied AI Engineer - Early Career | Palo Alto, CA | Full-time | [Apply](<https://jobs.ashbyhq.com/goaly/ff6ec280-f5c6-4151-8bfd-e75ff8004c89>) | 135d |
 | ByteDance | Software Development Engineer Intern - Network Automation - 2027 Summer | San Jose, CA | Summer 2027 | [Apply](<https://jobs.bytedance.com/en/position/7671147251943213317/detail>) UNVERIFIED | Unknown |
 | Trillium | Software Engineer Intern - Summer 2027 | NYC | Summer 2027 | [Apply](<https://www.trlm.com/apply/5207089007>) UNVERIFIED | Unknown |
 | The Nuclear Company | Software Engineering Intern - Product - Platform | Washington, DC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383236008>) | 136d |
 | The Nuclear Company | AI/ML Engineer Intern | Washington, DC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383231008>) | 136d |
 | Epic Games | Machine Learning Intern - Special Projects - Epic Research Group | London, UK | Summer 2027 | [Apply](<https://epicgames.com/careers/jobs/5708589004?gh_jid=5708589004>) | 136d |
-| Merkle Science | Software Engineer(Intern)- Backend | Bangalore | Unknown | [Apply](<https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28>) | 136d |
 | ByteDance | Network Software Engineer Intern - Network Switch | San Jose, CA | Summer 2027 | [Apply](<https://jobs.bytedance.com/en/position/7670778018960542005/detail>) UNVERIFIED | Unknown |
 | 154 Intel Tecnologia de Mexico, SdeRLdeCV | Software Engineer (Intern) | MEX - Zapopan, Mexico | Unknown | [Apply](<https://intel.wd1.myworkdayjobs.com/en-US/External/job/Software-Engineer--Intern-_JR0286207-1>) UNVERIFIED | Unknown |
 | Red Hat India Private Limited | Software Engineering Intern - Myworkdayjobs.com | Pune - Tower 6, India | Unknown | [Apply](<https://redhat.wd5.myworkdayjobs.com/en-US/jobs/job/Pune---Tower-6/Software-Engineering-Intern_R-058560>) UNVERIFIED | Unknown |
 | TikTok | LLM Post-training Engineer Intern - Research & Product | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7670285031018432773>) UNVERIFIED | Unknown |
 | ByteDance | GPU/AI Application System Software Engineer Intern - System Technologies and Engineering | San Jose, CA | Summer 2027 | [Apply](<https://jobs.bytedance.com/en/position/7668464504736876853/detail>) UNVERIFIED | Unknown |
 | Roblox | Software Engineer Intern - Engine | San Mateo, CA | Summer 2027 | [Apply](<https://careers.roblox.com/jobs/8072713>) UNVERIFIED | Unknown |
-| Nooks | Software Engineer, New Grad | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/nooks/311d6e70-5cfa-4e80-89f6-fe00ac1f9f53>) | 138d |
+| Nooks | Software Engineer, New Grad | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/nooks/311d6e70-5cfa-4e80-89f6-fe00ac1f9f53>) | 138d |
 | Muon Space | Software Engineer, Entry-Level | San Jose, CA | Full-time | [Apply](<https://job-boards.greenhouse.io/muonspace/jobs/5204498007>) | 138d |
-| Roblox | \[2027\] Software Engineer, Early Career | San Mateo, CA, United States | Full-time 2027 | [Apply](<https://careers.roblox.com/jobs/8072244?gh_jid=8072244>) | 138d |
+| Roblox | \[2027\] Software Engineer, Early Career | San Mateo, CA | Full-time 2027 | [Apply](<https://careers.roblox.com/jobs/8072244?gh_jid=8072244>) | 138d |
 | TikTok | Data Engineer Intern - Ads Targeting | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7668533140146817333>) UNVERIFIED | Unknown |
 | DP Architects Pte Ltd | AI/Data Engineer Intern | Singapore Office, Singapore | Unknown | [Apply](<https://dpgroup.wd102.myworkdayjobs.com/en-US/Careers_DP/job/AI-Data-Engineer-Intern_JR00415>) UNVERIFIED | Unknown |
 | Autodesk | Software Engineering Intern Summer 2027 | EMEA - Norway - Oslo - Tjuvholmen Alle, Norway | Summer 2027 | [Apply](<https://autodesk.wd1.myworkdayjobs.com/en-US/uni/job/Software-Engineering-Intern-Summer-2027_26WD100046-3>) UNVERIFIED | Unknown |
@@ -674,33 +671,32 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | SpaceX | Software Engineering Intern/Co-op | Palo Alto, CA; Bastrop, TX; Irvine, CA; Cape Canaveral, FL; Brownsville, TX; Redmond, WA; McGregor, TX; Hawthorne, CA | Summer 2027 | [Apply](<https://boards.greenhouse.io/spacex/jobs/8621757002>) | 140d |
 | SpaceX | Software Engineer Intern/Co-op | Palo Alto, CA; Bastrop, TX; Irvine, CA; Cape Canaveral, FL; Brownsville, TX; Redmond, WA; McGregor, TX; Hawthorne, CA | Spring 2027 | [Apply](<https://boards.greenhouse.io/spacex/jobs/8621756002>) | 140d |
 | ByteDance | Software Engineer Intern - Global Payment Infra and SRE | Seattle, WA | Summer 2027 | [Apply](<https://jobs.bytedance.com/en/position/7667378931599214853/detail>) UNVERIFIED | Unknown |
-| Jane Street | Software Engineer Intern | London, UK | Unknown | [Apply](<https://www.janestreet.com/join-jane-street/apply/8589868002?gh_jid=8589868002>) | 140d |
+| Jane Street | Software Engineer Intern | London, UK | Unknown | [Apply](<https://www.janestreet.com/join-jane-street/apply/8589868002?gh_jid=8589868002>) | 141d |
 | TikTok | Frontend Engineer Intern - Open Platform | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7667935739300792629>) UNVERIFIED | Unknown |
 | TikTok | Frontend Software Engineer Intern - Ads Measurement Signal and Privacy | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7668584161852229893>) UNVERIFIED | Unknown |
 | TikTok | Software Engineer Intern - TikTok Search Architecture | San Jose, CA | Summer 2027 | [Apply](<https://lifeattiktok.com/search/7668642761473902901>) UNVERIFIED | Unknown |
 | 763 Intel Products Vietnam Co., Ltd. | AI Engineer Intern - Myworkdayjobs.com | VNM - Ho Chi Minh City, Vietnam | Unknown | [Apply](<https://intel.wd1.myworkdayjobs.com/en-US/External/job/AI-Engineer-Intern_JR0286108>) UNVERIFIED | Unknown |
 | Heliux | Software Engineer Intern | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/heliux/ff2b6f4b-00d0-4afe-b4f5-2dbf443409ef/application?embed=true>) | 144d |
-| Heliux | Software Engineer (Internship, Spring 2027) | San Francisco, CA (HQ) | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c>) | 144d |
+| Heliux | Software Engineer (Internship, Spring 2027) | SF | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/heliux/c71c0650-b6f7-491f-b291-6b280f58ee9c>) | 144d |
 | Forus | Engineering Intern (Fall '26 & Spring/Summer '27) | NYC | Spring 2027 | [Apply](<https://jobs.ashbyhq.com/forus/82e10191-232e-4e8d-9c5e-cb82940cdfc7>) | 144d |
 | Fuku | Robotics Engineer Intern - Embodied AI - Fuku | Singapore | Unknown | [Apply](<https://apply.workable.com/fuku/j/938A879A4D>) | 147d |
 | 611 salesforce.com India Private Limited | Summer 2027 Intern - Software Engineer | India - Bangalore, India | Summer 2027 | [Apply](<https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Summer-2027-Intern---Software-Engineer_JR337715>) UNVERIFIED | Unknown |
 | Appian | Information Security Engineer Intern | McLean, Virginia | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/appian/jobs/8088496>) | 147d |
-| One Robot | Machine Learning Intern | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571>) | 150d |
+| One Robot | Machine Learning Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/onerobot/12fc1098-421d-4068-9879-e1737fb91571>) | 150d |
 | PDT Partners | Summer 2027 Systems Engineering Intern | New York, NY | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/pdtpartners/jobs/8083292>) | 150d |
 | PDT Partners | Software Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/pdtpartners/jobs/8077685>) | 150d |
 | Quadrillion | Software Engineering Intern (Summer 2027) | NYC | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/quadrillion-labs/a4acc44c-31ce-41a0-ab44-2500487b4d05/application?embed=true>) | 151d |
 | Appian | Software Engineer Intern | McLean, VA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/appian/jobs/8041237>) | 151d |
 | WeChat International Pte. Ltd. | Cloud Engineer Intern | Singapore-CapitaSky, Singapore | Unknown | [Apply](<https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Cloud-Engineer-Intern_R107771>) UNVERIFIED | Unknown |
 | Gritt Robotics Inc | ML & Cloud Infrastructure Engineer Intern | South SF | Unknown | [Apply](<https://jobs.ashbyhq.com/gritt/46af6e69-40fc-4e53-940e-a99757137523>) | 154d |
-| Gritt Robotics Inc | Robotics Perception Engineer Intern | South San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9>) | 154d |
 | Chicago Trading Company | Software Engineering Intern | Chicago, IL | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/ctccampusboard/jobs/4708230005>) | 154d |
-| Five Rings Capital | Summer Intern 2027 - Software Developer | New York | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008>) | 160d |
+| Five Rings Capital | Summer Intern 2027 - Software Developer | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008>) | 160d |
 | Jane Street | Data Engineering Intern | NYC | Unknown | [Apply](<https://job-boards.greenhouse.io/janestreet/jobs/8631973002>) | 161d |
 | Serval | Software Engineer Intern | SF | Unknown | [Apply](<https://jobs.ashbyhq.com/serval/d7fb089c-db8a-4877-a5f3-73a09e67f54b>) | 161d |
 | Pylon | Software Engineer, Intern | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/pylon-labs/fcea8b52-81f1-4b0c-b575-d7b180faec4d>) | 164d |
-| Pylon | Software Engineer, New Grad | San Francisco | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d>) | 165d |
-| Faros AI | Software Engineer - New Grad | San Mateo | Full-time | [Apply](<https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066>) | 166d |
-| Notion | Software Engineer, Early Career (AI) | San Francisco, California | Full-time | [Apply](<https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28>) | 168d |
+| Pylon | Software Engineer, New Grad | SF | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/pylon-labs/38814ce7-217b-40f2-9ba5-8a7733a5691d>) | 165d |
+| Faros AI | Software Engineer - New Grad | San Mateo, CA | Full-time | [Apply](<https://jobs.ashbyhq.com/faros-ai/622e1f1e-4a39-4e7c-8526-1189ca588066>) | 166d |
+| Notion | Software Engineer, Early Career (AI) | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/notion/85947779-6b87-466a-98bc-30a640448c28>) | 168d |
 | Notion | Software Engineer, Growth (Early Career) | San Francisco, California | Full-time | [Apply](<https://jobs.ashbyhq.com/notion/297b4ece-765f-4eea-b1b8-46057cb6501f>) | 168d |
 | Tower Research Capital | Quantitative Developer Intern - Summer 2027 | New York, Chicago | Summer 2027 | [Apply](<https://www.tower-research.com/open-positions?gh_jid=8044334>) | 169d |
 | Dedalus Labs | Systems Engineer Intern | SF | Winter 2027 | [Apply](<https://jobs.ashbyhq.com/dedalus-labs/6037de96-d9c7-418f-ad23-56bb327225a6/application?embed=true>) | 173d |
@@ -708,32 +704,26 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Company 409 - Manulife IT Delivery Center Asia, Inc. (MITDC) | Full Stack Engineer Intern - Myworkdayjobs.com | Makati City, Manulife Philippines Head Office, Philippines | Unknown | [Apply](<https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Makati-City/Full-Stack-Engineer-Intern_JR26061875-1/apply/useMyLastApplication>) UNVERIFIED | Unknown |
 | 583000 Motorola Solutions Malaysia Sdn. Bhd. | Software Engineer Intern | Penang, Malaysia, Malaysia | Unknown | [Apply](<https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Software-Engineer-Intern_R66328>) UNVERIFIED | Unknown |
 | CTGT | Software Engineering Intern (Summer 2027) | SF | Summer 2027 | [Apply](<https://jobs.ashbyhq.com/ctgt/f657c2f5-125e-42b6-a68a-646bbea3d155>) | 178d |
-| Palantir | Software Engineer, New Grad - Privacy & Civil Liberties Engineering | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90>) | 179d |
-| Cylake | Software Engineer (2027 University Grad) | Sunnyvale | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735>) | 182d |
+| Palantir | Software Engineer, New Grad - Privacy & Civil Liberties Engineering | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90>) | 179d |
+| Cylake | Software Engineer (2027 University Grad) | Sunnyvale, CA | Full-time 2027 | [Apply](<https://jobs.ashbyhq.com/cylake-inc/1d1ac42e-299c-42af-bd7c-b8c5fb07f735>) | 182d |
 | Tencent International Service Europe B.V. | Data Engineer Intern | Netherlands-Amsterdam, Nederland | Unknown | [Apply](<https://tencent.wd1.myworkdayjobs.com/nl-NL/OA_Huoshui_Platform/job/Data-Engineer-Intern_R107681>) UNVERIFIED | Unknown |
 | 52 Marvell UK Ltd Sucursal en Espana | Software Engineer Intern | ES - Madrid, Spain | Unknown | [Apply](<https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Software-Engineer-Intern_2502346>) UNVERIFIED | Unknown |
-| Anduril | 2027 Early Career Software Engineer | Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States | Full-time 2027 | [Apply](<https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007>) | 193d |
+| Anduril | 2027 Early Career Software Engineer | Boston, MA; Seattle, WA; Newport Beach, CA; Irvine, CA; Atlanta, GA | Full-time 2027 | [Apply](<https://boards.greenhouse.io/andurilindustries/jobs/5162263007?gh_jid=5162263007>) | 193d |
 | Andurilindustries | 2027 Software Engineer Intern | Boston, MA; Seattle, WA; Newport Beach, CA; Irvine, CA; Reston, VA; Atlanta, GA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007>) | 194d |
 | Razer (Asia-Pacific) Pte. Ltd | AI Data Engineer Intern | Singapore, Singapore | Unknown | [Apply](<https://razer.wd3.myworkdayjobs.com/en-US/Careers/job/AI-Data-Engineer-Intern_JR2026007475-1>) UNVERIFIED | Unknown |
 | Lighting | Embedded Software Intern - IoT Gateway (MSc Graduation) | Eindhoven - HTC 48, Netherlands | Unknown | [Apply](<https://lighting.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Embedded-Software-Intern---IoT-Gateway--MSc-Graduation-_364563>) UNVERIFIED | Unknown |
-| Julius AI | Software Engineer - Product (New Grad) | San Francisco, CA | Full-time | [Apply](<https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6>) | 215d |
-| kos.ai | Software Engineer Intern | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/kos.ai/efab6ffb-9658-47f7-8b5f-a295c55957d3>) | 228d |
-| Preference Model | Member of Technical Staff - Machine Learning Capabilities, New Graduates | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6>) | 231d |
+| Julius AI | Software Engineer - Product (New Grad) | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6>) | 215d |
 | Mercari | Class of 2028, 28卒対象 / Security Engineer Internship- Mercari Group - Mercari, inc. | Minato City, Tokyo, Japan | 2028 | [Apply](<https://apply.workable.com/mercari/j/50B095B785>) | 239d |
 | Auctor | Software Engineering Intern | New York | Unknown | [Apply](<https://jobs.ashbyhq.com/auctor/9d67c881-3ca7-4616-a059-e94c03e19607>) | 252d |
 | YTL Digital Bank Berhad (Registration No. 202201037182 (1482879-P)) | Frontend Engineer Intern | KL - Headquarter, Malaysia | Unknown | [Apply](<https://rytbank.wd3.myworkdayjobs.com/en-US/external_career/job/Kuala-Lumpur/Frontend-Engineer-Intern_JR00000553/apply/autofillWithResume>) UNVERIFIED | Unknown |
-| Ramp | Software Engineering Intern, Backend | New York, NY (HQ) | Unknown | [Apply](<https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04>) | 257d |
 | Perplexity | Internship - Search Machine Learning Engineer | London | Unknown | [Apply](<https://jobs.ashbyhq.com/perplexity/71168628-1998-47d3-87a9-be7bc56a430d>) | 257d |
 | Sigma Computing | Software Engineer (New Grad Program) | San Francisco, CA and New York City, NY | Full-time | [Apply](<https://job-boards.greenhouse.io/sigmacomputing/jobs/7690411003>) | 260d |
-| Palantir | Year at Palantir - Software Engineer, Internship | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329>) | 276d |
-| Palantir | Year at Palantir - Forward Deployed Software Engineer, Internship - USG | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333>) | 276d |
-| Palantir | Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d>) | 276d |
 | Palantir | Forward Deployed Software Engineer, Internship - France | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f>) | 286d |
 | WeChat International Pte. Ltd. | WeChat - Backend Engineer Intern | Singapore-CapitaSky, Singapore | Unknown | [Apply](<https://tencent.wd1.myworkdayjobs.com/en-US/Tencent_Careers/job/WeChat---Backend-Developer-Intern_R107005>) UNVERIFIED | Unknown |
 | Arkham Technologies | Software Engineer Intern - Arkham Technologies | Mexico City, Mexico | Unknown | [Apply](<https://apply.workable.com/arkham-technologies/j/697285CD71/apply>) | 299d |
 | Multiply Labs | Software Intern | SF | Unknown | [Apply](<https://jobs.lever.co/multiplylabs/8203fbb3-4d42-4f6a-ae64-f05c3dcf0e9b/apply>) | 305d |
 | Intelligent Internet | AI FS Engineer Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | Unknown | [Apply](<https://jobs.ashbyhq.com/Intelligent.Internet/4f9bdc2c-8333-4654-82fe-7392069e4174>) UNVERIFIED | Unknown |
-| Strada | Software Engineer (New Grad) | San Francisco | Full-time | [Apply](<https://jobs.ashbyhq.com/stradahq/626411c6-808e-4eb2-b28d-76f5d88e0af6>) | 320d |
+| Strada | Software Engineer (New Grad) | SF | Full-time | [Apply](<https://jobs.ashbyhq.com/stradahq/626411c6-808e-4eb2-b28d-76f5d88e0af6>) | 320d |
 | Parallel Web Systems | Early Career Research Engineer | San Francisco; New York, New York; Palo Alto | Full-time | [Apply](<https://jobs.ashbyhq.com/parallel/056e41f8-7d5f-41c1-99fd-bf002dc072fd>) | 331d |
 | Perplexity | Internship - Search Machine Learning Engineer | Belgrade | Unknown | [Apply](<https://jobs.ashbyhq.com/perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2>) | 342d |
 | Atoms | Software Engineering Intern - 2027 Summer Term | San Francisco, CA | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/atoms/jobs/8356100002>) | 349d |
@@ -741,16 +731,15 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | N1 | New Grad Software Engineer (Full Stack) | New York City | Full-time | [Apply](<https://jobs.ashbyhq.com/n1/73724fe2-9a93-4a60-b349-4fd3d2efa94a>) | 375d |
 | TENEX.AI | Software Engineer Intern | San Jose, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/tenex/fbfefd5c-ae95-4a71-8a75-e2b61facb304>) | 395d |
 | Mechanize, Inc. | Software Engineering Intern | San Francisco | Unknown | [Apply](<https://jobs.ashbyhq.com/mechanize/d148d54f-6db7-4c28-9699-0304596f554e>) | 397d |
-| NewsBreak | Software Engineer, ML Infra (Junior & New Grad) | Mountain View, California, United States | Full-time | [Apply](<https://job-boards.greenhouse.io/newsbreak/jobs/4615879006>) | 411d |
+| NewsBreak | Software Engineer, ML Infra (Junior & New Grad) | Mountain View, CA | Full-time | [Apply](<https://job-boards.greenhouse.io/newsbreak/jobs/4615879006>) | 411d |
 | Activate Interactive Pte Ltd | Intern - DevOps Intern - IN26006 - Activate Interactive Pte Ltd | Singapore | Unknown | [Apply](<https://apply.workable.com/activate-interactive-pte-ltd/j/EADA0BE605>) | 435d |
 | YTL Digital Bank Berhad (Registration No. 202201037182 (1482879-P)) | Backend Engineer Intern - Myworkdayjobs.com | Unknown | Unknown | [Apply](<https://rytbank.wd3.myworkdayjobs.com/en-US/External_Career/job/Backend-Engineer-Intern_JR00000296>) UNVERIFIED | Unknown |
 | Figure | Middleware Software Intern | San Jose, CA | Winter 2027 | [Apply](<https://job-boards.greenhouse.io/figureai/jobs/4605724006>) | 447d |
 | Rilla | Software Engineer, New Grads | New York City | Unknown | [Apply](<https://jobs.ashbyhq.com/rilla/123a6a38-c7f9-4378-b00d-c6ae54688bd5>) | 466d |
 | Falcomm | ML Software Engineer Intern - AI/CAD Integration - Falcomm | Atlanta, Georgia, United States | Winter 2027 | [Apply](<https://apply.workable.com/falcomm/j/B5EB495F31>) | 467d |
-| Seven Research | Core Developer - Summer Intern | New York | Unknown | [Apply](<https://job-boards.greenhouse.io/sevenresearch/jobs/4895047008>) | 482d |
 | Seven Research | Algorithmic Developer - Summer Intern | New York | Unknown | [Apply](<https://job-boards.greenhouse.io/sevenresearch/jobs/4895082008>) | 482d |
-| Palantir | Software Engineer, Internship - Infrastructure | Palo Alto, CA | Unknown | [Apply](<https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4>) | 489d |
-| Palantir | Software Engineer, New Grad - Infrastructure | Palo Alto, CA | Full-time | [Apply](<https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d>) | 489d |
+| Palantir | Software Engineer, Internship - Infrastructure | Palo Alto, CA | Unknown | [Apply](<https://jobs.lever.co/palantir/f221738b-e97c-4ce3-a12a-17ada2b855e4>) | 490d |
+| Palantir | Software Engineer, New Grad - Infrastructure | Palo Alto, CA | Full-time | [Apply](<https://jobs.lever.co/palantir/7d75bed5-45d8-4876-840a-2d92ea79c98d>) | 490d |
 | Palantir | Software Engineer, Internship - Production Infrastructure | Seattle, WA | Unknown | [Apply](<https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1>) | 543d |
 | Palantir | Software Engineer, Internship - Production Infrastructure | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/37964982-9b4c-471e-a1d8-fb8f45d7f116>) | 543d |
 | Palantir | Software Engineer, New Grad - Production Infrastructure | Seattle, WA | Full-time | [Apply](<https://jobs.lever.co/palantir/4d5a144e-87ea-45e2-a68c-3fad590629af>) | 543d |
@@ -758,12 +747,12 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Palantir | Software Engineer, Internship - Infrastructure | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3>) | 543d |
 | Palantir | Software Engineer, New Grad - Infrastructure | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4>) | 544d |
 | Palantir | Software Engineer, New Grad - Defense | Palo Alto, CA | Full-time | [Apply](<https://jobs.lever.co/palantir/f362d7aa-360d-4059-ab38-f482742693b3>) | 551d |
-| Palantir | Software Engineer, New Grad - Defense | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278>) | 551d |
-| Palantir | Forward Deployed Software Engineer, New Grad - Commercial | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728>) | 556d |
+| Palantir | Software Engineer, New Grad - Defense | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/0a838e66-1ab0-4fc4-b4d3-4671c0352278>) | 551d |
+| Palantir | Forward Deployed Software Engineer, New Grad - Commercial | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728>) | 556d |
 | N1 | New Grad Software Engineer (Backend Rust) | New York City; San Francisco Bay Area; Remote/US; Remote/Europe | Full-time | [Apply](<https://jobs.ashbyhq.com/n1/a3e25c84-0846-454a-b2fc-a356c2a713bd>) | 564d |
 | N1 | Software Engineer Intern (Fullstack) | New York City | Unknown | [Apply](<https://jobs.ashbyhq.com/n1/298585c3-96b1-4728-8d37-31482f85a064>) | 567d |
 | Neuralink | Software Engineer Intern, BCI Applications | Austin, Texas, United States; South San Francisco, California, United States | Unknown | [Apply](<https://boards.greenhouse.io/neuralink/jobs/6594422003?gh_jid=6594422003>) | 570d |
-| Haizelabs | Software Engineer Intern | NYC | Unknown | [Apply](<https://job-boards.greenhouse.io/haizelabs/jobs/4685944008>) | 585d |
+| Haizelabs | Software Engineer Intern | NYC | Unknown | [Apply](<https://job-boards.greenhouse.io/haizelabs/jobs/4685944008>) | 586d |
 | Neuralink | Software Engineer Intern, Implant | Austin, Texas, United States; South San Francisco, California, United States | Unknown | [Apply](<https://job-boards.greenhouse.io/neuralink/jobs/6569018003>) | 593d |
 | Craftzing | Craftzing - Software Engineer Intern | Antwerpen, VAN, BE | Unknown | [Apply](<https://craftzing.recruitee.com/l/nl/o/internship>) UNVERIFIED | Unknown |
 | Octaura | Data Engineer Intern | NYC | Summer 2027 | [Apply](<https://job-boards.greenhouse.io/octaura/jobs/4662934007>) | 657d |
@@ -771,20 +760,19 @@ _511 confirmed open with the employer's job board, 309 marked UNVERIFIED. Age co
 | Neuralink | Software Engineer Intern, Internal Apps | Austin, Texas, United States; South San Francisco, California, United States | Unknown | [Apply](<https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003>) | 738d |
 | Neuralink | Embedded Software Engineer Intern, Implant Embedded Systems | Austin, Texas, United States; South San Francisco, California, United States | Unknown | [Apply](<https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003>) | 755d |
 | Point72 | Quantitative Software Developer Intern | New York | Unknown | [Apply](<https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002>) | 858d |
-| Palantir | Software Engineer, Internship - Defense Tech | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e>) | 868d |
-| Palantir | Software Engineer, Internship - Defense Tech | Palo Alto, CA | Unknown | [Apply](<https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d>) | 868d |
+| Palantir | Software Engineer, Internship - Defense Tech | NYC | Winter 2028 | [Apply](<https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e>) | 868d |
+| Palantir | Software Engineer, Internship - Defense Tech | Palo Alto, CA | Winter 2028 | [Apply](<https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d>) | 868d |
 | Neuralink | Software Engineer Intern, Infrastructure | South San Francisco, California, United States | Unknown | [Apply](<https://job-boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003>) | 921d |
 | Droyd Robotics | Software Engineering Intern | San Francisco, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/droyd/8d46ed05-1b38-4c68-938e-f10b4c7d4694>) | 928d |
-| Droyd Robotics | Machine Learning Intern | San Francisco, CA | Unknown | [Apply](<https://jobs.ashbyhq.com/droyd/fd533fd8-65a7-41eb-bdf0-e75f02e739e9>) | 928d |
 | Virtu Financial | Internship – Site Reliability Engineer | New York | Unknown | [Apply](<https://job-boards.greenhouse.io/virtu/jobs/6440066002>) | 1530d |
 | Palantir | Information Security Engineer, Internship | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb>) | 1601d |
-| Palantir | Forward Deployed Software Engineer, New Grad - US Government | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca>) | 1635d |
-| Palantir | Forward Deployed Software Engineer, Internship - US Government | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f>) | 1635d |
-| Palantir | Software Engineer, Internship | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d>) | 1635d |
-| Palantir | Software Engineer, Internship | Palo Alto, CA | Unknown | [Apply](<https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c>) | 1999d |
-| Palantir | Software Engineer, New Grad | New York, NY | Full-time | [Apply](<https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92>) | 1999d |
+| Palantir | Forward Deployed Software Engineer, New Grad - US Government | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/d1ac83d0-e923-42a5-8e6d-58dd0cab25ca>) | 1635d |
+| Palantir | Forward Deployed Software Engineer, Internship - US Government | NYC | Winter 2028 | [Apply](<https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f>) | 1635d |
+| Palantir | Software Engineer, Internship | NYC | Winter 2028 | [Apply](<https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d>) | 1635d |
+| Palantir | Software Engineer, Internship | Palo Alto, CA | Winter 2028 | [Apply](<https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c>) | 1999d |
+| Palantir | Software Engineer, New Grad | NYC | Full-time | [Apply](<https://jobs.lever.co/palantir/94984771-0704-446c-88c6-91ce748f6d92>) | 1999d |
 | QuantCo | Software Engineering Intern | Europe | Unknown | [Apply](<https://jobs.lever.co/quantco-/d69096fa-b673-4953-ba63-7deee08bc13c>) | 2293d |
-| Palantir | Software Engineer, Internship - Privacy & Civil Liberties Engineering | New York, NY | Unknown | [Apply](<https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b>) | 3728d |
+| Palantir | Software Engineer, Internship - Privacy & Civil Liberties Engineering | NYC | Winter 2027 | [Apply](<https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b>) | 3728d |
 | Opportunités au sein du Groupe Legrand – Rejoignez-nous | Intern DevOps | Unknown | Unknown | [Apply](<https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/fr/sites/CX_1001/job/508?lastSelectedFacet=CATEGORIES&selectedCategoriesFacet=300000006055735>) UNVERIFIED | Unknown |
 | Rippling Recruiting | Software Engineer Intern (Applied AI Systems) \| Careers at Subduxion B.V. | Unknown | Unknown | [Apply](<https://ats.rippling.com/subduxion/jobs/8bb957b4-bb36-4587-9ebe-972d1490dec1>) UNVERIFIED | Unknown |
 | Rippling Recruiting | Software Engineering Intern \| Careers at BREVIAN | Unknown | Unknown | [Apply](<https://ats.rippling.com/sanas/jobs/daea6db0-b6cd-4d33-aaa4-2e903705a697>) UNVERIFIED | Unknown |

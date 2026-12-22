@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-22T05:52:15Z",
+  "generated_at": "2026-12-22T11:52:40Z",
   "last_updated": null,
-  "count": 820,
+  "count": 808,
   "canada_count": 114,
-  "verified_count": 511,
+  "verified_count": 500,
   "failures": [
-    "job_boards: 229 of 2293 boards failed (HTTP 429 x229)"
+    "job_boards: 193 of 2299 boards failed (HTTP 429 x193)"
   ],
   "sources": [
     {
       "name": "github_listings",
       "ok": true,
-      "last_success_at": "2026-12-22T05:50:28Z",
+      "last_success_at": "2026-12-22T11:50:28Z",
       "error": null
     },
     {
       "name": "github_new_grad_listings",
       "ok": true,
-      "last_success_at": "2026-12-22T05:50:38Z",
+      "last_success_at": "2026-12-22T11:50:42Z",
       "error": null
     },
     {
       "name": "job_boards",
       "ok": false,
       "last_success_at": null,
-      "error": "229 of 2293 boards failed (HTTP 429 x229)"
+      "error": "193 of 2299 boards failed (HTTP 429 x193)"
     }
   ],
   "dropped": {
-    "closed_in_feed": 893,
+    "closed_in_feed": 896,
     "phd_or_research_scientist": 142,
     "not_software": 82,
-    "term_already_past": 70,
+    "term_already_past": 78,
+    "delisted_by_employer": 26,
     "data_science": 24,
-    "delisted_by_employer": 24,
     "hardware": 16,
     "duplicate": 13,
     "design": 6,
@@ -41,6 +41,26 @@
     "product_or_program_management": 2
   },
   "jobs": [
+    {
+      "section": "canada",
+      "company": "Affirm",
+      "title": "Software Engineer 1",
+      "locations": [
+        "Remote in Canada"
+      ],
+      "employer_locations": [
+        "Remote Canada"
+      ],
+      "term": "Full-time",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+      "ats": "greenhouse",
+      "job_id": "8234910003",
+      "verified": true,
+      "unverified_reason": null,
+      "employer_posted_at": "2026-12-22T10:52:55Z",
+      "age_days": 0,
+      "feed_posted_at": "2026-12-22T10:52:55Z"
+    },
     {
       "section": "canada",
       "company": "Royal Bank of Canada",
@@ -222,9 +242,8 @@
       "company": "Quora",
       "title": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
       "locations": [
-        "Remote - Multiple Locations",
-        "United States",
-        "Canada"
+        "Remote in USA",
+        "Remote in Canada"
       ],
       "employer_locations": [
         "Remote - Multiple Locations",
@@ -1354,7 +1373,7 @@
       "company": "Roblox",
       "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
       "locations": [
-        "Vancouver, British Columbia, Canada"
+        "Vancouver, BC, Canada"
       ],
       "employer_locations": [
         "Vancouver, British Columbia, Canada"
@@ -1412,7 +1431,7 @@
       "company": "Stripe",
       "title": "Master's Machine Learning Engineer, Intern",
       "locations": [
-        "Toronto"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto"
@@ -1450,7 +1469,7 @@
       "company": "TELUS Digital",
       "title": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
       "locations": [
-        "Vancouver"
+        "Vancouver, BC, Canada"
       ],
       "employer_locations": [
         "Vancouver"
@@ -1510,12 +1529,12 @@
       "company": "Rivian and Volkswagen Group Technologies",
       "title": "Software Engineering Intern - Connected Systems (May - December 2027)",
       "locations": [
-        "Vancouver, British Columbia"
+        "Vancouver, BC, Canada"
       ],
       "employer_locations": [
         "Vancouver, British Columbia"
       ],
-      "term": "2027",
+      "term": "Spring 2027",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
       "ats": "ashby",
       "job_id": "eebfb0d2-b4d7-407b-941e-51f53f5412ec",
@@ -1530,14 +1549,14 @@
       "company": "Rivian and Volkswagen Group Technologies",
       "title": "Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027)",
       "locations": [
-        "Vancouver, British Columbia",
-        "Toronto, Ontario"
+        "Toronto, ON, Canada",
+        "Vancouver, BC, Canada"
       ],
       "employer_locations": [
         "Vancouver, British Columbia",
         "Toronto, Ontario"
       ],
-      "term": "2027",
+      "term": "Summer 2027",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
       "ats": "ashby",
       "job_id": "b142f138-e300-4e84-8aa5-50ed506d288b",
@@ -1590,9 +1609,8 @@
       "company": "Quora",
       "title": "Full Stack Software Engineer, New Grad - Quora (Remote)",
       "locations": [
-        "Remote - Multiple Locations",
-        "United States",
-        "Canada"
+        "Remote in USA",
+        "Remote in Canada"
       ],
       "employer_locations": [
         "Remote - Multiple Locations",
@@ -1632,7 +1650,7 @@
       "company": "Capital de Recherche Tower",
       "title": "Stagiaire en machine learning / Machine Learning Intern",
       "locations": [
-        "Montreal"
+        "Montreal, QC, Canada"
       ],
       "employer_locations": [
         "Montreal"
@@ -1652,7 +1670,7 @@
       "company": "Tower Research Capital",
       "title": "Stagiaire en machine learning / Machine Learning Intern",
       "locations": [
-        "Montreal"
+        "Montreal, QC, Canada"
       ],
       "employer_locations": [
         "Montreal"
@@ -1672,7 +1690,7 @@
       "company": "Tenstorrent",
       "title": "AI Software Intern (Canada)",
       "locations": [
-        "Toronto, Ontario, Canada"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto, Ontario, Canada"
@@ -1684,7 +1702,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T07:48:27Z",
-      "age_days": 74,
+      "age_days": 75,
       "feed_posted_at": "2026-10-08T07:48:27Z"
     },
     {
@@ -1704,7 +1722,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T07:13:05Z",
-      "age_days": 76,
+      "age_days": 77,
       "feed_posted_at": "2026-10-06T07:13:05Z"
     },
     {
@@ -1712,12 +1730,12 @@
       "company": "Pinterest",
       "title": "Software Engineering Intern 2027 (Toronto)",
       "locations": [
-        "Toronto, ON, CA"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto, ON, CA"
       ],
-      "term": "2027",
+      "term": "Winter 2027",
       "url": "https://www.pinterestcareers.com/jobs?gh_jid=8138039",
       "ats": "greenhouse",
       "job_id": "8138039",
@@ -1752,7 +1770,7 @@
       "company": "Stripe",
       "title": "Software Engineer, Early Career - Immediate Start",
       "locations": [
-        "Toronto"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto"
@@ -1772,7 +1790,7 @@
       "company": "Capital de Recherche Tower",
       "title": "Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027)",
       "locations": [
-        "Montreal"
+        "Montreal, QC, Canada"
       ],
       "employer_locations": [
         "Montreal"
@@ -1812,7 +1830,7 @@
       "company": "Capital de Recherche Tower",
       "title": "Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer",
       "locations": [
-        "Montréal"
+        "Montreal, QC, Canada"
       ],
       "employer_locations": [
         "Montréal"
@@ -1832,7 +1850,7 @@
       "company": "Tower Research Capital",
       "title": "Développeur de logiciels C++ nouvellement diplômé / New Grad C++ Software Developer",
       "locations": [
-        "Montreal"
+        "Montreal, QC, Canada"
       ],
       "employer_locations": [
         "Montreal"
@@ -1852,7 +1870,7 @@
       "company": "DoorDash",
       "title": "Software Engineer, Intern (Summer 2027) - TOR",
       "locations": [
-        "Toronto, ON"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto, ON"
@@ -1928,7 +1946,7 @@
       "company": "Lyft",
       "title": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
       "locations": [
-        "Toronto, Canada"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto, Canada"
@@ -1948,7 +1966,7 @@
       "company": "Lyft",
       "title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
       "locations": [
-        "Toronto, Canada"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto, Canada"
@@ -1968,7 +1986,7 @@
       "company": "DoorDash",
       "title": "Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027)",
       "locations": [
-        "Toronto, ON"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto, ON"
@@ -1980,7 +1998,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-04T10:13:46Z",
-      "age_days": 108,
+      "age_days": 109,
       "feed_posted_at": "2026-09-04T10:13:46Z"
     },
     {
@@ -1988,12 +2006,12 @@
       "company": "Stripe",
       "title": "Software Engineer, Intern (Summer)",
       "locations": [
-        "Toronto"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto"
       ],
-      "term": "Unknown",
+      "term": "Winter 2027",
       "url": "https://stripe.com/jobs/search?gh_jid=8130805",
       "ats": "greenhouse",
       "job_id": "8130805",
@@ -2008,7 +2026,7 @@
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
       "locations": [
-        "Toronto"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto"
@@ -2028,12 +2046,12 @@
       "company": "Epic Games",
       "title": "Machine Learning Intern",
       "locations": [
-        "Montreal,Quebec,Canada"
+        "Montreal, QC, Canada"
       ],
       "employer_locations": [
         "Montreal,Quebec,Canada"
       ],
-      "term": "Unknown",
+      "term": "Winter 2027",
       "url": "https://epicgames.com/careers/jobs/6138140004?gh_jid=6138140004",
       "ats": "greenhouse",
       "job_id": "6138140004",
@@ -2086,26 +2104,6 @@
     {
       "section": "canada",
       "company": "Squarepoint Capital",
-      "title": "Intern Software Developer - Montreal - 2027",
-      "locations": [
-        "Montreal"
-      ],
-      "employer_locations": [
-        "Montreal"
-      ],
-      "term": "2027",
-      "url": "https://www.squarepoint-capital.com/open-opportunities?gh_jid=7905463&id=7905463",
-      "ats": "greenhouse",
-      "job_id": "7905463",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-05-07T20:37:33Z",
-      "age_days": 228,
-      "feed_posted_at": "2026-05-07T20:37:33Z"
-    },
-    {
-      "section": "canada",
-      "company": "Squarepoint Capital",
       "title": "Trading Infrastructure Specialist – Graduate Program",
       "locations": [
         "London, Montreal, Hong Kong, New York, Singapore"
@@ -2120,15 +2118,37 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-05-05T08:11:44Z",
-      "age_days": 230,
+      "age_days": 231,
       "feed_posted_at": "2026-05-05T08:11:44Z"
+    },
+    {
+      "section": "canada",
+      "company": "Preference Model",
+      "title": "Member of Technical Staff - Machine Learning Capabilities, New Graduates",
+      "locations": [
+        "Seattle, WA",
+        "Toronto, ON, Canada",
+        "SF"
+      ],
+      "employer_locations": [
+        "San Francisco"
+      ],
+      "term": "Full-time",
+      "url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6",
+      "ats": "ashby",
+      "job_id": "44642065-e592-44ba-810d-a019703463b6",
+      "verified": true,
+      "unverified_reason": null,
+      "employer_posted_at": "2026-05-04T22:46:39Z",
+      "age_days": 231,
+      "feed_posted_at": "2026-05-04T22:46:39Z"
     },
     {
       "section": "canada",
       "company": "Feathery",
       "title": "Full Stack Engineer, Early Career",
       "locations": [
-        "Toronto"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto"
@@ -2205,33 +2225,13 @@
     },
     {
       "section": "canada",
-      "company": "Acceldata",
-      "title": "Software Engineering Co-op",
-      "locations": [
-        "Kitchener"
-      ],
-      "employer_locations": [
-        "Kitchener"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
-      "ats": "lever",
-      "job_id": "3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2024-01-22T21:38:21Z",
-      "age_days": 1064,
-      "feed_posted_at": "2024-01-22T21:38:21Z"
-    },
-    {
-      "section": "canada",
       "company": "Databricks",
       "title": "Software Engineering Intern (2027)",
       "locations": [
-        "Bellevue, Washington",
-        "Mountain View, California",
-        "San Francisco, California",
-        "Vancouver, Canada"
+        "SF",
+        "Bellevue, WA",
+        "Mountain View, CA",
+        "Vancouver, BC, Canada"
       ],
       "employer_locations": [
         "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada"
@@ -3348,7 +3348,7 @@
         "Seattle, WA"
       ],
       "employer_locations": [
-        "Santa Clara"
+        "Seattle"
       ],
       "term": "Summer 2027",
       "url": "https://jobs.ashbyhq.com/cobot/4ebb8088-8efe-4944-b8fd-08747ef7db27/application?embed=true",
@@ -3962,26 +3962,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "Warp Sciences",
-      "title": "Member of Technical Staff Intern, Post-Training",
-      "locations": [
-        "South San Francisco"
-      ],
-      "employer_locations": [
-        "South San Francisco"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/warp-sciences/a84447d0-7c08-4000-a019-d6703ffbb2e9",
-      "ats": "ashby",
-      "job_id": "a84447d0-7c08-4000-a019-d6703ffbb2e9",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-12-14T18:26:12Z",
-      "age_days": 7,
-      "feed_posted_at": "2026-12-14T18:26:12Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "eClerx",
       "title": "AI Engineer",
       "locations": [
@@ -4051,24 +4031,6 @@
       "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI",
       "ats": "workday",
       "job_id": "H127SWEI",
-      "verified": false,
-      "unverified_reason": "workday has no public job API",
-      "employer_posted_at": null,
-      "age_days": null,
-      "feed_posted_at": "2026-12-14T00:00:00Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "T-Mobile",
-      "title": "AI Engineer Intern",
-      "locations": [
-        "Bellevue, WA"
-      ],
-      "employer_locations": [],
-      "term": "Summer 2027",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Engineering-Internship_REQ384737",
-      "ats": "workday",
-      "job_id": "REQ384737",
       "verified": false,
       "unverified_reason": "workday has no public job API",
       "employer_posted_at": null,
@@ -4284,10 +4246,9 @@
     {
       "section": "elsewhere",
       "company": "DMC Engineering",
-      "title": "Entry Level Software Engineer (NC State Spring 2027)",
+      "title": "Entry Level Software Engineer - NC State Spring 2027",
       "locations": [
-        "Chicago (Headquarters)",
-        "Seattle"
+        "United States"
       ],
       "employer_locations": [
         "Chicago (Headquarters); Seattle"
@@ -4542,7 +4503,7 @@
       "company": "Parasail",
       "title": "Forward Deploy Engineer, Model Inference (New Graduate '27)",
       "locations": [
-        "San Mateo"
+        "San Mateo, CA"
       ],
       "employer_locations": [
         "San Mateo"
@@ -4674,7 +4635,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T08:25:44Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-10T00:00:00Z"
     },
     {
@@ -4682,7 +4643,7 @@
       "company": "UntilLabs",
       "title": "Robotics & Software Intern",
       "locations": [
-        "Bay Area"
+        "United States"
       ],
       "employer_locations": [
         "Bay Area"
@@ -5132,7 +5093,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T09:28:13Z",
-      "age_days": 13,
+      "age_days": 14,
       "feed_posted_at": "2026-12-08T00:00:00Z"
     },
     {
@@ -5316,15 +5277,14 @@
     {
       "section": "elsewhere",
       "company": "Pinterest",
-      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "title": "Software Engineer Intern",
       "locations": [
-        "San Francisco, CA, US",
-        "Seattle, WA, US"
+        "Remote in USA"
       ],
       "employer_locations": [
         "San Francisco, CA, US; Seattle, WA, US"
       ],
-      "term": "Unknown",
+      "term": "Summer 2027",
       "url": "https://www.pinterestcareers.com/jobs?gh_jid=8443043",
       "ats": "greenhouse",
       "job_id": "8443043",
@@ -5369,7 +5329,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-05T10:50:32Z",
-      "age_days": 16,
+      "age_days": 17,
       "feed_posted_at": "2026-12-05T10:50:32Z"
     },
     {
@@ -6023,7 +5983,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-01T08:00:34Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-01T08:00:34Z"
     },
     {
@@ -6351,7 +6311,7 @@
       "company": "Swarm Aero",
       "title": "Software Engineer, Real-Time Systems (Early Career)",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -6521,7 +6481,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-23T11:18:01Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-11-23T11:18:01Z"
     },
     {
@@ -6617,7 +6577,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-20T09:43:02Z",
-      "age_days": 31,
+      "age_days": 32,
       "feed_posted_at": "2026-11-20T00:00:00Z"
     },
     {
@@ -6675,7 +6635,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-19T06:39:16Z",
-      "age_days": 32,
+      "age_days": 33,
       "feed_posted_at": "2026-09-10T22:29:10Z"
     },
     {
@@ -6743,7 +6703,8 @@
       "company": "Kira Learning",
       "title": "Software Engineer (Entry Level)",
       "locations": [
-        "New York or San Francisco"
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "New York or San Francisco"
@@ -6859,7 +6820,7 @@
       "company": "Warp Sciences",
       "title": "Member of Technical Staff Intern - Robotics Learning",
       "locations": [
-        "South San Francisco"
+        "South SF"
       ],
       "employer_locations": [
         "South San Francisco"
@@ -7049,7 +7010,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-13T06:23:34Z",
-      "age_days": 38,
+      "age_days": 39,
       "feed_posted_at": "2026-11-13T06:23:34Z"
     },
     {
@@ -7095,10 +7056,7 @@
       "company": "Shield AI",
       "title": "Summer 2027 - Software Engineer Intern",
       "locations": [
-        "San Diego, CA, US",
-        "Seattle, WA, US",
-        "Arlington, VA, US",
-        "Dallas, TX, US"
+        "San Diego, CA"
       ],
       "employer_locations": [
         "San Diego, CA, US",
@@ -7200,7 +7158,7 @@
       "title": "Forward Deployed Engineer - New Grad",
       "locations": [
         "SF",
-        "NY"
+        "NYC"
       ],
       "employer_locations": [
         "SF",
@@ -7321,7 +7279,7 @@
       "company": "Etched",
       "title": "Chip Simulation Software Intern",
       "locations": [
-        "San Jose"
+        "San Jose, CA"
       ],
       "employer_locations": [
         "San Jose"
@@ -7401,7 +7359,7 @@
       "company": "Ande",
       "title": "Software Engineer, AI (Early Career)",
       "locations": [
-        "New York City"
+        "NYC"
       ],
       "employer_locations": [
         "New York City"
@@ -7479,7 +7437,7 @@
       "company": "Notion",
       "title": "Software Engineering Intern, Full Stack (Summer 2027)",
       "locations": [
-        "San Francisco, California"
+        "NYC"
       ],
       "employer_locations": [
         "San Francisco, California"
@@ -7499,7 +7457,7 @@
       "company": "Notion",
       "title": "Software Engineering Intern, iOS (Summer 2027)",
       "locations": [
-        "New York, New York"
+        "NYC"
       ],
       "employer_locations": [
         "New York, New York"
@@ -7557,7 +7515,7 @@
       "company": "Waymo",
       "title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
       "locations": [
-        "San Francisco, California, USA"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, California, USA"
@@ -7702,7 +7660,7 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship - Sovereign AI Systems",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -7722,7 +7680,7 @@
       "company": "StubHub",
       "title": "Software Engineer I (New Grad) - Consumer Experience",
       "locations": [
-        "New York, New York, United States"
+        "NYC"
       ],
       "employer_locations": [
         "New York, New York, United States"
@@ -7742,7 +7700,7 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship - Connectivity Platform and Product",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -7762,7 +7720,7 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship - Data Connectors",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -7822,8 +7780,8 @@
       "company": "SambaNova",
       "title": "Machine Learning Engineer - New Grad",
       "locations": [
-        "Austin, Texas, United States",
-        "San Jose, California, United States"
+        "Austin, TX",
+        "San Jose, CA"
       ],
       "employer_locations": [
         "Austin, Texas, United States; San Jose, California, United States"
@@ -7883,7 +7841,7 @@
       "company": "Verkada",
       "title": "Backend Software Engineer - University Graduate 2027",
       "locations": [
-        "San Mateo, CA United States"
+        "San Mateo, CA"
       ],
       "employer_locations": [
         "San Mateo, CA United States"
@@ -8041,7 +7999,9 @@
       "company": "Stripe",
       "title": "Master's Machine Learning Engineer, Intern",
       "locations": [
-        "San Francisco, New York City, Seattle"
+        "Seattle, WA",
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "San Francisco, New York City, Seattle"
@@ -8099,7 +8059,7 @@
       "company": "Talos",
       "title": "Software Engineer Intern, Dealer",
       "locations": [
-        "New York"
+        "NYC"
       ],
       "employer_locations": [
         "New York"
@@ -8273,8 +8233,8 @@
       "company": "Axiom Math",
       "title": "Member of Technical Staff Intern",
       "locations": [
-        "Palo Alto",
-        "London"
+        "Palo Alto, CA",
+        "London, UK"
       ],
       "employer_locations": [
         "Palo Alto",
@@ -8287,7 +8247,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T08:24:37Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-10-28T08:24:37Z"
     },
     {
@@ -8310,7 +8270,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T06:03:09Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-10-28T06:29:00Z"
     },
     {
@@ -8318,7 +8278,7 @@
       "company": "Mercor",
       "title": "Research Engineer, Intern – Benchmarking",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -8379,8 +8339,8 @@
       "company": "SambaNova",
       "title": "ML Infrastructure Engineer - New Grad",
       "locations": [
-        "Austin, Texas, United States",
-        "San Jose, California, United States"
+        "Austin, TX",
+        "San Jose, CA"
       ],
       "employer_locations": [
         "Austin, Texas, United States; San Jose, California, United States"
@@ -8400,8 +8360,8 @@
       "company": "SambaNova",
       "title": "Compiler Engineer - New Grad",
       "locations": [
-        "Austin, Texas, United States",
-        "San Jose, California, United States"
+        "Austin, TX",
+        "San Jose, CA"
       ],
       "employer_locations": [
         "Austin, Texas, United States; San Jose, California, United States"
@@ -8457,7 +8417,7 @@
       "company": "Skydio",
       "title": "Autonomy Engineer Intern, 2027",
       "locations": [
-        "San Mateo, California, United States"
+        "San Mateo, CA"
       ],
       "employer_locations": [
         "San Mateo, California, United States"
@@ -8581,8 +8541,8 @@
       "company": "Rivian and Volkswagen Group Technologies",
       "title": "Software Engineering Intern - Connected Systems (Summer 2027)",
       "locations": [
-        "Palo Alto, California",
-        "Irvine, California"
+        "Palo Alto, CA",
+        "Irvine, CA"
       ],
       "employer_locations": [
         "Palo Alto, California",
@@ -8603,8 +8563,8 @@
       "company": "Rivian and Volkswagen Group Technologies",
       "title": "Software Engineering Intern - Applications, Infotainment & Mobile (Summer 2027)",
       "locations": [
-        "Palo Alto, California",
-        "Irvine, California"
+        "Palo Alto, CA",
+        "Irvine, CA"
       ],
       "employer_locations": [
         "Palo Alto, California",
@@ -8625,8 +8585,8 @@
       "company": "Rivian and Volkswagen Group Technologies",
       "title": "Data Engineering Intern - AI & Analytics (Summer 2027)",
       "locations": [
-        "Palo Alto, California",
-        "Irvine, California"
+        "Palo Alto, CA",
+        "Irvine, CA"
       ],
       "employer_locations": [
         "Palo Alto, California",
@@ -8647,7 +8607,7 @@
       "company": "Palantir",
       "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -8667,7 +8627,7 @@
       "company": "Palantir",
       "title": "Forward Deployed Software Engineer, New Grad - Warp Speed",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -8864,8 +8824,8 @@
       "company": "SambaNova",
       "title": "AI Performance Engineer - New Grad",
       "locations": [
-        "Austin, Texas, United States",
-        "San Jose, California, United States"
+        "Austin, TX",
+        "San Jose, CA"
       ],
       "employer_locations": [
         "Austin, Texas, United States; San Jose, California, United States"
@@ -8925,7 +8885,7 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship - Query Engines",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -8945,7 +8905,7 @@
       "company": "Palantir",
       "title": "Software Engineer, New Grad - Query Engines",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -9103,7 +9063,7 @@
       "company": "Armadin",
       "title": "Summer 2027 Internship - Member of Technical Staff - Frontend",
       "locations": [
-        "Palo Alto"
+        "Palo Alto, CA"
       ],
       "employer_locations": [
         "Palo Alto"
@@ -9219,9 +9179,9 @@
       "company": "SageSure",
       "title": "Software Engineer Intern",
       "locations": [
-        "Chicago, Illinois, United States",
-        "Jersey City, New Jersey, United States",
-        "Mountain View, California, United States"
+        "Chicago, IL",
+        "Jersey City, NJ",
+        "Mountain View, CA"
       ],
       "employer_locations": [
         "Chicago, Illinois, United States; Jersey City, New Jersey, United States; Mountain View, California, United States"
@@ -9308,7 +9268,7 @@
       "company": "Aurelian",
       "title": "Software Engineer (New Grad)",
       "locations": [
-        "Seattle"
+        "Seattle, WA"
       ],
       "employer_locations": [
         "Seattle"
@@ -9368,7 +9328,7 @@
       "company": "DoorDash",
       "title": "Software Engineer, Intern - Labs (Summer 2027)",
       "locations": [
-        "San Francisco, CA",
+        "SF",
         "Sunnyvale, CA"
       ],
       "employer_locations": [
@@ -9381,7 +9341,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T06:50:12Z",
-      "age_days": 74,
+      "age_days": 75,
       "feed_posted_at": "2026-10-08T06:50:12Z"
     },
     {
@@ -9480,7 +9440,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T07:18:59Z",
-      "age_days": 75,
+      "age_days": 76,
       "feed_posted_at": "2026-10-07T07:18:59Z"
     },
     {
@@ -9501,7 +9461,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T07:13:47Z",
-      "age_days": 75,
+      "age_days": 76,
       "feed_posted_at": "2026-10-07T09:17:21Z"
     },
     {
@@ -9533,7 +9493,8 @@
       "company": "Affirm",
       "title": "Software Engineer, Early Career (SF)",
       "locations": [
-        "San Francisco, California, United States"
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "San Francisco, California, United States"
@@ -9553,7 +9514,7 @@
       "company": "Affirm",
       "title": "Software Engineer, Early Career (NYC)",
       "locations": [
-        "New York, New York, United States"
+        "NYC"
       ],
       "employer_locations": [
         "New York, New York, United States"
@@ -9613,7 +9574,8 @@
       "company": "Dryft",
       "title": "Member of Technical Staff Intern - US",
       "locations": [
-        "San Francisco"
+        "SF",
+        "Munich, Germany"
       ],
       "employer_locations": [
         "San Francisco"
@@ -9831,7 +9793,7 @@
       "company": "Affirm",
       "title": "Software Engineer Intern (Summer 2027), Early Career",
       "locations": [
-        "San Francisco, California, United States"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, California, United States"
@@ -9871,7 +9833,7 @@
       "company": "Relling",
       "title": "Robotics Software Engineer - New Grad",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -9923,7 +9885,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T08:12:56Z",
-      "age_days": 80,
+      "age_days": 81,
       "feed_posted_at": "2026-10-02T09:12:05Z"
     },
     {
@@ -9931,19 +9893,19 @@
       "company": "ShopBack",
       "title": "Software Engineer Intern",
       "locations": [
-        "San Francisco, California"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, California"
       ],
-      "term": "Unknown",
+      "term": "Winter 2027",
       "url": "https://jobs.lever.co/shopback-2/640ac3fb-dae5-4738-95b9-9cb80cc7ad15",
       "ats": "lever",
       "job_id": "640ac3fb-dae5-4738-95b9-9cb80cc7ad15",
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T08:11:36Z",
-      "age_days": 80,
+      "age_days": 81,
       "feed_posted_at": "2026-10-02T08:11:36Z"
     },
     {
@@ -10051,7 +10013,8 @@
       "company": "Stripe",
       "title": "High School Internship, Software Engineering (Summer 2027)",
       "locations": [
-        "Seattle, San Francisco"
+        "Seattle, WA",
+        "SF"
       ],
       "employer_locations": [
         "Seattle, San Francisco"
@@ -10251,12 +10214,12 @@
       "company": "Ramp",
       "title": "Software Engineering Intern, Frontend",
       "locations": [
-        "New York, NY (HQ)"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY (HQ)"
       ],
-      "term": "Unknown",
+      "term": "Winter 2027",
       "url": "https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74",
       "ats": "ashby",
       "job_id": "a13ae586-f4cb-4385-8822-c42b9b54ed74",
@@ -10332,7 +10295,7 @@
       "company": "SeatGeek",
       "title": "Software Engineer - New Grad",
       "locations": [
-        "New York, New York"
+        "NYC"
       ],
       "employer_locations": [
         "New York, New York"
@@ -10468,7 +10431,7 @@
       "company": "Qumulo",
       "title": "Software Development Engineer (New Grad / Entry Level)",
       "locations": [
-        "Seattle (hybrid)"
+        "Seattle, WA"
       ],
       "employer_locations": [
         "Seattle (hybrid)"
@@ -10728,7 +10691,7 @@
       "company": "Cogent Security",
       "title": "Forward Deployed Agent Engineer, Early Career",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -10748,7 +10711,8 @@
       "company": "Figma",
       "title": "Software Engineer Intern (Summer 2027)",
       "locations": [
-        "San Francisco, CA • New York, NY"
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "San Francisco, CA • New York, NY"
@@ -10768,12 +10732,12 @@
       "company": "Pace",
       "title": "Member of Technical Staff, Intern",
       "locations": [
-        "New York City"
+        "NYC"
       ],
       "employer_locations": [
         "New York City"
       ],
-      "term": "Unknown",
+      "term": "Summer 2027",
       "url": "https://jobs.ashbyhq.com/withpace/9acdae91-3834-4c08-8579-fd14ff40a76b",
       "ats": "ashby",
       "job_id": "9acdae91-3834-4c08-8579-fd14ff40a76b",
@@ -10886,7 +10850,7 @@
       "company": "SK hynix",
       "title": "Software Engineer Intern",
       "locations": [
-        "San Jose"
+        "San Jose, CA"
       ],
       "employer_locations": [
         "San Jose"
@@ -11005,12 +10969,12 @@
       "company": "Abundant",
       "title": "Member of Technical Staff, Research (Intern)",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
       ],
-      "term": "Unknown",
+      "term": "Winter 2027",
       "url": "https://jobs.ashbyhq.com/abundant/1ebf7fda-c322-404d-acc3-2757bbd79996",
       "ats": "ashby",
       "job_id": "1ebf7fda-c322-404d-acc3-2757bbd79996",
@@ -11123,28 +11087,6 @@
     {
       "section": "elsewhere",
       "company": "Fab2",
-      "title": "Fab Software Engineering Intern - Summer",
-      "locations": [
-        "Austin",
-        "San Francisco Office"
-      ],
-      "employer_locations": [
-        "Austin",
-        "San Francisco Office"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/Fab2/36ab33ab-82e7-4cc4-8137-f451fd6036a0",
-      "ats": "ashby",
-      "job_id": "36ab33ab-82e7-4cc4-8137-f451fd6036a0",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-09-05T16:55:05Z",
-      "age_days": 107,
-      "feed_posted_at": "2026-09-05T16:55:05Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Fab2",
       "title": "Infrastructure Software Engineering Intern - Summer",
       "locations": [
         "Austin",
@@ -11187,7 +11129,7 @@
       "company": "Scale AI",
       "title": "Software Engineer - New Grad",
       "locations": [
-        "San Francisco, CA"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, CA"
@@ -11207,11 +11149,11 @@
       "company": "DoorDash",
       "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
       "locations": [
-        "Los Angeles, CA",
-        "New York, NY",
-        "San Francisco, CA",
-        "Sunnyvale, CA",
-        "Seattle, WA"
+        "Seattle, WA",
+        "SF",
+        "LA",
+        "NYC",
+        "Sunnyvale, CA"
       ],
       "employer_locations": [
         "Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA"
@@ -11223,7 +11165,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-04T10:21:45Z",
-      "age_days": 108,
+      "age_days": 109,
       "feed_posted_at": "2026-09-04T10:21:45Z"
     },
     {
@@ -11273,16 +11215,38 @@
     {
       "section": "elsewhere",
       "company": "Hadrian",
-      "title": "Robotics Engineer Intern",
+      "title": "Data Science/ Data Engineer Intern",
       "locations": [
-        "Los Angeles, CA",
-        "San Francisco Bay Area, CA"
+        "LA",
+        "Torrance, CA"
       ],
       "employer_locations": [
         "Los Angeles, CA",
         "San Francisco Bay Area, CA"
       ],
-      "term": "Unknown",
+      "term": "Spring 2027",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/f718bcfe-3f5b-4682-a294-697499caf813",
+      "ats": "ashby",
+      "job_id": "f718bcfe-3f5b-4682-a294-697499caf813",
+      "verified": true,
+      "unverified_reason": null,
+      "employer_posted_at": "2026-09-02T21:47:29Z",
+      "age_days": 110,
+      "feed_posted_at": "2026-09-02T21:47:29Z"
+    },
+    {
+      "section": "elsewhere",
+      "company": "Hadrian",
+      "title": "Robotics Engineer Intern",
+      "locations": [
+        "LA",
+        "Torrance, CA"
+      ],
+      "employer_locations": [
+        "Los Angeles, CA",
+        "San Francisco Bay Area, CA"
+      ],
+      "term": "Winter 2027",
       "url": "https://jobs.ashbyhq.com/hadrian-automation/02e33109-08c5-4db7-8881-67294c172584",
       "ats": "ashby",
       "job_id": "02e33109-08c5-4db7-8881-67294c172584",
@@ -11291,6 +11255,28 @@
       "employer_posted_at": "2026-09-02T21:47:12Z",
       "age_days": 110,
       "feed_posted_at": "2026-09-02T21:47:12Z"
+    },
+    {
+      "section": "elsewhere",
+      "company": "Hadrian",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "LA",
+        "Torrance, CA"
+      ],
+      "employer_locations": [
+        "Los Angeles, CA",
+        "San Francisco Bay Area, CA"
+      ],
+      "term": "Spring 2027",
+      "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e",
+      "ats": "ashby",
+      "job_id": "2b0423c6-947d-4226-8d23-90743bd5e63e",
+      "verified": true,
+      "unverified_reason": null,
+      "employer_posted_at": "2026-09-02T21:46:58Z",
+      "age_days": 110,
+      "feed_posted_at": "2026-09-02T21:46:58Z"
     },
     {
       "section": "elsewhere",
@@ -11317,7 +11303,7 @@
       "company": "Applied Intuition",
       "title": "Forward Deployed Engineer - New Grad (2027)",
       "locations": [
-        "Sunnyvale"
+        "Sunnyvale, CA"
       ],
       "employer_locations": [
         "Sunnyvale"
@@ -11398,7 +11384,9 @@
       "company": "Stripe",
       "title": "Software Engineer, New Grad",
       "locations": [
-        "San Francisco, Seattle, New York"
+        "Seattle, WA",
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "San Francisco, Seattle, New York"
@@ -11440,7 +11428,7 @@
       "company": "HP IQ",
       "title": "Software Engineering Intern, AML Platform (Summer 2027)",
       "locations": [
-        "San Francisco, CA"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, CA"
@@ -11498,8 +11486,8 @@
       "company": "Sierra",
       "title": "Software Engineer, Agent (New Grad 2027)",
       "locations": [
-        "San Francisco, CA",
-        "New York, NY"
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "San Francisco, CA",
@@ -11601,7 +11589,7 @@
       "company": "Embedding VC",
       "title": "AI Engineer (Early Career)",
       "locations": [
-        "San Francisco Bay Area"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco Bay Area"
@@ -11633,26 +11621,6 @@
       "employer_posted_at": null,
       "age_days": null,
       "feed_posted_at": "2026-08-26T00:34:11Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Hyphenate",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "New York City"
-      ],
-      "employer_locations": [
-        "New York City"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/hyphenate/3ff6e57d-5430-4836-b6f0-19044d8ee6d8",
-      "ats": "ashby",
-      "job_id": "3ff6e57d-5430-4836-b6f0-19044d8ee6d8",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-08-25T20:15:07Z",
-      "age_days": 118,
-      "feed_posted_at": "2026-08-25T20:15:07Z"
     },
     {
       "section": "elsewhere",
@@ -11779,7 +11747,7 @@
       "company": "Hyphenate",
       "title": "Software Engineer, Early Career",
       "locations": [
-        "New York City"
+        "NYC"
       ],
       "employer_locations": [
         "New York City"
@@ -11887,7 +11855,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-19T08:21:35Z",
-      "age_days": 124,
+      "age_days": 125,
       "feed_posted_at": "2026-08-19T00:00:00Z"
     },
     {
@@ -11895,7 +11863,7 @@
       "company": "Koah",
       "title": "Software Engineer, Early Career",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -11933,8 +11901,8 @@
       "company": "Ambral",
       "title": "Member of Technical Staff (New Grad)",
       "locations": [
-        "New York",
-        "San Francisco"
+        "SF",
+        "NYC"
       ],
       "employer_locations": [
         "New York",
@@ -12006,7 +11974,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-17T11:16:49Z",
-      "age_days": 126,
+      "age_days": 127,
       "feed_posted_at": "2026-08-17T15:09:26Z"
     },
     {
@@ -12092,7 +12060,7 @@
       "company": "Notion",
       "title": "Software Engineer, New Grad (Dec 2026)",
       "locations": [
-        "San Francisco, California"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, California"
@@ -12288,7 +12256,7 @@
       "company": "DV Trading",
       "title": "Graduate Software Engineer (DV Commodities)",
       "locations": [
-        "New York"
+        "NYC"
       ],
       "employer_locations": [
         "New York"
@@ -12420,7 +12388,7 @@
       "company": "Goaly",
       "title": "Applied AI Engineer - Early Career",
       "locations": [
-        "Palo Alto, CA, USA"
+        "Palo Alto, CA"
       ],
       "employer_locations": [
         "Palo Alto, CA, USA"
@@ -12530,26 +12498,6 @@
       "employer_posted_at": "2026-08-07T16:12:54Z",
       "age_days": 136,
       "feed_posted_at": "2026-08-07T22:28:03Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Merkle Science",
-      "title": "Software Engineer(Intern)- Backend",
-      "locations": [
-        "Bangalore"
-      ],
-      "employer_locations": [
-        "Bangalore"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.lever.co/merklescience/e663b69b-264a-4bd7-b04d-fb3c0a824a28",
-      "ats": "lever",
-      "job_id": "e663b69b-264a-4bd7-b04d-fb3c0a824a28",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-08-07T09:18:19Z",
-      "age_days": 136,
-      "feed_posted_at": "2026-08-07T00:00:00Z"
     },
     {
       "section": "elsewhere",
@@ -12664,7 +12612,7 @@
       "company": "Nooks",
       "title": "Software Engineer, New Grad",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -12704,7 +12652,7 @@
       "company": "Roblox",
       "title": "[2027] Software Engineer, Early Career",
       "locations": [
-        "San Mateo, CA, United States"
+        "San Mateo, CA"
       ],
       "employer_locations": [
         "San Mateo, CA, United States"
@@ -12920,7 +12868,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-03T08:31:46Z",
-      "age_days": 140,
+      "age_days": 141,
       "feed_posted_at": "2026-08-03T09:16:02Z"
     },
     {
@@ -13020,7 +12968,7 @@
       "company": "Heliux",
       "title": "Software Engineer (Internship, Spring 2027)",
       "locations": [
-        "San Francisco, CA (HQ)"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, CA (HQ)"
@@ -13118,7 +13066,7 @@
       "company": "One Robot",
       "title": "Machine Learning Intern",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -13253,26 +13201,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "Gritt Robotics Inc",
-      "title": "Robotics Perception Engineer Intern",
-      "locations": [
-        "South San Francisco"
-      ],
-      "employer_locations": [
-        "South San Francisco"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/gritt/26af4e71-339d-4aa3-9f22-91574c1166b9",
-      "ats": "ashby",
-      "job_id": "26af4e71-339d-4aa3-9f22-91574c1166b9",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-07-21T00:09:45Z",
-      "age_days": 154,
-      "feed_posted_at": "2026-07-21T00:09:45Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "Chicago Trading Company",
       "title": "Software Engineering Intern",
       "locations": [
@@ -13296,7 +13224,7 @@
       "company": "Five Rings Capital",
       "title": "Summer Intern 2027 - Software Developer",
       "locations": [
-        "New York"
+        "NYC"
       ],
       "employer_locations": [
         "New York"
@@ -13376,7 +13304,7 @@
       "company": "Pylon",
       "title": "Software Engineer, New Grad",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -13396,7 +13324,7 @@
       "company": "Faros AI",
       "title": "Software Engineer - New Grad",
       "locations": [
-        "San Mateo"
+        "San Mateo, CA"
       ],
       "employer_locations": [
         "San Mateo"
@@ -13416,7 +13344,7 @@
       "company": "Notion",
       "title": "Software Engineer, Early Career (AI)",
       "locations": [
-        "San Francisco, California"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, California"
@@ -13572,7 +13500,7 @@
       "company": "Palantir",
       "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -13592,7 +13520,7 @@
       "company": "Cylake",
       "title": "Software Engineer (2027 University Grad)",
       "locations": [
-        "Sunnyvale"
+        "Sunnyvale, CA"
       ],
       "employer_locations": [
         "Sunnyvale"
@@ -13648,15 +13576,11 @@
       "company": "Anduril",
       "title": "2027 Early Career Software Engineer",
       "locations": [
-        "Atlanta, Georgia, United States",
-        "Boston, Massachusetts, United States",
-        "Broomfield, Colorado, United States",
-        "Colorado Springs, Colorado, United States",
-        "Costa Mesa, California, United States",
-        "Fort Collins, Colorado, United States",
-        "Irvine, California, United States",
-        "Reston, Virginia, United States",
-        "Seattle, Washington, United States"
+        "Boston, MA",
+        "Seattle, WA",
+        "Newport Beach, CA",
+        "Irvine, CA",
+        "Atlanta, GA"
       ],
       "employer_locations": [
         "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States"
@@ -13737,7 +13661,7 @@
       "company": "Julius AI",
       "title": "Software Engineer - Product (New Grad)",
       "locations": [
-        "San Francisco, CA"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, CA"
@@ -13751,46 +13675,6 @@
       "employer_posted_at": "2026-05-21T00:32:30Z",
       "age_days": 215,
       "feed_posted_at": "2026-05-21T00:32:30Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "kos.ai",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "San Francisco"
-      ],
-      "employer_locations": [
-        "San Francisco"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/kos.ai/efab6ffb-9658-47f7-8b5f-a295c55957d3",
-      "ats": "ashby",
-      "job_id": "efab6ffb-9658-47f7-8b5f-a295c55957d3",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-05-07T14:45:44Z",
-      "age_days": 228,
-      "feed_posted_at": "2026-05-07T14:45:44Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Preference Model",
-      "title": "Member of Technical Staff - Machine Learning Capabilities, New Graduates",
-      "locations": [
-        "San Francisco"
-      ],
-      "employer_locations": [
-        "San Francisco"
-      ],
-      "term": "Full-time",
-      "url": "https://jobs.ashbyhq.com/Preference-Model/44642065-e592-44ba-810d-a019703463b6",
-      "ats": "ashby",
-      "job_id": "44642065-e592-44ba-810d-a019703463b6",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-05-04T22:46:39Z",
-      "age_days": 231,
-      "feed_posted_at": "2026-05-04T22:46:39Z"
     },
     {
       "section": "elsewhere",
@@ -13852,26 +13736,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "Ramp",
-      "title": "Software Engineering Intern, Backend",
-      "locations": [
-        "New York, NY (HQ)"
-      ],
-      "employer_locations": [
-        "New York, NY (HQ)"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04",
-      "ats": "ashby",
-      "job_id": "acf6b28d-767f-483f-8ff2-114620cd7e04",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-04-09T01:01:29Z",
-      "age_days": 257,
-      "feed_posted_at": "2026-04-09T01:01:29Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "Perplexity",
       "title": "Internship - Search Machine Learning Engineer",
       "locations": [
@@ -13909,66 +13773,6 @@
       "employer_posted_at": "2026-04-06T05:37:45Z",
       "age_days": 260,
       "feed_posted_at": "2026-04-06T05:37:45Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Palantir",
-      "title": "Year at Palantir - Software Engineer, Internship",
-      "locations": [
-        "New York, NY"
-      ],
-      "employer_locations": [
-        "New York, NY"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
-      "ats": "lever",
-      "job_id": "655f9937-a4ce-4e7d-80e2-a6659af07329",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-03-20T19:07:35Z",
-      "age_days": 276,
-      "feed_posted_at": "2026-03-20T19:07:35Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Palantir",
-      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
-      "locations": [
-        "New York, NY"
-      ],
-      "employer_locations": [
-        "New York, NY"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.lever.co/palantir/5c7bb70c-83ea-43e7-8055-0c8f319f4333",
-      "ats": "lever",
-      "job_id": "5c7bb70c-83ea-43e7-8055-0c8f319f4333",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-03-20T19:05:22Z",
-      "age_days": 276,
-      "feed_posted_at": "2026-03-20T19:05:22Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Palantir",
-      "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
-      "locations": [
-        "New York, NY"
-      ],
-      "employer_locations": [
-        "New York, NY"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.lever.co/palantir/e6789b17-62fb-4226-a079-f8c17ff19e2d",
-      "ats": "lever",
-      "job_id": "e6789b17-62fb-4226-a079-f8c17ff19e2d",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-03-20T19:02:47Z",
-      "age_days": 276,
-      "feed_posted_at": "2026-03-20T19:02:47Z"
     },
     {
       "section": "elsewhere",
@@ -14071,7 +13875,7 @@
       "company": "Strada",
       "title": "Software Engineer (New Grad)",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -14235,7 +14039,7 @@
       "company": "NewsBreak",
       "title": "Software Engineer, ML Infra (Junior & New Grad)",
       "locations": [
-        "Mountain View, California, United States"
+        "Mountain View, CA"
       ],
       "employer_locations": [
         "Mountain View, California, United States"
@@ -14349,26 +14153,6 @@
     {
       "section": "elsewhere",
       "company": "Seven Research",
-      "title": "Core Developer - Summer Intern",
-      "locations": [
-        "New York"
-      ],
-      "employer_locations": [
-        "New York"
-      ],
-      "term": "Unknown",
-      "url": "https://job-boards.greenhouse.io/sevenresearch/jobs/4895047008",
-      "ats": "greenhouse",
-      "job_id": "4895047008",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2025-08-26T15:20:54Z",
-      "age_days": 482,
-      "feed_posted_at": "2025-08-26T15:20:54Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Seven Research",
       "title": "Algorithmic Developer - Summer Intern",
       "locations": [
         "New York"
@@ -14403,7 +14187,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-08-19T09:48:43Z",
-      "age_days": 489,
+      "age_days": 490,
       "feed_posted_at": "2025-08-19T09:48:43Z"
     },
     {
@@ -14423,7 +14207,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-08-19T09:45:38Z",
-      "age_days": 489,
+      "age_days": 490,
       "feed_posted_at": "2025-08-19T09:45:38Z"
     },
     {
@@ -14571,7 +14355,7 @@
       "company": "Palantir",
       "title": "Software Engineer, New Grad - Defense",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -14591,7 +14375,7 @@
       "company": "Palantir",
       "title": "Forward Deployed Software Engineer, New Grad - Commercial",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -14690,7 +14474,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-05-15T07:24:33Z",
-      "age_days": 585,
+      "age_days": 586,
       "feed_posted_at": null
     },
     {
@@ -14840,12 +14624,12 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship - Defense Tech",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
       ],
-      "term": "Unknown",
+      "term": "Winter 2028",
       "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
       "ats": "lever",
       "job_id": "8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e",
@@ -14865,7 +14649,7 @@
       "employer_locations": [
         "Palo Alto, CA"
       ],
-      "term": "Unknown",
+      "term": "Winter 2028",
       "url": "https://jobs.lever.co/palantir/a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
       "ats": "lever",
       "job_id": "a483f41b-0da9-42ea-8ed6-cbf6eb93cc6d",
@@ -14917,26 +14701,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "Droyd Robotics",
-      "title": "Machine Learning Intern",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "employer_locations": [
-        "San Francisco, CA"
-      ],
-      "term": "Unknown",
-      "url": "https://jobs.ashbyhq.com/droyd/fd533fd8-65a7-41eb-bdf0-e75f02e739e9",
-      "ats": "ashby",
-      "job_id": "fd533fd8-65a7-41eb-bdf0-e75f02e739e9",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2024-06-06T08:35:16Z",
-      "age_days": 928,
-      "feed_posted_at": "2024-06-06T08:35:16Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "Virtu Financial",
       "title": "Internship – Site Reliability Engineer",
       "locations": [
@@ -14980,7 +14744,7 @@
       "company": "Palantir",
       "title": "Forward Deployed Software Engineer, New Grad - US Government",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -15000,12 +14764,12 @@
       "company": "Palantir",
       "title": "Forward Deployed Software Engineer, Internship - US Government",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
       ],
-      "term": "Unknown",
+      "term": "Winter 2028",
       "url": "https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f",
       "ats": "lever",
       "job_id": "e0010393-c300-446f-bf67-fa2ef067f16f",
@@ -15020,12 +14784,12 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
       ],
-      "term": "Unknown",
+      "term": "Winter 2028",
       "url": "https://jobs.lever.co/palantir/7d69cf8a-06fd-4f05-bd84-27149db29c4d",
       "ats": "lever",
       "job_id": "7d69cf8a-06fd-4f05-bd84-27149db29c4d",
@@ -15045,7 +14809,7 @@
       "employer_locations": [
         "Palo Alto, CA"
       ],
-      "term": "Unknown",
+      "term": "Winter 2028",
       "url": "https://jobs.lever.co/palantir/e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
       "ats": "lever",
       "job_id": "e27af7ab-41fc-40c9-b31d-02c6cb1c505c",
@@ -15060,7 +14824,7 @@
       "company": "Palantir",
       "title": "Software Engineer, New Grad",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
@@ -15100,12 +14864,12 @@
       "company": "Palantir",
       "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
       "locations": [
-        "New York, NY"
+        "NYC"
       ],
       "employer_locations": [
         "New York, NY"
       ],
-      "term": "Unknown",
+      "term": "Winter 2027",
       "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
       "ats": "lever",
       "job_id": "09846827-b931-4a9f-bd64-c3bb8860187b",
