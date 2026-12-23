@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-22T23:52:14Z",
+  "generated_at": "2026-12-23T05:52:13Z",
   "last_updated": null,
-  "count": 816,
-  "canada_count": 116,
-  "verified_count": 510,
+  "count": 815,
+  "canada_count": 117,
+  "verified_count": 508,
   "failures": [
-    "job_boards: 194 of 2302 boards failed (HTTP 429 x194)"
+    "job_boards: 195 of 2303 boards failed (HTTP 429 x195)"
   ],
   "sources": [
     {
       "name": "github_listings",
       "ok": true,
-      "last_success_at": "2026-12-22T23:50:28Z",
+      "last_success_at": "2026-12-23T05:50:28Z",
       "error": null
     },
     {
       "name": "github_new_grad_listings",
       "ok": true,
-      "last_success_at": "2026-12-22T23:50:42Z",
+      "last_success_at": "2026-12-23T05:50:41Z",
       "error": null
     },
     {
       "name": "job_boards",
       "ok": false,
       "last_success_at": null,
-      "error": "194 of 2302 boards failed (HTTP 429 x194)"
+      "error": "195 of 2303 boards failed (HTTP 429 x195)"
     }
   ],
   "dropped": {
-    "closed_in_feed": 906,
+    "closed_in_feed": 908,
     "phd_or_research_scientist": 144,
-    "not_software": 83,
-    "term_already_past": 78,
-    "delisted_by_employer": 27,
+    "not_software": 84,
+    "term_already_past": 79,
+    "delisted_by_employer": 28,
     "data_science": 23,
     "hardware": 16,
     "duplicate": 14,
@@ -99,6 +99,26 @@
       "employer_posted_at": "2026-12-22T10:52:55Z",
       "age_days": 0,
       "feed_posted_at": "2026-12-22T10:52:55Z"
+    },
+    {
+      "section": "canada",
+      "company": "Rio Tinto",
+      "title": "Data Engineer Intern",
+      "locations": [
+        "Montreal, QC, Canada",
+        "Labrador City, NL, Canada",
+        "Sept-Iles, QC, Canada"
+      ],
+      "employer_locations": [],
+      "term": "Summer 2027",
+      "url": "https://riotinto.wd3.myworkdayjobs.com/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+      "ats": "workday",
+      "job_id": "R73056",
+      "verified": false,
+      "unverified_reason": "workday has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-12-22T00:00:00Z"
     },
     {
       "section": "canada",
@@ -760,7 +780,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T00:00:00Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-11T17:56:18Z"
     },
     {
@@ -834,7 +854,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T00:00:00Z",
-      "age_days": 12,
+      "age_days": 13,
       "feed_posted_at": "2026-12-10T20:33:49Z"
     },
     {
@@ -1010,7 +1030,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:07:08Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-03T00:00:00Z"
     },
     {
@@ -1232,7 +1252,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-27T00:00:00Z",
-      "age_days": 25,
+      "age_days": 26,
       "feed_posted_at": "2026-11-27T23:52:21Z"
     },
     {
@@ -2049,7 +2069,7 @@
       "company": "Konrad",
       "title": "Mobile Developer (Entry Level)",
       "locations": [
-        "Toronto"
+        "Toronto, ON, Canada"
       ],
       "employer_locations": [
         "Toronto"
@@ -2183,7 +2203,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-20T03:02:11Z",
-      "age_days": 246,
+      "age_days": 247,
       "feed_posted_at": "2026-04-20T03:02:11Z"
     },
     {
@@ -2203,7 +2223,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-02-03T02:05:19Z",
-      "age_days": 322,
+      "age_days": 323,
       "feed_posted_at": "2026-02-03T02:05:19Z"
     },
     {
@@ -2413,6 +2433,24 @@
     },
     {
       "section": "elsewhere",
+      "company": "Bloom Energy",
+      "title": "System Test Engineering Software Intern",
+      "locations": [
+        "Fremont, CA"
+      ],
+      "employer_locations": [],
+      "term": "Summer 2027",
+      "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
+      "ats": "workday",
+      "job_id": "JR-25946",
+      "verified": false,
+      "unverified_reason": "workday has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-12-22T00:00:00Z"
+    },
+    {
+      "section": "elsewhere",
       "company": "Illinois Tool Works",
       "title": "Software Development Intern",
       "locations": [
@@ -2577,7 +2615,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-20T01:10:55Z",
-      "age_days": 2,
+      "age_days": 3,
       "feed_posted_at": "2026-12-20T00:00:00Z"
     },
     {
@@ -3153,26 +3191,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "Triumph Labs",
-      "title": "Data Engineer",
-      "locations": [
-        "SF"
-      ],
-      "employer_locations": [
-        "San Francisco HQ"
-      ],
-      "term": "Full-time",
-      "url": "https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88/application?embed=true",
-      "ats": "ashby",
-      "job_id": "ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-12-17T19:05:22Z",
-      "age_days": 5,
-      "feed_posted_at": "2026-12-17T00:00:00Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "Planet",
       "title": "Intern, Geometric Software Engineer",
       "locations": [
@@ -3282,7 +3300,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-17T00:53:09Z",
-      "age_days": 5,
+      "age_days": 6,
       "feed_posted_at": "2026-12-17T00:00:00Z"
     },
     {
@@ -3477,7 +3495,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T03:56:32Z",
-      "age_days": 6,
+      "age_days": 7,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -3515,7 +3533,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:43:53Z",
-      "age_days": 6,
+      "age_days": 7,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -3535,7 +3553,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:40:48Z",
-      "age_days": 6,
+      "age_days": 7,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -3555,7 +3573,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:32:08Z",
-      "age_days": 6,
+      "age_days": 7,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -3575,7 +3593,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:30:30Z",
-      "age_days": 6,
+      "age_days": 7,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -3968,7 +3986,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T00:32:28Z",
-      "age_days": 7,
+      "age_days": 8,
       "feed_posted_at": "2026-12-15T00:32:28Z"
     },
     {
@@ -4519,7 +4537,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T02:40:17Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-11T02:40:17Z"
     },
     {
@@ -4539,7 +4557,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:42:40Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-11T01:42:40Z"
     },
     {
@@ -4559,7 +4577,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:20:54Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-11T00:00:00Z"
     },
     {
@@ -4579,7 +4597,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:17:41Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-11T00:00:00Z"
     },
     {
@@ -4599,7 +4617,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:14:30Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-11T01:14:30Z"
     },
     {
@@ -4777,7 +4795,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T00:37:12Z",
-      "age_days": 12,
+      "age_days": 13,
       "feed_posted_at": "2026-12-10T00:37:12Z"
     },
     {
@@ -4991,7 +5009,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-09T00:32:28Z",
-      "age_days": 13,
+      "age_days": 14,
       "feed_posted_at": "2026-12-09T00:32:28Z"
     },
     {
@@ -5235,7 +5253,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T05:35:49Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-08T05:35:49Z"
     },
     {
@@ -5255,7 +5273,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T03:43:50Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-08T03:43:50Z"
     },
     {
@@ -5275,7 +5293,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T00:07:08Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-08T02:26:44Z"
     },
     {
@@ -5585,7 +5603,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:24:49Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-03T01:24:49Z"
     },
     {
@@ -5605,7 +5623,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:11:32Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-03T01:11:32Z"
     },
     {
@@ -5625,7 +5643,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:11:28Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-03T01:11:28Z"
     },
     {
@@ -5647,7 +5665,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T00:30:56Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-03T00:30:56Z"
     },
     {
@@ -5669,7 +5687,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T00:21:08Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-03T00:00:00Z"
     },
     {
@@ -5810,7 +5828,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-02T00:13:38Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-02T00:13:38Z"
     },
     {
@@ -6264,7 +6282,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-26T01:01:44Z",
-      "age_days": 26,
+      "age_days": 27,
       "feed_posted_at": "2026-11-26T00:00:00Z"
     },
     {
@@ -6284,7 +6302,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-26T00:30:52Z",
-      "age_days": 26,
+      "age_days": 27,
       "feed_posted_at": "2026-11-26T00:00:00Z"
     },
     {
@@ -6427,7 +6445,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-24T00:06:06Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-11-24T00:00:00Z"
     },
     {
@@ -6447,7 +6465,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-24T00:00:00Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-11-24T07:34:28Z"
     },
     {
@@ -6743,7 +6761,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-19T03:31:38Z",
-      "age_days": 33,
+      "age_days": 34,
       "feed_posted_at": "2026-11-19T03:31:38Z"
     },
     {
@@ -7177,7 +7195,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-12T00:52:01Z",
-      "age_days": 40,
+      "age_days": 41,
       "feed_posted_at": "2026-11-12T00:52:01Z"
     },
     {
@@ -7235,7 +7253,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-11T04:14:19Z",
-      "age_days": 41,
+      "age_days": 42,
       "feed_posted_at": "2026-11-11T04:14:19Z"
     },
     {
@@ -7377,7 +7395,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-10T05:19:33Z",
-      "age_days": 42,
+      "age_days": 43,
       "feed_posted_at": "2026-11-10T05:19:33Z"
     },
     {
@@ -7655,7 +7673,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:35:01Z",
-      "age_days": 46,
+      "age_days": 47,
       "feed_posted_at": "2026-11-06T15:26:40Z"
     },
     {
@@ -7675,7 +7693,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:33:25Z",
-      "age_days": 46,
+      "age_days": 47,
       "feed_posted_at": "2026-11-06T15:26:41Z"
     },
     {
@@ -7697,7 +7715,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:23:25Z",
-      "age_days": 46,
+      "age_days": 47,
       "feed_posted_at": "2026-11-06T15:26:42Z"
     },
     {
@@ -7717,7 +7735,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T01:31:57Z",
-      "age_days": 46,
+      "age_days": 47,
       "feed_posted_at": "2026-11-06T01:31:57Z"
     },
     {
@@ -7838,7 +7856,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-04T02:39:25Z",
-      "age_days": 48,
+      "age_days": 49,
       "feed_posted_at": "2026-11-04T00:00:00Z"
     },
     {
@@ -7899,7 +7917,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-03T01:21:05Z",
-      "age_days": 49,
+      "age_days": 50,
       "feed_posted_at": "2026-11-03T00:00:00Z"
     },
     {
@@ -7997,7 +8015,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-31T00:08:05Z",
-      "age_days": 52,
+      "age_days": 53,
       "feed_posted_at": "2026-10-31T01:45:55Z"
     },
     {
@@ -8823,7 +8841,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-21T02:10:51Z",
-      "age_days": 62,
+      "age_days": 63,
       "feed_posted_at": "2026-10-21T02:10:51Z"
     },
     {
@@ -8843,7 +8861,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-21T01:58:59Z",
-      "age_days": 62,
+      "age_days": 63,
       "feed_posted_at": "2026-10-21T06:12:43Z"
     },
     {
@@ -9041,7 +9059,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-16T00:45:35Z",
-      "age_days": 67,
+      "age_days": 68,
       "feed_posted_at": "2026-10-16T00:45:35Z"
     },
     {
@@ -9061,7 +9079,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-15T00:47:05Z",
-      "age_days": 68,
+      "age_days": 69,
       "feed_posted_at": "2026-10-15T00:00:00Z"
     },
     {
@@ -9081,7 +9099,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-15T00:47:02Z",
-      "age_days": 68,
+      "age_days": 69,
       "feed_posted_at": "2026-10-15T00:00:00Z"
     },
     {
@@ -9101,7 +9119,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-15T00:47:00Z",
-      "age_days": 68,
+      "age_days": 69,
       "feed_posted_at": "2026-10-15T00:00:00Z"
     },
     {
@@ -9366,7 +9384,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-09T00:32:39Z",
-      "age_days": 74,
+      "age_days": 75,
       "feed_posted_at": "2026-10-09T00:32:39Z"
     },
     {
@@ -9729,7 +9747,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T01:14:06Z",
-      "age_days": 77,
+      "age_days": 78,
       "feed_posted_at": "2026-10-06T01:14:06Z"
     },
     {
@@ -9753,7 +9771,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T00:08:43Z",
-      "age_days": 77,
+      "age_days": 78,
       "feed_posted_at": "2026-10-06T00:08:43Z"
     },
     {
@@ -9801,7 +9819,7 @@
       "company": "ID.me",
       "title": "Software Development Engineer II – Life Hub (Super App) (New Grad / Early Career)",
       "locations": [
-        "Mountain View, California, United States"
+        "Mountain View, CA"
       ],
       "employer_locations": [
         "Mountain View, California, United States"
@@ -10152,7 +10170,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-29T04:20:59Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-09-29T04:20:59Z"
     },
     {
@@ -10174,7 +10192,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-29T01:42:57Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-28T09:38:05Z"
     },
     {
@@ -10333,7 +10351,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-24T00:55:33Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-09-24T01:21:02Z"
     },
     {
@@ -10353,7 +10371,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-24T00:40:15Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-09-24T00:40:15Z"
     },
     {
@@ -10376,7 +10394,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-24T00:09:57Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-09-25T22:09:21Z"
     },
     {
@@ -10520,24 +10538,6 @@
     {
       "section": "elsewhere",
       "company": "Tesla",
-      "title": "Robotics Modeling & Simulation Engineer Intern",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "employer_locations": [],
-      "term": "Spring 2027",
-      "url": "https://www.tesla.com/careers/search/job/284436",
-      "ats": "other",
-      "job_id": "284436",
-      "verified": false,
-      "unverified_reason": "no job id in the link",
-      "employer_posted_at": null,
-      "age_days": null,
-      "feed_posted_at": "2026-09-22T22:10:58Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Tesla",
       "title": "Residential Energy Device Software Engineer Intern - Energy Engineering",
       "locations": [
         "Palo Alto, CA"
@@ -10674,7 +10674,7 @@
       "company": "SuperApp",
       "title": "Software Engineer - Early Careers",
       "locations": [
-        "San Francisco, CA"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco, CA"
@@ -10899,7 +10899,7 @@
       "company": "Imbue",
       "title": "Software Engineer (New Grad)",
       "locations": [
-        "San Francisco"
+        "SF"
       ],
       "employer_locations": [
         "San Francisco"
@@ -11098,8 +11098,7 @@
       "company": "Mach Industries",
       "title": "May 2027 New Graduate Engineer, Software",
       "locations": [
-        "Huntington Beach, California, United States",
-        "San Francisco, California, United States"
+        "Huntington Beach, CA"
       ],
       "employer_locations": [
         "Huntington Beach, California, United States; San Francisco, California, United States"
@@ -11711,7 +11710,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-28T01:16:43Z",
-      "age_days": 116,
+      "age_days": 117,
       "feed_posted_at": "2026-08-13T00:00:00Z"
     },
     {
@@ -11769,7 +11768,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-26T01:36:21Z",
-      "age_days": 118,
+      "age_days": 119,
       "feed_posted_at": "2026-08-26T01:36:21Z"
     },
     {
@@ -12158,7 +12157,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-15T02:00:46Z",
-      "age_days": 129,
+      "age_days": 130,
       "feed_posted_at": "2026-08-15T02:00:46Z"
     },
     {
@@ -12178,7 +12177,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-15T00:59:43Z",
-      "age_days": 129,
+      "age_days": 130,
       "feed_posted_at": "2026-08-15T00:59:43Z"
     },
     {
@@ -12198,7 +12197,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-15T00:52:46Z",
-      "age_days": 129,
+      "age_days": 130,
       "feed_posted_at": null
     },
     {
@@ -13106,7 +13105,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-31T01:21:06Z",
-      "age_days": 144,
+      "age_days": 145,
       "feed_posted_at": "2026-07-31T06:22:50Z"
     },
     {
@@ -13126,7 +13125,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-31T01:21:03Z",
-      "age_days": 144,
+      "age_days": 145,
       "feed_posted_at": "2026-07-31T01:21:03Z"
     },
     {
@@ -13166,7 +13165,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-28T00:00:00Z",
-      "age_days": 147,
+      "age_days": 148,
       "feed_posted_at": null
     },
     {
@@ -13284,7 +13283,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-24T03:24:43Z",
-      "age_days": 151,
+      "age_days": 152,
       "feed_posted_at": "2026-07-24T06:21:13Z"
     },
     {
@@ -13342,7 +13341,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-21T00:14:25Z",
-      "age_days": 154,
+      "age_days": 155,
       "feed_posted_at": "2026-07-21T00:00:00Z"
     },
     {
@@ -13402,7 +13401,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-14T00:19:37Z",
-      "age_days": 161,
+      "age_days": 162,
       "feed_posted_at": "2026-07-14T01:24:30Z"
     },
     {
@@ -13562,7 +13561,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-02T00:32:06Z",
-      "age_days": 173,
+      "age_days": 174,
       "feed_posted_at": "2026-09-02T06:25:32Z"
     },
     {
@@ -13722,7 +13721,7 @@
       "company": "Nuance Labs",
       "title": "Member of Technical Staff - Model Optimization and Inference (New Grad)",
       "locations": [
-        "Seattle, Washington"
+        "Seattle, WA"
       ],
       "employer_locations": [
         "Seattle, Washington"
@@ -13839,7 +13838,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-05-21T00:32:30Z",
-      "age_days": 215,
+      "age_days": 216,
       "feed_posted_at": "2026-05-21T00:32:30Z"
     },
     {
@@ -13859,7 +13858,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-27T00:00:00Z",
-      "age_days": 239,
+      "age_days": 240,
       "feed_posted_at": null
     },
     {
@@ -13937,7 +13936,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-06T05:37:45Z",
-      "age_days": 260,
+      "age_days": 261,
       "feed_posted_at": "2026-04-06T05:37:45Z"
     },
     {
@@ -13995,7 +13994,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-02-26T00:00:00Z",
-      "age_days": 299,
+      "age_days": 300,
       "feed_posted_at": null
     },
     {
@@ -14023,7 +14022,7 @@
       "company": "Authentic",
       "title": "New Grad Software Engineer",
       "locations": [
-        "New York, New York, United States"
+        "NYC"
       ],
       "employer_locations": [
         "New York, New York, United States"
@@ -14222,26 +14221,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "NewsBreak",
-      "title": "Software Engineer, ML Infra (Junior & New Grad)",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "employer_locations": [
-        "Mountain View, California, United States"
-      ],
-      "term": "Full-time",
-      "url": "https://job-boards.greenhouse.io/newsbreak/jobs/4615879006",
-      "ats": "greenhouse",
-      "job_id": "4615879006",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2025-11-05T19:29:29Z",
-      "age_days": 412,
-      "feed_posted_at": "2025-11-05T19:29:29Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "Activate Interactive Pte Ltd",
       "title": "Intern - DevOps Intern - IN26006 - Activate Interactive Pte Ltd",
       "locations": [
@@ -14257,7 +14236,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-10-13T00:00:00Z",
-      "age_days": 435,
+      "age_days": 436,
       "feed_posted_at": null
     },
     {
@@ -14333,7 +14312,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-09-11T00:00:00Z",
-      "age_days": 467,
+      "age_days": 468,
       "feed_posted_at": null
     },
     {
@@ -14513,7 +14492,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-26T01:01:09Z",
-      "age_days": 544,
+      "age_days": 545,
       "feed_posted_at": "2025-06-26T01:01:09Z"
     },
     {
@@ -14533,7 +14512,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-19T01:36:20Z",
-      "age_days": 551,
+      "age_days": 552,
       "feed_posted_at": "2025-06-19T01:36:20Z"
     },
     {
@@ -14553,7 +14532,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-19T01:34:22Z",
-      "age_days": 551,
+      "age_days": 552,
       "feed_posted_at": "2025-06-19T01:34:22Z"
     },
     {
@@ -14681,7 +14660,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-05-08T01:48:48Z",
-      "age_days": 593,
+      "age_days": 594,
       "feed_posted_at": null
     },
     {
@@ -14782,7 +14761,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2024-11-27T02:30:58Z",
-      "age_days": 755,
+      "age_days": 756,
       "feed_posted_at": "2024-11-27T02:30:58Z"
     },
     {
@@ -15042,7 +15021,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2020-09-11T04:20:32Z",
-      "age_days": 2293,
+      "age_days": 2294,
       "feed_posted_at": "2020-09-11T00:00:00Z"
     },
     {
