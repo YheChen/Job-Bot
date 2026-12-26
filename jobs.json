@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T03:12:17Z",
-  "last_updated": "2026-12-26T03:06:49Z",
+  "generated_at": "2026-12-26T09:12:17Z",
+  "last_updated": "2026-12-26T09:06:49Z",
   "count": 828,
   "canada_count": 119,
   "verified_count": 505,
@@ -9,19 +9,19 @@
     {
       "name": "github_listings",
       "ok": true,
-      "last_success_at": "2026-12-26T03:06:49Z",
+      "last_success_at": "2026-12-26T09:06:49Z",
       "error": null
     },
     {
       "name": "github_new_grad_listings",
       "ok": true,
-      "last_success_at": "2026-12-26T03:07:02Z",
+      "last_success_at": "2026-12-26T09:07:03Z",
       "error": null
     },
     {
       "name": "job_boards",
       "ok": true,
-      "last_success_at": "2026-12-26T03:11:06Z",
+      "last_success_at": "2026-12-26T09:11:06Z",
       "error": null
     }
   ],
@@ -1788,7 +1788,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T07:48:27Z",
-      "age_days": 78,
+      "age_days": 79,
       "feed_posted_at": "2026-10-08T07:48:27Z"
     },
     {
@@ -1808,7 +1808,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T07:13:05Z",
-      "age_days": 80,
+      "age_days": 81,
       "feed_posted_at": "2026-10-06T07:13:05Z"
     },
     {
@@ -2204,7 +2204,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-05-05T08:11:44Z",
-      "age_days": 234,
+      "age_days": 235,
       "feed_posted_at": "2026-05-05T08:11:44Z"
     },
     {
@@ -2637,7 +2637,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-23T05:40:29Z",
-      "age_days": 2,
+      "age_days": 3,
       "feed_posted_at": "2026-12-23T00:00:00Z"
     },
     {
@@ -3828,7 +3828,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T03:56:32Z",
-      "age_days": 9,
+      "age_days": 10,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -5565,7 +5565,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T05:35:49Z",
-      "age_days": 17,
+      "age_days": 18,
       "feed_posted_at": "2026-12-08T05:35:49Z"
     },
     {
@@ -5585,7 +5585,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T03:43:50Z",
-      "age_days": 17,
+      "age_days": 18,
       "feed_posted_at": "2026-12-08T03:43:50Z"
     },
     {
@@ -6397,7 +6397,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-01T08:00:34Z",
-      "age_days": 24,
+      "age_days": 25,
       "feed_posted_at": "2026-12-01T08:00:34Z"
     },
     {
@@ -7032,7 +7032,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-19T06:39:16Z",
-      "age_days": 36,
+      "age_days": 37,
       "feed_posted_at": "2026-09-10T22:29:10Z"
     },
     {
@@ -7054,7 +7054,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-19T03:31:38Z",
-      "age_days": 36,
+      "age_days": 37,
       "feed_posted_at": "2026-11-19T03:31:38Z"
     },
     {
@@ -7407,7 +7407,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-13T06:23:34Z",
-      "age_days": 42,
+      "age_days": 43,
       "feed_posted_at": "2026-11-13T06:23:34Z"
     },
     {
@@ -7546,7 +7546,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-11T04:14:19Z",
-      "age_days": 44,
+      "age_days": 45,
       "feed_posted_at": "2026-11-11T04:14:19Z"
     },
     {
@@ -7688,7 +7688,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-10T05:19:33Z",
-      "age_days": 45,
+      "age_days": 46,
       "feed_posted_at": "2026-11-10T05:19:33Z"
     },
     {
@@ -7946,7 +7946,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:35:01Z",
-      "age_days": 49,
+      "age_days": 50,
       "feed_posted_at": "2026-11-06T15:26:40Z"
     },
     {
@@ -7966,7 +7966,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:33:25Z",
-      "age_days": 49,
+      "age_days": 50,
       "feed_posted_at": "2026-11-06T15:26:41Z"
     },
     {
@@ -7988,7 +7988,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:23:25Z",
-      "age_days": 49,
+      "age_days": 50,
       "feed_posted_at": "2026-11-06T15:26:42Z"
     },
     {
@@ -8624,7 +8624,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T08:24:37Z",
-      "age_days": 58,
+      "age_days": 59,
       "feed_posted_at": "2026-10-28T08:24:37Z"
     },
     {
@@ -8647,7 +8647,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T06:03:09Z",
-      "age_days": 58,
+      "age_days": 59,
       "feed_posted_at": "2026-10-28T06:29:00Z"
     },
     {
@@ -9718,7 +9718,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T06:50:12Z",
-      "age_days": 78,
+      "age_days": 79,
       "feed_posted_at": "2026-10-08T06:50:12Z"
     },
     {
@@ -9817,7 +9817,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T07:18:59Z",
-      "age_days": 79,
+      "age_days": 80,
       "feed_posted_at": "2026-10-07T07:18:59Z"
     },
     {
@@ -9838,7 +9838,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T07:13:47Z",
-      "age_days": 79,
+      "age_days": 80,
       "feed_posted_at": "2026-10-07T09:17:21Z"
     },
     {
@@ -10282,7 +10282,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T08:12:56Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-02T09:12:05Z"
     },
     {
@@ -10302,7 +10302,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T08:11:36Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-02T08:11:36Z"
     },
     {
@@ -10443,7 +10443,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-29T04:20:59Z",
-      "age_days": 87,
+      "age_days": 88,
       "feed_posted_at": "2026-09-29T04:20:59Z"
     },
     {
@@ -12295,7 +12295,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-19T08:21:35Z",
-      "age_days": 128,
+      "age_days": 129,
       "feed_posted_at": "2026-08-19T00:00:00Z"
     },
     {
@@ -13286,7 +13286,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-03T08:31:46Z",
-      "age_days": 144,
+      "age_days": 145,
       "feed_posted_at": "2026-08-03T09:16:02Z"
     },
     {
@@ -13538,7 +13538,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-24T03:24:43Z",
-      "age_days": 154,
+      "age_days": 155,
       "feed_posted_at": "2026-07-24T06:21:13Z"
     },
     {
@@ -14191,7 +14191,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-06T05:37:45Z",
-      "age_days": 263,
+      "age_days": 264,
       "feed_posted_at": "2026-04-06T05:37:45Z"
     },
     {
@@ -15256,7 +15256,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2020-09-11T04:20:32Z",
-      "age_days": 2296,
+      "age_days": 2297,
       "feed_posted_at": "2020-09-11T00:00:00Z"
     },
     {
