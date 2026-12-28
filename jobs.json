@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-28T09:12:20Z",
-  "last_updated": "2026-12-28T09:06:49Z",
-  "count": 836,
-  "canada_count": 119,
-  "verified_count": 505,
+  "generated_at": "2026-12-28T15:12:21Z",
+  "last_updated": "2026-12-28T15:06:49Z",
+  "count": 839,
+  "canada_count": 123,
+  "verified_count": 504,
   "failures": [],
   "sources": [
     {
       "name": "github_listings",
       "ok": true,
-      "last_success_at": "2026-12-28T09:06:49Z",
+      "last_success_at": "2026-12-28T15:06:49Z",
       "error": null
     },
     {
       "name": "github_new_grad_listings",
       "ok": true,
-      "last_success_at": "2026-12-28T09:07:05Z",
+      "last_success_at": "2026-12-28T15:07:06Z",
       "error": null
     },
     {
       "name": "job_boards",
       "ok": true,
-      "last_success_at": "2026-12-28T09:11:08Z",
+      "last_success_at": "2026-12-28T15:11:09Z",
       "error": null
     }
   ],
   "dropped": {
-    "closed_in_feed": 942,
-    "phd_or_research_scientist": 148,
+    "closed_in_feed": 941,
+    "phd_or_research_scientist": 146,
     "not_software": 84,
     "term_already_past": 76,
     "delisted_by_employer": 29,
@@ -505,7 +505,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-17T13:03:16Z",
-      "age_days": 10,
+      "age_days": 11,
       "feed_posted_at": "2026-12-17T15:06:56Z"
     },
     {
@@ -882,7 +882,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T14:16:29Z",
-      "age_days": 16,
+      "age_days": 17,
       "feed_posted_at": "2026-08-06T22:29:29Z"
     },
     {
@@ -1070,7 +1070,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-09T14:53:16Z",
-      "age_days": 18,
+      "age_days": 19,
       "feed_posted_at": "2026-12-18T23:09:27Z"
     },
     {
@@ -1294,6 +1294,42 @@
       ],
       "employer_locations": [],
       "term": "Summer 2027",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
+      "ats": "workday",
+      "job_id": "R260031602",
+      "verified": false,
+      "unverified_reason": "workday has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-11-30T00:00:00Z"
+    },
+    {
+      "section": "canada",
+      "company": "Bank of Montreal",
+      "title": "Junior Software Developer Co-op Intern",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "employer_locations": [],
+      "term": "Summer 2027",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562",
+      "ats": "workday",
+      "job_id": "R260031562",
+      "verified": false,
+      "unverified_reason": "workday has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-11-30T00:00:00Z"
+    },
+    {
+      "section": "canada",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "employer_locations": [],
+      "term": "Summer 2027",
       "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
       "ats": "workday",
       "job_id": "R260031568",
@@ -1315,6 +1351,42 @@
       "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
       "ats": "workday",
       "job_id": "R260031565",
+      "verified": false,
+      "unverified_reason": "workday has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-11-30T00:00:00Z"
+    },
+    {
+      "section": "canada",
+      "company": "Bank of Montreal",
+      "title": "Junior Mainframe Developer Co-op Intern",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "employer_locations": [],
+      "term": "Summer 2027",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
+      "ats": "workday",
+      "job_id": "R260031620",
+      "verified": false,
+      "unverified_reason": "workday has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-11-30T00:00:00Z"
+    },
+    {
+      "section": "canada",
+      "company": "Bank of Montreal",
+      "title": "Software Developer Co-op Intern",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "employer_locations": [],
+      "term": "Summer 2027",
+      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
+      "ats": "workday",
+      "job_id": "R260031597",
       "verified": false,
       "unverified_reason": "workday has no public job API",
       "employer_posted_at": null,
@@ -1416,7 +1488,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-24T15:05:07Z",
-      "age_days": 33,
+      "age_days": 34,
       "feed_posted_at": "2026-11-24T15:54:46Z"
     },
     {
@@ -1474,7 +1546,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-20T13:30:07Z",
-      "age_days": 37,
+      "age_days": 38,
       "feed_posted_at": "2026-11-20T13:30:07Z"
     },
     {
@@ -1926,7 +1998,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-15T13:58:34Z",
-      "age_days": 103,
+      "age_days": 104,
       "feed_posted_at": "2026-09-15T13:58:34Z"
     },
     {
@@ -1946,7 +2018,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-15T13:57:52Z",
-      "age_days": 103,
+      "age_days": 104,
       "feed_posted_at": "2026-09-15T13:57:52Z"
     },
     {
@@ -2062,7 +2134,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-04T10:13:46Z",
-      "age_days": 114,
+      "age_days": 115,
       "feed_posted_at": "2026-09-04T10:13:46Z"
     },
     {
@@ -2981,26 +3053,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "Meow",
-      "title": "Software Engineer",
-      "locations": [
-        "NYC"
-      ],
-      "employer_locations": [
-        "New York City"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f/application?embed=true",
-      "ats": "ashby",
-      "job_id": "9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-12-21T18:50:26Z",
-      "age_days": 6,
-      "feed_posted_at": "2026-12-21T00:00:00Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "NVIDIA",
       "title": "Treasury Accounting AI Solution Engineer Intern",
       "locations": [
@@ -3437,7 +3489,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-18T14:41:12Z",
-      "age_days": 9,
+      "age_days": 10,
       "feed_posted_at": "2026-12-18T14:41:12Z"
     },
     {
@@ -3914,7 +3966,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T14:54:35Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -5672,7 +5724,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T09:28:13Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-12-08T00:00:00Z"
     },
     {
@@ -5890,7 +5942,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-05T10:50:32Z",
-      "age_days": 22,
+      "age_days": 23,
       "feed_posted_at": "2026-12-05T10:50:32Z"
     },
     {
@@ -6985,7 +7037,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-23T14:31:51Z",
-      "age_days": 34,
+      "age_days": 35,
       "feed_posted_at": "2026-11-23T00:00:00Z"
     },
     {
@@ -7005,7 +7057,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-23T11:18:01Z",
-      "age_days": 34,
+      "age_days": 35,
       "feed_posted_at": "2026-11-23T11:18:01Z"
     },
     {
@@ -7101,7 +7153,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-20T09:43:02Z",
-      "age_days": 37,
+      "age_days": 38,
       "feed_posted_at": "2026-11-20T00:00:00Z"
     },
     {
@@ -8031,7 +8083,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T14:21:23Z",
-      "age_days": 51,
+      "age_days": 52,
       "feed_posted_at": "2026-11-06T14:21:23Z"
     },
     {
@@ -8051,7 +8103,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T14:12:05Z",
-      "age_days": 51,
+      "age_days": 52,
       "feed_posted_at": "2026-11-06T14:12:05Z"
     },
     {
@@ -8575,7 +8627,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-29T15:10:48Z",
-      "age_days": 59,
+      "age_days": 60,
       "feed_posted_at": "2026-10-29T15:10:48Z"
     },
     {
@@ -8595,7 +8647,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-29T15:08:21Z",
-      "age_days": 59,
+      "age_days": 60,
       "feed_posted_at": "2026-09-08T22:28:17Z"
     },
     {
@@ -8991,7 +9043,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-23T12:36:49Z",
-      "age_days": 65,
+      "age_days": 66,
       "feed_posted_at": "2026-10-23T14:29:53Z"
     },
     {
@@ -9539,7 +9591,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-14T14:20:41Z",
-      "age_days": 74,
+      "age_days": 75,
       "feed_posted_at": "2026-10-14T14:20:59Z"
     },
     {
@@ -9764,7 +9816,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-09T14:33:43Z",
-      "age_days": 79,
+      "age_days": 80,
       "feed_posted_at": "2026-10-09T14:33:43Z"
     },
     {
@@ -9923,7 +9975,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T14:49:48Z",
-      "age_days": 81,
+      "age_days": 82,
       "feed_posted_at": "2026-10-07T14:49:48Z"
     },
     {
@@ -11086,7 +11138,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-16T13:41:59Z",
-      "age_days": 102,
+      "age_days": 103,
       "feed_posted_at": "2026-09-16T13:41:59Z"
     },
     {
@@ -11106,7 +11158,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-16T13:16:37Z",
-      "age_days": 102,
+      "age_days": 103,
       "feed_posted_at": "2026-09-16T14:19:16Z"
     },
     {
@@ -11126,7 +11178,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-16T13:16:29Z",
-      "age_days": 102,
+      "age_days": 103,
       "feed_posted_at": "2026-09-16T14:19:16Z"
     },
     {
@@ -11146,7 +11198,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-16T12:04:51Z",
-      "age_days": 102,
+      "age_days": 103,
       "feed_posted_at": "2026-09-16T14:22:09Z"
     },
     {
@@ -11291,7 +11343,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-14T14:53:46Z",
-      "age_days": 104,
+      "age_days": 105,
       "feed_posted_at": "2026-09-14T14:53:46Z"
     },
     {
@@ -11409,7 +11461,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-11T14:48:29Z",
-      "age_days": 107,
+      "age_days": 108,
       "feed_posted_at": "2026-09-11T22:29:13Z"
     },
     {
@@ -11732,7 +11784,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-04T10:21:45Z",
-      "age_days": 114,
+      "age_days": 115,
       "feed_posted_at": "2026-09-04T10:21:45Z"
     },
     {
@@ -11902,7 +11954,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-02T13:12:37Z",
-      "age_days": 116,
+      "age_days": 117,
       "feed_posted_at": "2026-09-02T09:20:42Z"
     },
     {
@@ -12382,7 +12434,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-20T15:06:08Z",
-      "age_days": 129,
+      "age_days": 130,
       "feed_posted_at": "2026-08-21T01:15:06Z"
     },
     {
@@ -12499,7 +12551,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-17T13:46:14Z",
-      "age_days": 132,
+      "age_days": 133,
       "feed_posted_at": null
     },
     {
@@ -12519,7 +12571,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-17T11:16:49Z",
-      "age_days": 132,
+      "age_days": 133,
       "feed_posted_at": "2026-08-17T15:09:26Z"
     },
     {
@@ -13585,7 +13637,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-27T14:49:22Z",
-      "age_days": 153,
+      "age_days": 154,
       "feed_posted_at": null
     },
     {
@@ -13963,7 +14015,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-01T12:19:30Z",
-      "age_days": 179,
+      "age_days": 180,
       "feed_posted_at": "2026-07-01T00:00:00Z"
     },
     {
@@ -14298,7 +14350,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-08T13:33:01Z",
-      "age_days": 263,
+      "age_days": 264,
       "feed_posted_at": "2026-04-08T00:00:00Z"
     },
     {
@@ -14338,7 +14390,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-03-10T12:26:55Z",
-      "age_days": 292,
+      "age_days": 293,
       "feed_posted_at": "2026-03-10T12:26:55Z"
     },
     {
@@ -14674,7 +14726,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-09-11T13:11:54Z",
-      "age_days": 472,
+      "age_days": 473,
       "feed_posted_at": "2025-09-11T00:00:00Z"
     },
     {
@@ -14714,7 +14766,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-08-26T15:11:59Z",
-      "age_days": 488,
+      "age_days": 489,
       "feed_posted_at": "2025-08-26T15:11:59Z"
     },
     {
@@ -14734,7 +14786,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-08-19T09:48:43Z",
-      "age_days": 495,
+      "age_days": 496,
       "feed_posted_at": "2025-08-19T09:48:43Z"
     },
     {
@@ -14754,7 +14806,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-08-19T09:45:38Z",
-      "age_days": 495,
+      "age_days": 496,
       "feed_posted_at": "2025-08-19T09:45:38Z"
     },
     {
@@ -14854,7 +14906,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-26T15:01:02Z",
-      "age_days": 549,
+      "age_days": 550,
       "feed_posted_at": "2025-06-26T15:01:02Z"
     },
     {
@@ -15060,7 +15112,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-03-04T12:31:45Z",
-      "age_days": 663,
+      "age_days": 664,
       "feed_posted_at": "2026-11-16T10:33:48Z"
     },
     {
