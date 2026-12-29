@@ -886,3 +886,8 @@ publishing, and posts new findings to Discord.
 Listings are filtered by location and ranked by relevance, freshness, and how
 painful the application process is — quick forms rank above ones demanding an
 account and six pages of re-typed résumé.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The job listings in this
+README and `jobs.json` come from the companies' own postings and are not covered by it.
