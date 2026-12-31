@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T03:12:27Z",
-  "last_updated": "2026-12-31T03:06:50Z",
-  "count": 860,
+  "generated_at": "2026-12-31T09:12:22Z",
+  "last_updated": "2026-12-31T09:06:49Z",
+  "count": 859,
   "canada_count": 129,
   "verified_count": 510,
   "failures": [],
@@ -9,28 +9,28 @@
     {
       "name": "github_listings",
       "ok": true,
-      "last_success_at": "2026-12-31T03:06:50Z",
+      "last_success_at": "2026-12-31T09:06:49Z",
       "error": null
     },
     {
       "name": "github_new_grad_listings",
       "ok": true,
-      "last_success_at": "2026-12-31T03:07:10Z",
+      "last_success_at": "2026-12-31T09:07:06Z",
       "error": null
     },
     {
       "name": "job_boards",
       "ok": true,
-      "last_success_at": "2026-12-31T03:11:13Z",
+      "last_success_at": "2026-12-31T09:11:09Z",
       "error": null
     }
   ],
   "dropped": {
-    "closed_in_feed": 962,
+    "closed_in_feed": 966,
     "phd_or_research_scientist": 142,
-    "not_software": 86,
+    "not_software": 84,
     "term_already_past": 75,
-    "data_science": 32,
+    "data_science": 31,
     "delisted_by_employer": 31,
     "hardware": 16,
     "duplicate": 14,
@@ -1990,7 +1990,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T07:48:27Z",
-      "age_days": 83,
+      "age_days": 84,
       "feed_posted_at": "2026-10-08T07:48:27Z"
     },
     {
@@ -2010,7 +2010,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T07:13:05Z",
-      "age_days": 85,
+      "age_days": 86,
       "feed_posted_at": "2026-10-06T07:13:05Z"
     },
     {
@@ -2404,7 +2404,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-05-05T08:11:44Z",
-      "age_days": 239,
+      "age_days": 240,
       "feed_posted_at": "2026-05-05T08:11:44Z"
     },
     {
@@ -2907,7 +2907,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-27T04:17:15Z",
-      "age_days": 3,
+      "age_days": 4,
       "feed_posted_at": "2026-12-27T04:17:15Z"
     },
     {
@@ -3329,7 +3329,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-23T05:40:29Z",
-      "age_days": 7,
+      "age_days": 8,
       "feed_posted_at": "2026-12-23T00:00:00Z"
     },
     {
@@ -4446,7 +4446,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T03:56:32Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -6197,7 +6197,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T05:35:49Z",
-      "age_days": 22,
+      "age_days": 23,
       "feed_posted_at": "2026-12-08T05:35:49Z"
     },
     {
@@ -6217,7 +6217,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T03:43:50Z",
-      "age_days": 22,
+      "age_days": 23,
       "feed_posted_at": "2026-12-08T03:43:50Z"
     },
     {
@@ -7029,7 +7029,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-01T08:00:34Z",
-      "age_days": 29,
+      "age_days": 30,
       "feed_posted_at": "2026-12-01T08:00:34Z"
     },
     {
@@ -7684,7 +7684,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-19T06:39:16Z",
-      "age_days": 41,
+      "age_days": 42,
       "feed_posted_at": "2026-09-10T22:29:10Z"
     },
     {
@@ -7706,7 +7706,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-19T03:31:38Z",
-      "age_days": 41,
+      "age_days": 42,
       "feed_posted_at": "2026-11-19T03:31:38Z"
     },
     {
@@ -8039,7 +8039,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-13T06:23:34Z",
-      "age_days": 47,
+      "age_days": 48,
       "feed_posted_at": "2026-11-13T06:23:34Z"
     },
     {
@@ -8178,7 +8178,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-11T04:14:19Z",
-      "age_days": 49,
+      "age_days": 50,
       "feed_posted_at": "2026-11-11T04:14:19Z"
     },
     {
@@ -8320,7 +8320,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-10T05:19:33Z",
-      "age_days": 50,
+      "age_days": 51,
       "feed_posted_at": "2026-11-10T05:19:33Z"
     },
     {
@@ -8538,7 +8538,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:35:01Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-11-06T15:26:40Z"
     },
     {
@@ -8558,7 +8558,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:33:25Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-11-06T15:26:41Z"
     },
     {
@@ -8580,7 +8580,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T03:23:25Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-11-06T15:26:42Z"
     },
     {
@@ -9216,7 +9216,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T08:24:37Z",
-      "age_days": 63,
+      "age_days": 64,
       "feed_posted_at": "2026-10-28T08:24:37Z"
     },
     {
@@ -9647,24 +9647,6 @@
       "employer_posted_at": "2026-10-22T19:17:18Z",
       "age_days": 69,
       "feed_posted_at": "2026-10-22T22:15:14Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "CVS Health",
-      "title": "Innovation & Technology Software Engineering: Data & Intelligence Intern",
-      "locations": [
-        "NYC"
-      ],
-      "employer_locations": [],
-      "term": "Summer 2027",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Graduate_R1081128",
-      "ats": "workday",
-      "job_id": "R1081128",
-      "verified": false,
-      "unverified_reason": "workday has no public job API",
-      "employer_posted_at": null,
-      "age_days": null,
-      "feed_posted_at": "2026-10-22T00:00:00Z"
     },
     {
       "section": "elsewhere",
@@ -10287,7 +10269,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T06:50:12Z",
-      "age_days": 83,
+      "age_days": 84,
       "feed_posted_at": "2026-10-08T06:50:12Z"
     },
     {
@@ -10386,7 +10368,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T07:18:59Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-07T07:18:59Z"
     },
     {
@@ -10407,7 +10389,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T07:13:47Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-07T09:17:21Z"
     },
     {
@@ -10851,7 +10833,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T08:12:56Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-10-02T09:12:05Z"
     },
     {
@@ -10871,7 +10853,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T08:11:36Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-10-02T08:11:36Z"
     },
     {
@@ -11012,7 +10994,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-29T04:20:59Z",
-      "age_days": 92,
+      "age_days": 93,
       "feed_posted_at": "2026-09-29T04:20:59Z"
     },
     {
@@ -12864,7 +12846,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-19T08:21:35Z",
-      "age_days": 133,
+      "age_days": 134,
       "feed_posted_at": "2026-08-19T00:00:00Z"
     },
     {
@@ -13855,7 +13837,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-03T08:31:46Z",
-      "age_days": 149,
+      "age_days": 150,
       "feed_posted_at": "2026-08-03T09:16:02Z"
     },
     {
@@ -14107,7 +14089,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-24T03:24:43Z",
-      "age_days": 159,
+      "age_days": 160,
       "feed_posted_at": "2026-07-24T06:21:13Z"
     },
     {
@@ -14760,7 +14742,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-06T05:37:45Z",
-      "age_days": 268,
+      "age_days": 269,
       "feed_posted_at": "2026-04-06T05:37:45Z"
     },
     {
@@ -15825,7 +15807,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2020-09-11T04:20:32Z",
-      "age_days": 2301,
+      "age_days": 2302,
       "feed_posted_at": "2020-09-11T00:00:00Z"
     },
     {
