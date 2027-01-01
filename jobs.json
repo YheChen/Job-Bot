@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-31T21:12:23Z",
-  "last_updated": "2026-12-31T21:06:49Z",
-  "count": 856,
-  "canada_count": 129,
-  "verified_count": 509,
+  "generated_at": "2027-01-01T03:12:21Z",
+  "last_updated": "2027-01-01T03:06:50Z",
+  "count": 852,
+  "canada_count": 127,
+  "verified_count": 503,
   "failures": [],
   "sources": [
     {
       "name": "github_listings",
       "ok": true,
-      "last_success_at": "2026-12-31T21:06:49Z",
+      "last_success_at": "2027-01-01T03:06:50Z",
       "error": null
     },
     {
       "name": "github_new_grad_listings",
       "ok": true,
-      "last_success_at": "2026-12-31T21:07:06Z",
+      "last_success_at": "2027-01-01T03:07:06Z",
       "error": null
     },
     {
       "name": "job_boards",
       "ok": true,
-      "last_success_at": "2026-12-31T21:11:10Z",
+      "last_success_at": "2027-01-01T03:11:08Z",
       "error": null
     }
   ],
@@ -29,10 +29,10 @@
     "closed_in_feed": 970,
     "phd_or_research_scientist": 142,
     "not_software": 84,
-    "term_already_past": 75,
+    "term_already_past": 81,
     "data_science": 31,
     "delisted_by_employer": 31,
-    "hardware": 16,
+    "hardware": 17,
     "duplicate": 14,
     "design": 6,
     "senior": 4,
@@ -613,7 +613,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-17T23:22:25Z",
-      "age_days": 13,
+      "age_days": 14,
       "feed_posted_at": "2026-12-17T23:22:25Z"
     },
     {
@@ -734,7 +734,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-14T22:33:17Z",
-      "age_days": 16,
+      "age_days": 17,
       "feed_posted_at": "2026-12-14T00:00:00Z"
     },
     {
@@ -754,7 +754,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-14T22:27:00Z",
-      "age_days": 16,
+      "age_days": 17,
       "feed_posted_at": "2026-12-14T00:00:00Z"
     },
     {
@@ -1124,7 +1124,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T00:00:00Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-11T17:56:18Z"
     },
     {
@@ -1180,7 +1180,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T00:00:00Z",
-      "age_days": 21,
+      "age_days": 22,
       "feed_posted_at": "2026-12-10T20:33:49Z"
     },
     {
@@ -1240,7 +1240,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-07T22:43:18Z",
-      "age_days": 23,
+      "age_days": 24,
       "feed_posted_at": "2026-12-07T22:43:18Z"
     },
     {
@@ -1356,7 +1356,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:07:08Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-03T00:00:00Z"
     },
     {
@@ -1578,7 +1578,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-27T00:00:00Z",
-      "age_days": 34,
+      "age_days": 35,
       "feed_posted_at": "2026-11-27T23:52:21Z"
     },
     {
@@ -1676,7 +1676,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-23T21:31:25Z",
-      "age_days": 37,
+      "age_days": 38,
       "feed_posted_at": "2026-11-23T21:31:25Z"
     },
     {
@@ -1772,7 +1772,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-15T22:50:33Z",
-      "age_days": 45,
+      "age_days": 46,
       "feed_posted_at": "2026-10-20T14:13:04Z"
     },
     {
@@ -1830,7 +1830,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:24:01Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:24:01Z"
     },
     {
@@ -1850,7 +1850,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:23:20Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:23:20Z"
     },
     {
@@ -1870,7 +1870,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:22:51Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:22:51Z"
     },
     {
@@ -1892,7 +1892,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:21:38Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:21:38Z"
     },
     {
@@ -2053,26 +2053,6 @@
     },
     {
       "section": "canada",
-      "company": "Stripe",
-      "title": "Software Engineer, Early Career - Immediate Start",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "employer_locations": [
-        "Toronto"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://stripe.com/jobs/search?gh_jid=8212517",
-      "ats": "greenhouse",
-      "job_id": "8212517",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-09-17T23:35:28Z",
-      "age_days": 104,
-      "feed_posted_at": "2026-09-17T23:35:28Z"
-    },
-    {
-      "section": "canada",
       "company": "Capital de Recherche Tower",
       "title": "Stagiaire en développement de logiciels (été 2027) / Software Developer Intern (Summer 2027)",
       "locations": [
@@ -2168,7 +2148,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-14T22:50:07Z",
-      "age_days": 107,
+      "age_days": 108,
       "feed_posted_at": "2026-09-14T22:50:07Z"
     },
     {
@@ -2249,26 +2229,6 @@
     },
     {
       "section": "canada",
-      "company": "DoorDash",
-      "title": "Software Engineer, Entry-Level (Graduation Date Winter 2026 - Spring/Summer 2027)",
-      "locations": [
-        "Toronto, ON, Canada"
-      ],
-      "employer_locations": [
-        "Toronto, ON"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://job-boards.greenhouse.io/doordashcanada/jobs/8176003",
-      "ats": "greenhouse",
-      "job_id": "8176003",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-09-04T10:13:46Z",
-      "age_days": 118,
-      "feed_posted_at": "2026-09-04T10:13:46Z"
-    },
-    {
-      "section": "canada",
       "company": "Stripe",
       "title": "Software Engineer, Intern (Summer)",
       "locations": [
@@ -2284,7 +2244,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-31T23:21:48Z",
-      "age_days": 121,
+      "age_days": 122,
       "feed_posted_at": "2026-08-31T23:21:48Z"
     },
     {
@@ -2304,7 +2264,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-31T23:16:04Z",
-      "age_days": 121,
+      "age_days": 122,
       "feed_posted_at": "2026-08-31T23:16:04Z"
     },
     {
@@ -2424,7 +2384,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-02-03T02:05:19Z",
-      "age_days": 331,
+      "age_days": 332,
       "feed_posted_at": "2026-02-03T02:05:19Z"
     },
     {
@@ -2512,6 +2472,42 @@
     },
     {
       "section": "elsewhere",
+      "company": "Medical Mutual of Ohio",
+      "title": "Software Developer 1",
+      "locations": [
+        "Brooklyn, OH"
+      ],
+      "employer_locations": [],
+      "term": "Full-time",
+      "url": "https://medmutual.rec.pro.ukg.net/MED1500MMOO/JobBoard/ef821115-21e9-4a27-9b98-50f8e2f05f30/OpportunityDetail?opportunityId=110cacb9-afdf-4c9c-a2ff-28df4cd84d42",
+      "ats": "other",
+      "job_id": null,
+      "verified": false,
+      "unverified_reason": "no job id in the link",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2027-01-01T00:12:35Z"
+    },
+    {
+      "section": "elsewhere",
+      "company": "Fortinet",
+      "title": "Early Careers: Applied AI Engineer",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "employer_locations": [],
+      "term": "Full-time",
+      "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587",
+      "ats": "oracle",
+      "job_id": "25587",
+      "verified": false,
+      "unverified_reason": "oracle has no public job API",
+      "employer_posted_at": null,
+      "age_days": null,
+      "feed_posted_at": "2026-12-31T23:48:20Z"
+    },
+    {
+      "section": "elsewhere",
       "company": "Synopsys",
       "title": "Technical-Engineering Intern",
       "locations": [
@@ -2545,7 +2541,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-31T01:01:39Z",
-      "age_days": 0,
+      "age_days": 1,
       "feed_posted_at": "2026-12-31T01:01:39Z"
     },
     {
@@ -2755,7 +2751,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-28T21:31:29Z",
-      "age_days": 2,
+      "age_days": 3,
       "feed_posted_at": "2026-12-28T21:31:29Z"
     },
     {
@@ -2851,26 +2847,6 @@
       "employer_posted_at": null,
       "age_days": null,
       "feed_posted_at": "2026-12-28T15:39:37Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Meow",
-      "title": "Software Engineer",
-      "locations": [
-        "NYC"
-      ],
-      "employer_locations": [
-        "New York City"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://jobs.ashbyhq.com/meow/277055dc-d55f-4afd-93df-ac2b659fcec8/application?embed=true",
-      "ats": "ashby",
-      "job_id": "277055dc-d55f-4afd-93df-ac2b659fcec8",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-12-28T14:08:42Z",
-      "age_days": 3,
-      "feed_posted_at": "2026-12-28T00:00:00Z"
     },
     {
       "section": "elsewhere",
@@ -3082,7 +3058,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-24T23:01:10Z",
-      "age_days": 6,
+      "age_days": 7,
       "feed_posted_at": "2026-12-24T00:00:00Z"
     },
     {
@@ -3331,7 +3307,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-23T01:59:28Z",
-      "age_days": 8,
+      "age_days": 9,
       "feed_posted_at": "2026-12-23T00:00:00Z"
     },
     {
@@ -3374,7 +3350,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-22T21:49:22Z",
-      "age_days": 8,
+      "age_days": 9,
       "feed_posted_at": "2026-12-22T21:49:22Z"
     },
     {
@@ -3487,7 +3463,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-21T22:55:33Z",
-      "age_days": 9,
+      "age_days": 10,
       "feed_posted_at": "2026-12-21T22:55:33Z"
     },
     {
@@ -3582,7 +3558,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-20T01:10:55Z",
-      "age_days": 11,
+      "age_days": 12,
       "feed_posted_at": "2026-12-20T00:00:00Z"
     },
     {
@@ -3786,7 +3762,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-18T22:29:08Z",
-      "age_days": 12,
+      "age_days": 13,
       "feed_posted_at": "2026-12-18T22:29:08Z"
     },
     {
@@ -4097,7 +4073,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-17T21:24:42Z",
-      "age_days": 13,
+      "age_days": 14,
       "feed_posted_at": "2026-12-17T21:24:42Z"
     },
     {
@@ -4249,7 +4225,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-17T00:53:09Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-17T00:00:00Z"
     },
     {
@@ -4287,7 +4263,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T23:36:08Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-16T23:36:08Z"
     },
     {
@@ -4307,7 +4283,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T23:12:38Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-16T23:59:07Z"
     },
     {
@@ -4327,7 +4303,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T23:01:48Z",
-      "age_days": 14,
+      "age_days": 15,
       "feed_posted_at": "2026-12-16T23:01:48Z"
     },
     {
@@ -4466,7 +4442,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:43:53Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -4486,7 +4462,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:40:48Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -4506,7 +4482,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:32:08Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -4526,7 +4502,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-16T00:30:30Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-16T00:00:00Z"
     },
     {
@@ -4620,7 +4596,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T23:19:40Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T23:19:40Z"
     },
     {
@@ -4640,7 +4616,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T23:19:17Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T23:19:17Z"
     },
     {
@@ -4660,7 +4636,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T23:18:49Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T23:18:49Z"
     },
     {
@@ -4680,7 +4656,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T23:18:48Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T23:18:48Z"
     },
     {
@@ -4700,7 +4676,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T21:47:36Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T21:47:36Z"
     },
     {
@@ -4722,7 +4698,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T21:44:23Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T21:44:23Z"
     },
     {
@@ -4742,7 +4718,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T21:15:15Z",
-      "age_days": 15,
+      "age_days": 16,
       "feed_posted_at": "2026-12-15T00:00:00Z"
     },
     {
@@ -4897,7 +4873,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-15T00:32:28Z",
-      "age_days": 16,
+      "age_days": 17,
       "feed_posted_at": "2026-12-15T00:32:28Z"
     },
     {
@@ -4986,7 +4962,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-14T23:03:24Z",
-      "age_days": 16,
+      "age_days": 17,
       "feed_posted_at": "2026-12-14T23:03:24Z"
     },
     {
@@ -5182,7 +5158,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T21:51:57Z",
-      "age_days": 19,
+      "age_days": 20,
       "feed_posted_at": "2026-09-14T21:21:48Z"
     },
     {
@@ -5465,7 +5441,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T02:40:17Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-11T02:40:17Z"
     },
     {
@@ -5485,7 +5461,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:42:40Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-11T01:42:40Z"
     },
     {
@@ -5505,27 +5481,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:20:54Z",
-      "age_days": 20,
-      "feed_posted_at": "2026-12-11T00:00:00Z"
-    },
-    {
-      "section": "elsewhere",
-      "company": "Cybernetic Labs",
-      "title": "Software Engineer New Grad - Product",
-      "locations": [
-        "SF"
-      ],
-      "employer_locations": [
-        "San Francisco"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf/application?embed=true",
-      "ats": "ashby",
-      "job_id": "6186933a-249f-4700-a690-ebc621a24baf",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-12-11T01:17:41Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-11T00:00:00Z"
     },
     {
@@ -5545,7 +5501,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-11T01:14:30Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-11T01:14:30Z"
     },
     {
@@ -5583,7 +5539,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T22:41:47Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-10T22:41:47Z"
     },
     {
@@ -5603,7 +5559,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T22:03:33Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-10T22:03:33Z"
     },
     {
@@ -5623,7 +5579,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T21:37:52Z",
-      "age_days": 20,
+      "age_days": 21,
       "feed_posted_at": "2026-12-10T21:37:52Z"
     },
     {
@@ -5723,7 +5679,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-10T00:37:12Z",
-      "age_days": 21,
+      "age_days": 22,
       "feed_posted_at": "2026-12-10T00:37:12Z"
     },
     {
@@ -5937,7 +5893,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-09T00:32:28Z",
-      "age_days": 22,
+      "age_days": 23,
       "feed_posted_at": "2026-12-09T00:32:28Z"
     },
     {
@@ -6201,7 +6157,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-08T00:07:08Z",
-      "age_days": 23,
+      "age_days": 24,
       "feed_posted_at": "2026-12-08T02:26:44Z"
     },
     {
@@ -6221,7 +6177,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-07T23:07:16Z",
-      "age_days": 23,
+      "age_days": 24,
       "feed_posted_at": "2026-12-07T00:00:00Z"
     },
     {
@@ -6241,7 +6197,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-07T21:36:53Z",
-      "age_days": 23,
+      "age_days": 24,
       "feed_posted_at": "2026-12-07T00:00:00Z"
     },
     {
@@ -6511,7 +6467,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:24:49Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-03T01:24:49Z"
     },
     {
@@ -6531,7 +6487,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:11:32Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-03T01:11:32Z"
     },
     {
@@ -6551,7 +6507,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T01:11:28Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-03T01:11:28Z"
     },
     {
@@ -6573,7 +6529,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T00:30:56Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-03T00:30:56Z"
     },
     {
@@ -6595,7 +6551,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-03T00:21:08Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-03T00:00:00Z"
     },
     {
@@ -6652,7 +6608,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-02T23:21:55Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-02T23:21:55Z"
     },
     {
@@ -6674,7 +6630,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-02T22:40:10Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-02T00:00:00Z"
     },
     {
@@ -6694,7 +6650,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-02T21:50:37Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-02T21:50:37Z"
     },
     {
@@ -6716,7 +6672,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-02T21:37:32Z",
-      "age_days": 28,
+      "age_days": 29,
       "feed_posted_at": "2026-12-02T00:00:00Z"
     },
     {
@@ -6736,7 +6692,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-02T00:13:38Z",
-      "age_days": 29,
+      "age_days": 30,
       "feed_posted_at": "2026-12-02T00:13:38Z"
     },
     {
@@ -6830,7 +6786,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-12-01T21:24:30Z",
-      "age_days": 29,
+      "age_days": 30,
       "feed_posted_at": "2026-12-01T00:00:00Z"
     },
     {
@@ -7049,7 +7005,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-30T22:11:43Z",
-      "age_days": 30,
+      "age_days": 31,
       "feed_posted_at": "2026-11-30T00:00:00Z"
     },
     {
@@ -7191,7 +7147,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-26T01:01:44Z",
-      "age_days": 35,
+      "age_days": 36,
       "feed_posted_at": "2026-11-26T00:00:00Z"
     },
     {
@@ -7211,7 +7167,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-26T00:30:52Z",
-      "age_days": 35,
+      "age_days": 36,
       "feed_posted_at": "2026-11-26T00:00:00Z"
     },
     {
@@ -7233,7 +7189,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-25T21:58:04Z",
-      "age_days": 35,
+      "age_days": 36,
       "feed_posted_at": "2026-11-25T00:00:00Z"
     },
     {
@@ -7294,7 +7250,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-24T23:22:48Z",
-      "age_days": 36,
+      "age_days": 37,
       "feed_posted_at": "2026-11-24T23:22:48Z"
     },
     {
@@ -7354,7 +7310,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-24T00:06:06Z",
-      "age_days": 37,
+      "age_days": 38,
       "feed_posted_at": "2026-11-24T00:00:00Z"
     },
     {
@@ -7374,7 +7330,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-24T00:00:00Z",
-      "age_days": 37,
+      "age_days": 38,
       "feed_posted_at": "2026-11-24T07:34:28Z"
     },
     {
@@ -7394,7 +7350,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-23T23:42:27Z",
-      "age_days": 37,
+      "age_days": 38,
       "feed_posted_at": "2026-11-23T00:00:00Z"
     },
     {
@@ -7708,7 +7664,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-18T22:44:55Z",
-      "age_days": 42,
+      "age_days": 43,
       "feed_posted_at": "2026-11-18T22:44:55Z"
     },
     {
@@ -7729,7 +7685,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-18T21:57:51Z",
-      "age_days": 42,
+      "age_days": 43,
       "feed_posted_at": "2026-11-18T21:57:51Z"
     },
     {
@@ -7749,7 +7705,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-18T21:56:52Z",
-      "age_days": 42,
+      "age_days": 43,
       "feed_posted_at": "2026-11-18T00:00:00Z"
     },
     {
@@ -8003,7 +7959,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-12T23:06:57Z",
-      "age_days": 48,
+      "age_days": 49,
       "feed_posted_at": "2026-11-12T23:06:57Z"
     },
     {
@@ -8064,7 +8020,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-12T00:52:01Z",
-      "age_days": 49,
+      "age_days": 50,
       "feed_posted_at": "2026-11-12T00:52:01Z"
     },
     {
@@ -8144,7 +8100,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-10T22:00:30Z",
-      "age_days": 50,
+      "age_days": 51,
       "feed_posted_at": "2026-11-10T22:00:30Z"
     },
     {
@@ -8164,7 +8120,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-10T21:44:18Z",
-      "age_days": 50,
+      "age_days": 51,
       "feed_posted_at": "2026-11-10T00:00:00Z"
     },
     {
@@ -8284,7 +8240,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-09T23:14:31Z",
-      "age_days": 51,
+      "age_days": 52,
       "feed_posted_at": "2026-11-09T23:14:31Z"
     },
     {
@@ -8304,7 +8260,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-09T22:38:59Z",
-      "age_days": 51,
+      "age_days": 52,
       "feed_posted_at": "2026-11-09T22:38:59Z"
     },
     {
@@ -8344,7 +8300,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T22:53:19Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-11-06T23:25:40Z"
     },
     {
@@ -8364,7 +8320,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T22:30:11Z",
-      "age_days": 54,
+      "age_days": 55,
       "feed_posted_at": "2026-11-06T22:30:11Z"
     },
     {
@@ -8544,7 +8500,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-06T01:31:57Z",
-      "age_days": 55,
+      "age_days": 56,
       "feed_posted_at": "2026-11-06T01:31:57Z"
     },
     {
@@ -8665,7 +8621,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-04T02:39:25Z",
-      "age_days": 57,
+      "age_days": 58,
       "feed_posted_at": "2026-11-04T00:00:00Z"
     },
     {
@@ -8726,7 +8682,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-11-03T01:21:05Z",
-      "age_days": 58,
+      "age_days": 59,
       "feed_posted_at": "2026-11-03T00:00:00Z"
     },
     {
@@ -8824,7 +8780,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-31T00:08:05Z",
-      "age_days": 61,
+      "age_days": 62,
       "feed_posted_at": "2026-10-31T01:45:55Z"
     },
     {
@@ -8844,7 +8800,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-30T23:06:05Z",
-      "age_days": 61,
+      "age_days": 62,
       "feed_posted_at": "2026-11-06T02:36:37Z"
     },
     {
@@ -8864,7 +8820,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-30T22:54:57Z",
-      "age_days": 61,
+      "age_days": 62,
       "feed_posted_at": "2026-10-30T22:54:57Z"
     },
     {
@@ -9078,7 +9034,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T22:37:40Z",
-      "age_days": 63,
+      "age_days": 64,
       "feed_posted_at": "2026-10-28T22:37:40Z"
     },
     {
@@ -9098,7 +9054,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T22:29:21Z",
-      "age_days": 63,
+      "age_days": 64,
       "feed_posted_at": "2026-10-28T22:29:21Z"
     },
     {
@@ -9118,7 +9074,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T22:24:53Z",
-      "age_days": 63,
+      "age_days": 64,
       "feed_posted_at": "2026-10-28T22:24:53Z"
     },
     {
@@ -9138,7 +9094,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-28T22:13:54Z",
-      "age_days": 63,
+      "age_days": 64,
       "feed_posted_at": "2026-10-28T22:13:54Z"
     },
     {
@@ -9180,7 +9136,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-27T23:25:34Z",
-      "age_days": 64,
+      "age_days": 65,
       "feed_posted_at": "2026-10-27T23:25:34Z"
     },
     {
@@ -9200,7 +9156,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-27T23:21:20Z",
-      "age_days": 64,
+      "age_days": 65,
       "feed_posted_at": "2026-10-27T00:00:00Z"
     },
     {
@@ -9319,7 +9275,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-25T23:09:06Z",
-      "age_days": 66,
+      "age_days": 67,
       "feed_posted_at": "2026-10-25T23:09:06Z"
     },
     {
@@ -9357,7 +9313,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-23T21:21:33Z",
-      "age_days": 68,
+      "age_days": 69,
       "feed_posted_at": "2026-10-23T00:00:00Z"
     },
     {
@@ -9399,7 +9355,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:23:48Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:23:48Z"
     },
     {
@@ -9423,7 +9379,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:23:34Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:23:34Z"
     },
     {
@@ -9445,7 +9401,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:23:05Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:23:05Z"
     },
     {
@@ -9467,7 +9423,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:22:03Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:22:03Z"
     },
     {
@@ -9489,7 +9445,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T22:20:12Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T22:20:12Z"
     },
     {
@@ -9509,7 +9465,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T21:37:49Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T21:37:49Z"
     },
     {
@@ -9529,7 +9485,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-22T21:34:28Z",
-      "age_days": 69,
+      "age_days": 70,
       "feed_posted_at": "2026-10-22T21:34:28Z"
     },
     {
@@ -9609,7 +9565,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-21T02:10:51Z",
-      "age_days": 71,
+      "age_days": 72,
       "feed_posted_at": "2026-10-21T02:10:51Z"
     },
     {
@@ -9629,7 +9585,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-21T01:58:59Z",
-      "age_days": 71,
+      "age_days": 72,
       "feed_posted_at": "2026-10-21T06:12:43Z"
     },
     {
@@ -9688,7 +9644,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-20T23:26:38Z",
-      "age_days": 71,
+      "age_days": 72,
       "feed_posted_at": "2026-10-20T00:00:00Z"
     },
     {
@@ -9769,7 +9725,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-19T23:47:38Z",
-      "age_days": 72,
+      "age_days": 73,
       "feed_posted_at": "2026-10-19T23:47:38Z"
     },
     {
@@ -9789,7 +9745,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-19T23:45:22Z",
-      "age_days": 72,
+      "age_days": 73,
       "feed_posted_at": "2026-10-19T23:45:22Z"
     },
     {
@@ -9827,7 +9783,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-16T00:45:35Z",
-      "age_days": 76,
+      "age_days": 77,
       "feed_posted_at": "2026-10-16T00:45:35Z"
     },
     {
@@ -9847,7 +9803,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-15T00:47:05Z",
-      "age_days": 77,
+      "age_days": 78,
       "feed_posted_at": "2026-10-15T00:00:00Z"
     },
     {
@@ -9867,7 +9823,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-15T00:47:02Z",
-      "age_days": 77,
+      "age_days": 78,
       "feed_posted_at": "2026-10-15T00:00:00Z"
     },
     {
@@ -9887,7 +9843,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-15T00:47:00Z",
-      "age_days": 77,
+      "age_days": 78,
       "feed_posted_at": "2026-10-15T00:00:00Z"
     },
     {
@@ -9927,7 +9883,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-13T21:58:34Z",
-      "age_days": 78,
+      "age_days": 79,
       "feed_posted_at": "2026-10-13T21:58:34Z"
     },
     {
@@ -10005,7 +9961,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-12T21:35:27Z",
-      "age_days": 79,
+      "age_days": 80,
       "feed_posted_at": "2026-10-12T21:35:27Z"
     },
     {
@@ -10043,7 +9999,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-09T21:47:29Z",
-      "age_days": 82,
+      "age_days": 83,
       "feed_posted_at": "2026-10-09T22:14:08Z"
     },
     {
@@ -10152,7 +10108,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-09T00:32:39Z",
-      "age_days": 83,
+      "age_days": 84,
       "feed_posted_at": "2026-10-09T00:32:39Z"
     },
     {
@@ -10172,7 +10128,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-08T21:45:15Z",
-      "age_days": 83,
+      "age_days": 84,
       "feed_posted_at": "2026-09-08T22:32:40Z"
     },
     {
@@ -10251,7 +10207,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T21:42:42Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-07T21:42:42Z"
     },
     {
@@ -10271,7 +10227,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-07T21:27:31Z",
-      "age_days": 84,
+      "age_days": 85,
       "feed_posted_at": "2026-10-07T22:23:32Z"
     },
     {
@@ -10515,7 +10471,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T01:14:06Z",
-      "age_days": 86,
+      "age_days": 87,
       "feed_posted_at": "2026-10-06T01:14:06Z"
     },
     {
@@ -10539,7 +10495,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-06T00:08:43Z",
-      "age_days": 86,
+      "age_days": 87,
       "feed_posted_at": "2026-10-06T00:08:43Z"
     },
     {
@@ -10561,7 +10517,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-05T23:51:11Z",
-      "age_days": 86,
+      "age_days": 87,
       "feed_posted_at": "2026-10-05T23:51:11Z"
     },
     {
@@ -10697,7 +10653,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T21:54:11Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-10-02T21:54:11Z"
     },
     {
@@ -10717,7 +10673,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T21:34:06Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-10-02T00:00:00Z"
     },
     {
@@ -10737,7 +10693,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-10-02T21:32:32Z",
-      "age_days": 89,
+      "age_days": 90,
       "feed_posted_at": "2026-10-02T21:32:32Z"
     },
     {
@@ -10960,7 +10916,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-29T01:42:57Z",
-      "age_days": 93,
+      "age_days": 94,
       "feed_posted_at": "2026-10-28T09:38:05Z"
     },
     {
@@ -10998,7 +10954,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-28T21:59:12Z",
-      "age_days": 93,
+      "age_days": 94,
       "feed_posted_at": "2026-09-28T22:19:39Z"
     },
     {
@@ -11018,7 +10974,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-25T21:34:08Z",
-      "age_days": 96,
+      "age_days": 97,
       "feed_posted_at": "2026-09-25T22:16:24Z"
     },
     {
@@ -11119,7 +11075,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-24T00:55:33Z",
-      "age_days": 98,
+      "age_days": 99,
       "feed_posted_at": "2026-09-24T01:21:02Z"
     },
     {
@@ -11139,7 +11095,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-24T00:40:15Z",
-      "age_days": 98,
+      "age_days": 99,
       "feed_posted_at": "2026-09-24T00:40:15Z"
     },
     {
@@ -11162,7 +11118,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-24T00:09:57Z",
-      "age_days": 98,
+      "age_days": 99,
       "feed_posted_at": "2026-09-25T22:09:21Z"
     },
     {
@@ -11200,7 +11156,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-23T21:25:49Z",
-      "age_days": 98,
+      "age_days": 99,
       "feed_posted_at": "2026-09-23T21:25:49Z"
     },
     {
@@ -11260,7 +11216,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-22T22:37:25Z",
-      "age_days": 99,
+      "age_days": 100,
       "feed_posted_at": "2026-09-22T22:37:25Z"
     },
     {
@@ -11280,7 +11236,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-22T22:37:23Z",
-      "age_days": 99,
+      "age_days": 100,
       "feed_posted_at": "2026-09-22T22:37:23Z"
     },
     {
@@ -11300,7 +11256,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-22T22:16:56Z",
-      "age_days": 99,
+      "age_days": 100,
       "feed_posted_at": "2026-09-23T01:16:57Z"
     },
     {
@@ -11338,7 +11294,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-21T22:41:18Z",
-      "age_days": 100,
+      "age_days": 101,
       "feed_posted_at": "2026-09-21T22:41:18Z"
     },
     {
@@ -11358,7 +11314,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-21T22:32:47Z",
-      "age_days": 100,
+      "age_days": 101,
       "feed_posted_at": "2026-09-23T22:21:37Z"
     },
     {
@@ -11599,7 +11555,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-14T22:51:00Z",
-      "age_days": 107,
+      "age_days": 108,
       "feed_posted_at": "2026-09-15T01:21:03Z"
     },
     {
@@ -11699,7 +11655,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-11T23:18:08Z",
-      "age_days": 110,
+      "age_days": 111,
       "feed_posted_at": "2026-09-11T23:18:08Z"
     },
     {
@@ -11797,7 +11753,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-10T23:07:03Z",
-      "age_days": 111,
+      "age_days": 112,
       "feed_posted_at": "2026-09-10T23:07:03Z"
     },
     {
@@ -11817,7 +11773,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-10T21:19:41Z",
-      "age_days": 111,
+      "age_days": 112,
       "feed_posted_at": "2026-09-10T21:19:41Z"
     },
     {
@@ -11837,7 +11793,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-10T21:16:05Z",
-      "age_days": 111,
+      "age_days": 112,
       "feed_posted_at": "2026-09-10T22:33:49Z"
     },
     {
@@ -11916,7 +11872,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-09T21:30:00Z",
-      "age_days": 112,
+      "age_days": 113,
       "feed_posted_at": "2026-09-09T21:30:00Z"
     },
     {
@@ -12081,30 +12037,6 @@
     },
     {
       "section": "elsewhere",
-      "company": "DoorDash",
-      "title": "Software Engineer I, Entry-Level (Graduation Date: Fall 2026-Summer 2027) - US",
-      "locations": [
-        "Seattle, WA",
-        "SF",
-        "LA",
-        "NYC",
-        "Sunnyvale, CA"
-      ],
-      "employer_locations": [
-        "Los Angeles, CA; New York, NY; San Francisco, CA; Sunnyvale, CA; Seattle, WA"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8163709",
-      "ats": "greenhouse",
-      "job_id": "8163709",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-09-04T10:21:45Z",
-      "age_days": 118,
-      "feed_posted_at": "2026-09-04T10:21:45Z"
-    },
-    {
-      "section": "elsewhere",
       "company": "Skydio",
       "title": "Autonomy Engineer Intern - Computer Vision / Deep Learning - Summer 2027",
       "locations": [
@@ -12120,7 +12052,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-03T23:28:02Z",
-      "age_days": 118,
+      "age_days": 119,
       "feed_posted_at": "2026-09-04T01:49:33Z"
     },
     {
@@ -12166,7 +12098,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-02T21:47:29Z",
-      "age_days": 119,
+      "age_days": 120,
       "feed_posted_at": "2026-09-02T21:47:29Z"
     },
     {
@@ -12188,7 +12120,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-02T21:47:12Z",
-      "age_days": 119,
+      "age_days": 120,
       "feed_posted_at": "2026-09-02T21:47:12Z"
     },
     {
@@ -12210,7 +12142,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-09-02T21:46:58Z",
-      "age_days": 119,
+      "age_days": 120,
       "feed_posted_at": "2026-09-02T21:46:58Z"
     },
     {
@@ -12333,7 +12265,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-31T22:22:27Z",
-      "age_days": 121,
+      "age_days": 122,
       "feed_posted_at": "2026-08-31T22:22:27Z"
     },
     {
@@ -12355,7 +12287,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-31T21:42:19Z",
-      "age_days": 121,
+      "age_days": 122,
       "feed_posted_at": "2026-09-01T04:54:16Z"
     },
     {
@@ -12478,7 +12410,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-28T01:16:43Z",
-      "age_days": 125,
+      "age_days": 126,
       "feed_posted_at": "2026-08-13T00:00:00Z"
     },
     {
@@ -12498,7 +12430,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-27T22:58:49Z",
-      "age_days": 125,
+      "age_days": 126,
       "feed_posted_at": "2026-08-27T22:58:49Z"
     },
     {
@@ -12536,7 +12468,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-26T01:36:21Z",
-      "age_days": 127,
+      "age_days": 128,
       "feed_posted_at": "2026-08-26T01:36:21Z"
     },
     {
@@ -12925,7 +12857,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-15T02:00:46Z",
-      "age_days": 138,
+      "age_days": 139,
       "feed_posted_at": "2026-08-15T02:00:46Z"
     },
     {
@@ -12945,7 +12877,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-15T00:59:43Z",
-      "age_days": 138,
+      "age_days": 139,
       "feed_posted_at": "2026-08-15T00:59:43Z"
     },
     {
@@ -12965,28 +12897,8 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-15T00:52:46Z",
-      "age_days": 138,
-      "feed_posted_at": null
-    },
-    {
-      "section": "elsewhere",
-      "company": "Notion",
-      "title": "Software Engineer, New Grad (Dec 2026)",
-      "locations": [
-        "SF"
-      ],
-      "employer_locations": [
-        "San Francisco, California"
-      ],
-      "term": "Full-time 2026",
-      "url": "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816",
-      "ats": "ashby",
-      "job_id": "e32799d2-8ef8-4803-8189-c72514afa816",
-      "verified": true,
-      "unverified_reason": null,
-      "employer_posted_at": "2026-08-14T19:12:39Z",
       "age_days": 139,
-      "feed_posted_at": "2026-08-14T19:12:39Z"
+      "feed_posted_at": null
     },
     {
       "section": "elsewhere",
@@ -13161,7 +13073,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-10T22:40:33Z",
-      "age_days": 142,
+      "age_days": 143,
       "feed_posted_at": "2026-08-11T01:34:18Z"
     },
     {
@@ -13181,7 +13093,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-10T22:22:11Z",
-      "age_days": 142,
+      "age_days": 143,
       "feed_posted_at": "2026-08-10T22:22:11Z"
     },
     {
@@ -13313,7 +13225,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-08-08T23:17:51Z",
-      "age_days": 144,
+      "age_days": 145,
       "feed_posted_at": "2026-08-08T23:17:51Z"
     },
     {
@@ -13855,7 +13767,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-31T01:21:06Z",
-      "age_days": 153,
+      "age_days": 154,
       "feed_posted_at": "2026-07-31T06:22:50Z"
     },
     {
@@ -13875,7 +13787,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-31T01:21:03Z",
-      "age_days": 153,
+      "age_days": 154,
       "feed_posted_at": "2026-07-31T01:21:03Z"
     },
     {
@@ -13915,7 +13827,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-28T00:00:00Z",
-      "age_days": 156,
+      "age_days": 157,
       "feed_posted_at": null
     },
     {
@@ -13973,7 +13885,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-24T23:43:37Z",
-      "age_days": 159,
+      "age_days": 160,
       "feed_posted_at": "2026-07-24T23:43:37Z"
     },
     {
@@ -14091,7 +14003,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-21T00:14:25Z",
-      "age_days": 163,
+      "age_days": 164,
       "feed_posted_at": "2026-07-21T00:00:00Z"
     },
     {
@@ -14151,7 +14063,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-14T00:19:37Z",
-      "age_days": 170,
+      "age_days": 171,
       "feed_posted_at": "2026-07-14T01:24:30Z"
     },
     {
@@ -14191,7 +14103,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-10T22:49:44Z",
-      "age_days": 173,
+      "age_days": 174,
       "feed_posted_at": "2026-07-10T00:00:00Z"
     },
     {
@@ -14291,7 +14203,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-05T21:48:21Z",
-      "age_days": 178,
+      "age_days": 179,
       "feed_posted_at": "2026-07-05T21:48:21Z"
     },
     {
@@ -14311,7 +14223,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-07-02T00:32:06Z",
-      "age_days": 182,
+      "age_days": 183,
       "feed_posted_at": "2026-09-02T06:25:32Z"
     },
     {
@@ -14387,7 +14299,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-06-26T22:03:28Z",
-      "age_days": 187,
+      "age_days": 188,
       "feed_posted_at": "2026-06-26T00:00:00Z"
     },
     {
@@ -14427,7 +14339,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-06-22T22:42:20Z",
-      "age_days": 191,
+      "age_days": 192,
       "feed_posted_at": "2026-06-22T22:42:20Z"
     },
     {
@@ -14532,7 +14444,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-06-10T23:33:06Z",
-      "age_days": 203,
+      "age_days": 204,
       "feed_posted_at": null
     },
     {
@@ -14588,7 +14500,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-05-21T00:32:30Z",
-      "age_days": 224,
+      "age_days": 225,
       "feed_posted_at": "2026-05-21T00:32:30Z"
     },
     {
@@ -14608,7 +14520,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-27T00:00:00Z",
-      "age_days": 248,
+      "age_days": 249,
       "feed_posted_at": null
     },
     {
@@ -14628,7 +14540,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-04-13T22:03:44Z",
-      "age_days": 261,
+      "age_days": 262,
       "feed_posted_at": "2026-04-13T00:00:00Z"
     },
     {
@@ -14744,7 +14656,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-02-26T00:00:00Z",
-      "age_days": 308,
+      "age_days": 309,
       "feed_posted_at": null
     },
     {
@@ -14764,7 +14676,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-02-19T23:42:37Z",
-      "age_days": 314,
+      "age_days": 315,
       "feed_posted_at": "2026-10-23T22:10:07Z"
     },
     {
@@ -14822,7 +14734,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-02-04T21:43:02Z",
-      "age_days": 329,
+      "age_days": 330,
       "feed_posted_at": "2026-02-04T21:43:02Z"
     },
     {
@@ -14866,7 +14778,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-01-13T21:20:02Z",
-      "age_days": 351,
+      "age_days": 352,
       "feed_posted_at": "2026-01-13T00:00:00Z"
     },
     {
@@ -14886,7 +14798,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2026-01-06T23:23:47Z",
-      "age_days": 358,
+      "age_days": 359,
       "feed_posted_at": "2026-01-06T23:23:47Z"
     },
     {
@@ -14966,7 +14878,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-11-19T21:50:52Z",
-      "age_days": 406,
+      "age_days": 407,
       "feed_posted_at": "2025-11-19T00:00:00Z"
     },
     {
@@ -14986,7 +14898,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-10-13T00:00:00Z",
-      "age_days": 444,
+      "age_days": 445,
       "feed_posted_at": null
     },
     {
@@ -15022,7 +14934,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-09-30T22:26:37Z",
-      "age_days": 456,
+      "age_days": 457,
       "feed_posted_at": "2026-10-07T01:39:18Z"
     },
     {
@@ -15062,7 +14974,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-09-11T00:00:00Z",
-      "age_days": 476,
+      "age_days": 477,
       "feed_posted_at": null
     },
     {
@@ -15242,7 +15154,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-26T01:01:09Z",
-      "age_days": 553,
+      "age_days": 554,
       "feed_posted_at": "2025-06-26T01:01:09Z"
     },
     {
@@ -15262,7 +15174,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-19T01:36:20Z",
-      "age_days": 560,
+      "age_days": 561,
       "feed_posted_at": "2025-06-19T01:36:20Z"
     },
     {
@@ -15282,7 +15194,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-19T01:34:22Z",
-      "age_days": 560,
+      "age_days": 561,
       "feed_posted_at": "2025-06-19T01:34:22Z"
     },
     {
@@ -15302,7 +15214,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-06-13T23:45:06Z",
-      "age_days": 565,
+      "age_days": 566,
       "feed_posted_at": "2025-06-13T23:45:06Z"
     },
     {
@@ -15369,7 +15281,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-05-30T23:47:45Z",
-      "age_days": 579,
+      "age_days": 580,
       "feed_posted_at": "2025-05-30T23:47:45Z"
     },
     {
@@ -15390,7 +15302,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2025-05-08T01:48:48Z",
-      "age_days": 602,
+      "age_days": 603,
       "feed_posted_at": null
     },
     {
@@ -15491,7 +15403,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2024-11-27T02:30:58Z",
-      "age_days": 764,
+      "age_days": 765,
       "feed_posted_at": "2024-11-27T02:30:58Z"
     },
     {
@@ -15511,7 +15423,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2024-08-15T21:24:14Z",
-      "age_days": 867,
+      "age_days": 868,
       "feed_posted_at": "2024-08-15T21:24:14Z"
     },
     {
@@ -15531,7 +15443,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2024-08-05T23:27:08Z",
-      "age_days": 877,
+      "age_days": 878,
       "feed_posted_at": "2024-08-05T23:27:08Z"
     },
     {
@@ -15551,7 +15463,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2024-08-05T23:26:42Z",
-      "age_days": 877,
+      "age_days": 878,
       "feed_posted_at": "2024-08-05T23:26:42Z"
     },
     {
@@ -15571,7 +15483,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2024-06-13T22:05:46Z",
-      "age_days": 930,
+      "age_days": 931,
       "feed_posted_at": null
     },
     {
@@ -15651,7 +15563,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2022-06-30T22:50:16Z",
-      "age_days": 1644,
+      "age_days": 1645,
       "feed_posted_at": "2022-06-30T22:50:16Z"
     },
     {
@@ -15671,7 +15583,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2022-06-30T21:20:50Z",
-      "age_days": 1644,
+      "age_days": 1645,
       "feed_posted_at": "2022-06-30T21:20:50Z"
     },
     {
@@ -15691,7 +15603,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2022-06-30T21:19:00Z",
-      "age_days": 1644,
+      "age_days": 1645,
       "feed_posted_at": "2022-06-30T21:19:00Z"
     },
     {
@@ -15711,7 +15623,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2021-07-01T21:52:15Z",
-      "age_days": 2008,
+      "age_days": 2009,
       "feed_posted_at": "2021-07-01T21:52:15Z"
     },
     {
@@ -15771,7 +15683,7 @@
       "verified": true,
       "unverified_reason": null,
       "employer_posted_at": "2016-10-06T22:34:11Z",
-      "age_days": 3737,
+      "age_days": 3738,
       "feed_posted_at": "2016-10-06T22:34:11Z"
     },
     {
